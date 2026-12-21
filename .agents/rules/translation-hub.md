@@ -8,11 +8,11 @@ Whenever translating, editing, or updating glossaries for a novel in this reposi
    - Use **ONLY** native file tools (`view_file`, `write_to_file`, `replace_file_content`). `view_file` already displays `Total Lines` and `Total Bytes` in its output header.
 2. **Strict Workspace Boundary**:
    - **NEVER** read, write, or reference any file outside `c:\Users\Nick\Desktop\Novels`.
-   - Each novel lives in its own subfolder `c:\Users\Nick\Desktop\Novels\<Novel Folder>\` with its own `raw_chapters/`, `translated_chapters/`, `GLOSSARY.md`, `TRANSLATOR_PROMPT.md`, and `novel.json`. Always resolve chapter and glossary files inside the active novel's subfolder.
+   - Each novel lives in its own subfolder `c:\Users\Nick\Desktop\Novels\<Novel Folder>\` with its own `raw_chapters/`, `translated_chapters/`, `GLOSSARY.md`, `TRANSLATOR_PROMPT.md`, and optional `novel.json`. Always resolve chapter and glossary files inside the active novel's subfolder.
 3. **Activate `novel-translator` Skill**:
    - For any request to translate chapters, polish translations, or manage terminology, follow `.agents/skills/novel-translator/SKILL.md` and the active novel's `TRANSLATOR_PROMPT.md` (if present in that novel's folder).
 4. **Subagent Model Tier Requirement (Explicit User Preference)**:
-   - When the main Reviewer/Editor agent (running on Gemini 3.8 High) invokes subagents via `invoke_subagent` to translate chapters, **ALWAYS** set `Model: "flash"` (Gemini 3.8 Flash Medium) or `Model: "flash_lite"` (Gemini 3.8 Flash Low).
+   - When the main Reviewer/Editor agent (running on **Gemini Neon (High)** or **Orchestrator (Neon)**) invokes subagents via `invoke_subagent` to translate chapters, **ALWAYS** set `Model: "Gemini Helium (High)"` (best quality/cost balance) or `Model: "Gemini Helium (Medium)"` (maximum speed/quota efficiency; `"flash"` also maps to the fast workhorse tier).
 5. **Always Consult & Sync `GLOSSARY.md`**:
    - Read `GLOSSARY.md` before translating.
    - If `English Name (optional)` or `Location English Name (optional)` is filled in by the user, use that English name instead of the default name.

@@ -1,5 +1,5 @@
 window.NOVELS_LIBRARY_DATA = {
-  "generatedAt": "2026-12-21T14:06:29",
+  "generatedAt": "2026-12-21T14:36:32",
   "novels": [
     {
       "slug": "the-path-to-ascension-begins-with-the-exam",
@@ -19,6 +19,30 @@ window.NOVELS_LIBRARY_DATA = {
       "totalWords": 1190873,
       "glossaryCount": 551,
       "allowLegacyMigration": true,
+      "initialProgress": {
+        "last_read_code": "000",
+        "read_chapters": []
+      }
+    },
+    {
+      "slug": "wizard-the-old-ways-have-fallen-the-new-ways-rise",
+      "title": "Wizard: The Old Ways Have Fallen, the New Ways Rise",
+      "titleZh": "《巫師：舊法已滅，新法崛起》",
+      "author": "姑蘇獻芹人 (Gusu Xianqinren)",
+      "status": "Ongoing",
+      "tags": [
+        "Western Fantasy",
+        "Wizardry",
+        "Transmigration",
+        "Eldritch Mystery",
+        "Cautious MC"
+      ],
+      "synopsis": "Three thousand years after a great cataclysm shattered wizarding civilization, humanity rises anew amid lingering outer threats, internal strife, and deadly supernatural pollution. Web novel writer Ron unexpectedly transmigrates as a pure white sphere of light into a frontier town of the Kingdom of Helius—where ancient paths of transcendence are severed, and dissecting the runes of pollution is the only way to forge a new path.",
+      "translatedCount": 2,
+      "totalCount": 346,
+      "totalWords": 1488,
+      "glossaryCount": 25,
+      "allowLegacyMigration": false,
       "initialProgress": {
         "last_read_code": "000",
         "read_chapters": []
