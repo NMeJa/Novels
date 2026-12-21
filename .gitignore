@@ -26,13 +26,18 @@ venv/
 env/
 ENV/
 
-# Scraper & Local Cache
+# Scraper, SDD & Local Cache
 .cache/
+**/.cache/
+.superpowers/
+__pycache__/
+**/__pycache__/
 *.tmp
 *.log
 
-# Personal / Local Reading State
+# Personal / Local Reading State (Per-Novel & Root)
 reading_progress.json
+**/reading_progress.json
 
 # Windows Desktop & Shortcuts
 *.lnk

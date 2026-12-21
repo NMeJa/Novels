@@ -1,24 +1,20 @@
 #!/usr/bin/env python3
 """
-Markdown-to-HTML Local Reader Builder & Progress Server for 《飞升从考试开始》
-(The Path to Ascension Begins with the Exam)
+Multi-Novel Markdown-to-HTML Library & Reader Builder + Local Progress Server
+("Translated Novels")
 
 Features:
-1. Parses `GLOSSARY.md` and `translated_chapters/*.md` into `site/index.html` + `site/chapters_data.js`.
-2. Generates a custom 64x64 Windows icon (`reader_icon.ico` and `site/favicon.ico`) in pure Python.
-3. Maintains a persistent JSON database (`reading_progress.json`) tracking:
-   - `last_read_code`: The last chapter you were reading
-   - `read_chapters`: All chapters you have already read
-   - `scroll_positions`: Per-chapter vertical scroll position
-   - `settings`: Theme, font size/family, monologue style, and tooltip modes
-4. When launched via `Start_Reader.bat` (`py build_reader.py --serve`), runs a local server on
-   127.0.0.1 that automatically syncs all reading progress back to `reading_progress.json` on disk
-   and supports one-click live rebuilding (`POST /api/rebuild`) when new chapters are translated.
+1. Auto-discovers novel folders inside `Novels/` (via `novel.json`, `translated_chapters/`, or `raw_chapters/`).
+2. Builds a lightweight multi-novel library hub at `site/index.html` + `site/novels_data.js`.
+3. Compiles each novel's `GLOSSARY.md` and `translated_chapters/*.md` into `site/<slug>/index.html` + `site/<slug>/chapters_data.js`.
+4. Maintains isolated per-novel reading progress (`<Novel Folder>/reading_progress.json` locally and `reader_progress_db:<slug>` in browser `localStorage`).
+5. Runs a local HTTP server (`py build_reader.py --serve`) on 127.0.0.1 supporting `/api/novels`, `/api/progress?novel=<slug>`, and `/api/rebuild`.
 """
 
 from __future__ import annotations
 
 import argparse
+from dataclasses import dataclass, field
 import datetime
 import html
 import http.server
@@ -29,17 +25,29 @@ import socketserver
 import struct
 import sys
 import threading
+from urllib.parse import parse_qs, urlsplit
 import webbrowser
 from pathlib import Path
 from typing import Any
 
 ROOT_DIR = Path(__file__).resolve().parent
-RAW_CHAPTERS_DIR = ROOT_DIR / "raw_chapters"
-TRANSLATED_CHAPTERS_DIR = ROOT_DIR / "translated_chapters"
-GLOSSARY_FILE = ROOT_DIR / "GLOSSARY.md"
-PROGRESS_DB_FILE = ROOT_DIR / "reading_progress.json"
 ICON_FILE = ROOT_DIR / "reader_icon.ico"
 SITE_DIR = ROOT_DIR / "site"
+
+LEGACY_DEFAULT_SLUG = "the-path-to-ascension-begins-with-the-exam"
+VALID_SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+IGNORED_ROOT_DIRS = {
+    "site",
+    "docs",
+    "tests",
+    "__pycache__",
+    "venv",
+    ".venv",
+    "env",
+    "node_modules",
+    "build",
+    "dist",
+}
 
 MAX_API_BODY_BYTES = 64 * 1024  # 64 KB cap on local POST bodies
 _db_lock = threading.Lock()
@@ -171,13 +179,12 @@ def generate_ico_file(target_path: Path) -> None:
     target_path.write_bytes(icondir + icondirentry + image_data)
 
 
-def load_progress_db() -> dict[str, Any]:
-    """Load `reading_progress.json` or initialize defaults if missing/corrupt."""
-    default_db: dict[str, Any] = {
+def _default_progress_db() -> dict[str, Any]:
+    return {
         "last_read_code": "000",
-        "last_read_title": "Synopsis & Introduction (文案与简介)",
+        "last_read_title": "Synopsis & Introduction",
         "last_read_at": datetime.datetime.now().isoformat(timespec="seconds"),
-        "read_chapters": ["000"],
+        "read_chapters": [],
         "scroll_positions": {},
         "settings": {
             "theme": "midnight",
@@ -189,12 +196,16 @@ def load_progress_db() -> dict[str, Any]:
             "scrollMode": "paginated",
         },
     }
-    if not PROGRESS_DB_FILE.exists():
-        save_progress_db(default_db)
+
+
+def load_progress_db(progress_file: Path) -> dict[str, Any]:
+    """Load per-novel `reading_progress.json` or return clean defaults if missing/corrupt."""
+    default_db = _default_progress_db()
+    if not progress_file.exists():
         return default_db
 
     try:
-        data = json.loads(PROGRESS_DB_FILE.read_text(encoding="utf-8"))
+        data = json.loads(progress_file.read_text(encoding="utf-8"))
         if not isinstance(data, dict):
             return default_db
         for k, v in default_db.items():
@@ -204,13 +215,15 @@ def load_progress_db() -> dict[str, Any]:
         return default_db
 
 
-def save_progress_db(data: dict[str, Any]) -> dict[str, Any]:
-    """Thread-safely persist reading progress to `reading_progress.json`."""
+def save_progress_db(progress_file: Path, data: dict[str, Any]) -> dict[str, Any]:
+    """Thread-safely persist per-novel reading progress to `progress_file`."""
     with _db_lock:
-        current = {}
-        if PROGRESS_DB_FILE.exists():
+        current: dict[str, Any] = {}
+        if progress_file.exists():
             try:
-                current = json.loads(PROGRESS_DB_FILE.read_text(encoding="utf-8"))
+                loaded = json.loads(progress_file.read_text(encoding="utf-8"))
+                if isinstance(loaded, dict):
+                    current = loaded
             except Exception:
                 current = {}
 
@@ -221,7 +234,6 @@ def save_progress_db(data: dict[str, Any]) -> dict[str, Any]:
         current["last_read_at"] = datetime.datetime.now().isoformat(timespec="seconds")
 
         if isinstance(data.get("read_chapters"), list):
-            # Deduplicate while preserving sorted order
             clean_codes = sorted({str(c) for c in data["read_chapters"] if str(c).strip()})
             current["read_chapters"] = clean_codes
 
@@ -243,7 +255,8 @@ def save_progress_db(data: dict[str, Any]) -> dict[str, Any]:
                     settings[str(k)] = v
             current["settings"] = settings
 
-        PROGRESS_DB_FILE.write_text(
+        progress_file.parent.mkdir(parents=True, exist_ok=True)
+        progress_file.write_text(
             json.dumps(current, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
         )
@@ -253,6 +266,156 @@ def save_progress_db(data: dict[str, Any]) -> dict[str, Any]:
 def slugify(text: str) -> str:
     slug = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
     return slug or "entry"
+
+
+@dataclass
+class NovelConfig:
+    folder: Path
+    slug: str
+    title: str
+    title_zh: str = ""
+    author: str = ""
+    status: str = "Ongoing"
+    tags: list[str] = field(default_factory=list)
+    synopsis: str = ""
+
+    @property
+    def raw_dir(self) -> Path:
+        return self.folder / "raw_chapters"
+
+    @property
+    def translated_dir(self) -> Path:
+        return self.folder / "translated_chapters"
+
+    @property
+    def glossary_file(self) -> Path:
+        return self.folder / "GLOSSARY.md"
+
+    @property
+    def progress_file(self) -> Path:
+        return self.folder / "reading_progress.json"
+
+
+def _strip_markdown_to_plain(text: str) -> str:
+    """Strip inline tooltip syntax, markdown links, and emphasis for plain-text synopsis cards."""
+    clean = re.sub(r'\[([^\[\]]+)\]\((?:[^()]*|\([^()]*\))*\)', r"\1", text)
+    if "[" in clean and "](" in clean:
+        clean = re.sub(r"\[([^\[\]]+)\]\(.*?\)", r"\1", clean)
+    clean = re.sub(r"[`*_]", "", clean)
+    return re.sub(r"\s+", " ", clean).strip()
+
+
+def _infer_synopsis(novel_folder: Path) -> str:
+    """Extract a short plain-text synopsis from `000_Synopsis.md` (or first translated chapter) when `novel.json` omits it."""
+    t_dir = novel_folder / "translated_chapters"
+    candidates: list[Path] = []
+    if (t_dir / "000_Synopsis.md").exists():
+        candidates.append(t_dir / "000_Synopsis.md")
+    elif t_dir.exists():
+        md_files = [p for p in sorted(t_dir.glob("*.md")) if p.name.upper() != "INDEX.MD"]
+        if md_files:
+            candidates.append(md_files[0])
+
+    for candidate in candidates:
+        try:
+            raw = candidate.read_text(encoding="utf-8")
+        except Exception:
+            continue
+        paras: list[str] = []
+        buf: list[str] = []
+        for line in raw.splitlines():
+            s = line.strip()
+            if not s:
+                if buf:
+                    paras.append(" ".join(buf))
+                    buf = []
+                continue
+            if NAV_LINE_RE.match(s) or s.startswith("#") or s.startswith(">") or s in {"*", "***", "---", "* * *"}:
+                continue
+            buf.append(s)
+        if buf:
+            paras.append(" ".join(buf))
+        if paras:
+            excerpt = _strip_markdown_to_plain(" ".join(paras[:2]))
+            if len(excerpt) > 320:
+                excerpt = excerpt[:317].rsplit(" ", 1)[0] + "..."
+            return excerpt
+    return ""
+
+
+def discover_novels(root_dir: Path = ROOT_DIR) -> list[NovelConfig]:
+    """Auto-discover novel subfolders inside `root_dir`."""
+    if not root_dir.exists():
+        return []
+
+    novels: list[NovelConfig] = []
+    used_slugs: set[str] = set()
+
+    for child in sorted(root_dir.iterdir(), key=lambda p: p.name.lower()):
+        if not child.is_dir():
+            continue
+        if child.name.startswith(".") or child.name.lower() in IGNORED_ROOT_DIRS:
+            continue
+
+        meta_file = child / "novel.json"
+        has_novel_content = (
+            meta_file.exists()
+            or (child / "translated_chapters").is_dir()
+            or (child / "raw_chapters").is_dir()
+        )
+        if not has_novel_content:
+            continue
+
+        meta: dict[str, Any] = {}
+        if meta_file.exists():
+            try:
+                loaded = json.loads(meta_file.read_text(encoding="utf-8"))
+                if isinstance(loaded, dict):
+                    meta = loaded
+            except Exception:
+                meta = {}
+
+        base_slug = slugify(str(meta.get("slug") or child.name))
+        slug = base_slug
+        suffix = 2
+        while slug in used_slugs:
+            slug = f"{base_slug}-{suffix}"
+            suffix += 1
+        used_slugs.add(slug)
+
+        title = str(meta.get("title") or child.name).strip() or child.name
+        title_zh = str(meta.get("title_zh") or "").strip()
+        author = str(meta.get("author") or "").strip()
+        status = str(meta.get("status") or "Ongoing").strip()
+        raw_tags = meta.get("tags")
+        tags = [str(t).strip() for t in raw_tags if str(t).strip()] if isinstance(raw_tags, list) else []
+        synopsis = str(meta.get("synopsis") or "").strip() or _infer_synopsis(child)
+
+        novels.append(
+            NovelConfig(
+                folder=child,
+                slug=slug,
+                title=title,
+                title_zh=title_zh,
+                author=author,
+                status=status,
+                tags=tags,
+                synopsis=synopsis,
+            )
+        )
+
+    return sorted(novels, key=lambda n: n.slug)
+
+
+def resolve_novel_by_slug(root_dir: Path, slug: str) -> NovelConfig | None:
+    """Safely resolve a discovered novel by slug, rejecting traversal or unknown slugs."""
+    clean = (slug or "").strip()
+    if not clean or not VALID_SLUG_RE.match(clean):
+        return None
+    for novel in discover_novels(root_dir):
+        if novel.slug == clean:
+            return novel
+    return None
 
 
 def parse_glossary(glossary_path: Path) -> tuple[list[dict[str, str]], list[tuple[str, str]]]:
@@ -708,9 +871,13 @@ def collect_all_chapters(
     translated_dir: Path,
     processor: InlineProcessor,
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-    raw_files = sorted(
-        (p for p in raw_dir.glob("*.md") if p.name.upper() != "INDEX.MD"),
-        key=parse_chapter_sort_key,
+    raw_files = (
+        sorted(
+            (p for p in raw_dir.glob("*.md") if p.name.upper() != "INDEX.MD"),
+            key=parse_chapter_sort_key,
+        )
+        if raw_dir.exists()
+        else []
     )
     translated_map: dict[str, Path] = {}
     translated_num_map: dict[int, Path] = {}
@@ -837,7 +1004,7 @@ READER_HTML_TEMPLATE = """<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Path to Ascension Begins with the Exam — Local Reader</title>
+  <title>__PAGE_TITLE_HTML__</title>
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
@@ -1064,8 +1231,19 @@ READER_HTML_TEMPLATE = """<!DOCTYPE html>
     class="sticky top-0 z-40 backdrop-blur-md border-b px-4 py-2.5"
   >
     <div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
-      <!-- Left: Book Title & Chapter Overview Button -->
-      <div class="flex items-center gap-2.5">
+      <!-- Left: Library Back Link, Book Title & Chapter Overview Button -->
+      <div class="flex items-center gap-2">
+        <a
+          href="../index.html"
+          style="border-color: var(--reader-border); background-color: var(--reader-bg);"
+          class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-xs font-medium hover:opacity-80 transition"
+          title="Return to Translated Novels Library"
+        >
+          <span>←</span>
+          <span>📚</span>
+          <span class="hidden md:inline">Library</span>
+        </a>
+
         <button
           onclick="toggleModal('index-modal')"
           style="border-color: var(--reader-border); background-color: var(--reader-bg);"
@@ -1077,7 +1255,7 @@ READER_HTML_TEMPLATE = """<!DOCTYPE html>
 
         <div class="hidden sm:block pl-1">
           <div class="flex items-center gap-2 text-xs font-medium opacity-75">
-            <span>《飞升从考试开始》</span>
+            <span>__HEADER_SUBTITLE_HTML__</span>
             <span>•</span>
             <span id="header-read-counter" class="font-semibold" style="color: var(--reader-accent);">0 Read</span>
           </div>
@@ -1506,15 +1684,24 @@ READER_HTML_TEMPLATE = """<!DOCTYPE html>
     document.write('<script src="chapters_data.js?v=' + Date.now() + '"><\\/script>');
   </script>
   <script>
+    const NOVEL_META = __NOVEL_CONFIG_JSON__;
+    const NOVEL_SLUG = NOVEL_META.slug;
+    const STORAGE_KEY = "__STORAGE_KEY__";
+    const ALLOW_LEGACY_STORAGE_MIGRATION = __ALLOW_LEGACY_BOOL__;
+    const IS_LOCAL_SERVER = (
+      window.location.protocol.startsWith("http") &&
+      (window.location.hostname === "127.0.0.1" || window.location.hostname === "localhost")
+    );
+
     const GLOSSARY_ENTRIES = window.READER_DATA.glossaryEntries || [];
     const TRANSLATED_CHAPTERS = window.READER_DATA.translatedChapters || [];
     const ALL_CHAPTERS_META = window.READER_DATA.allChaptersMeta || [];
 
-    // Load initial DB state from `reading_progress.json` (embedded + synced via /api/progress)
+    // Load initial DB state from per-novel `reading_progress.json` (embedded + synced via /api/progress?novel=<slug>)
     let progressDB = window.READER_DATA.initialProgress || {
       last_read_code: "000",
       last_read_title: "Synopsis & Introduction",
-      read_chapters: ["000"],
+      read_chapters: [],
       scroll_positions: {},
       settings: {}
     };
@@ -1539,9 +1726,9 @@ READER_HTML_TEMPLATE = """<!DOCTYPE html>
 
     async function fetchLatestProgressFromServer() {
       let serverLoaded = false;
-      if (window.location.protocol.startsWith("http")) {
+      if (IS_LOCAL_SERVER) {
         try {
-          const resp = await fetch("/api/progress", { cache: "no-store" });
+          const resp = await fetch("/api/progress?novel=" + encodeURIComponent(NOVEL_SLUG), { cache: "no-store" });
           if (resp.ok) {
             const serverData = await resp.json();
             progressDB = serverData;
@@ -1551,8 +1738,15 @@ READER_HTML_TEMPLATE = """<!DOCTYPE html>
         } catch (_) {}
       }
       if (!serverLoaded) {
-        // Fallback to localStorage if opened via file:// or static web hosting (e.g. GitHub Pages)
-        const localRaw = localStorage.getItem("reader_progress_db");
+        // Fallback to per-novel localStorage if opened via file:// or static web hosting (e.g. GitHub Pages)
+        let localRaw = localStorage.getItem(STORAGE_KEY);
+        if (!localRaw && ALLOW_LEGACY_STORAGE_MIGRATION) {
+          const legacyRaw = localStorage.getItem("reader_progress_db");
+          if (legacyRaw) {
+            localRaw = legacyRaw;
+            localStorage.setItem(STORAGE_KEY, legacyRaw);
+          }
+        }
         if (localRaw) {
           try {
             progressDB = JSON.parse(localRaw);
@@ -1564,12 +1758,12 @@ READER_HTML_TEMPLATE = """<!DOCTYPE html>
 
     function syncProgressToDisk() {
       progressDB.read_chapters = Array.from(readChaptersSet);
-      localStorage.setItem("reader_progress_db", JSON.stringify(progressDB));
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(progressDB));
 
-      if (window.location.protocol.startsWith("http")) {
+      if (IS_LOCAL_SERVER) {
         clearTimeout(saveTimer);
         saveTimer = setTimeout(() => {
-          fetch("/api/progress", {
+          fetch("/api/progress?novel=" + encodeURIComponent(NOVEL_SLUG), {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify(progressDB)
@@ -1582,14 +1776,14 @@ READER_HTML_TEMPLATE = """<!DOCTYPE html>
     async function triggerLiveRebuild() {
       const btn = document.getElementById("rebuild-btn");
       btn.textContent = "⏳ Syncing...";
-      if (!window.location.protocol.startsWith("http")) {
+      if (!IS_LOCAL_SERVER) {
         const url = new URL(window.location.href);
         url.searchParams.set("t", Date.now());
         window.location.href = url.toString();
         return;
       }
       try {
-        await fetch("/api/rebuild", { method: "POST" });
+        await fetch("/api/rebuild?novel=" + encodeURIComponent(NOVEL_SLUG), { method: "POST" });
       } catch (_) {}
       // Force hard refresh with cache-busting timestamp
       const url = new URL(window.location.href);
@@ -2305,27 +2499,398 @@ READER_HTML_TEMPLATE = """<!DOCTYPE html>
 """
 
 
-def build_site() -> tuple[int, int, int]:
-    """
-    Build `site/index.html`, `site/chapters_data.js`, `reader_icon.ico`, and `site/favicon.ico`
-    from `GLOSSARY.md`, `translated_chapters/`, and `reading_progress.json`.
-    """
-    SITE_DIR.mkdir(parents=True, exist_ok=True)
-    TRANSLATED_CHAPTERS_DIR.mkdir(parents=True, exist_ok=True)
+LIBRARY_HTML_TEMPLATE = """<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Translated Novels</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body[data-reader-theme="sepia"] {
+      --reader-bg: #f4ecd8;
+      --reader-card: #fbf6e9;
+      --reader-fg: #2c221e;
+      --reader-muted: #6e5a4f;
+      --reader-border: #dfd3b8;
+      --reader-accent: #8c4a27;
+      --reader-pill-bg: rgba(140, 74, 39, 0.11);
+    }
+    body[data-reader-theme="midnight"] {
+      --reader-bg: #0d1117;
+      --reader-card: #161b22;
+      --reader-fg: #e6edf3;
+      --reader-muted: #8b949e;
+      --reader-border: #30363d;
+      --reader-accent: #58a6ff;
+      --reader-pill-bg: rgba(88, 166, 255, 0.13);
+    }
+    body[data-reader-theme="jade"] {
+      --reader-bg: #0f1915;
+      --reader-card: #15241e;
+      --reader-fg: #e2f1ea;
+      --reader-muted: #84a597;
+      --reader-border: #253d33;
+      --reader-accent: #34d399;
+      --reader-pill-bg: rgba(52, 211, 153, 0.13);
+    }
+    body[data-reader-theme="light"] {
+      --reader-bg: #f8fafc;
+      --reader-card: #ffffff;
+      --reader-fg: #0f172a;
+      --reader-muted: #64748b;
+      --reader-border: #e2e8f0;
+      --reader-accent: #2563eb;
+      --reader-pill-bg: rgba(37, 99, 235, 0.10);
+    }
+  </style>
+</head>
+<body
+  data-reader-theme="midnight"
+  style="background-color: var(--reader-bg); color: var(--reader-fg);"
+  class="antialiased min-h-screen flex flex-col transition-colors duration-200"
+>
+  <!-- Top Sticky Header -->
+  <header
+    style="background-color: color-mix(in srgb, var(--reader-card) 92%, transparent); border-color: var(--reader-border);"
+    class="sticky top-0 z-40 backdrop-blur-md border-b px-4 py-3"
+  >
+    <div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <span class="text-xl">📚</span>
+        <div>
+          <h1 class="text-base sm:text-lg font-bold tracking-tight">Translated Novels</h1>
+          <p class="text-xs opacity-70 hidden sm:block">Web novel translation library &amp; interactive glossary reader</p>
+        </div>
+      </div>
 
-    # Generate custom Windows .ico icon in project root and site favicon
-    if not ICON_FILE.exists():
-        generate_ico_file(ICON_FILE)
-    generate_ico_file(SITE_DIR / "favicon.ico")
+      <div class="flex items-center gap-2">
+        <button
+          id="library-sync-btn"
+          onclick="syncLibrary()"
+          style="border-color: var(--reader-border); background-color: var(--reader-bg);"
+          class="hidden items-center gap-1.5 px-3 py-1.5 rounded-lg border text-xs font-medium hover:opacity-80 transition"
+          title="Re-scan novel folders and rebuild site"
+        >
+          <span>🔄</span>
+          <span>Sync Library</span>
+        </button>
 
-    progress_data = load_progress_db()
-    glossary_entries, auto_links = parse_glossary(GLOSSARY_FILE)
+        <div
+          style="background-color: var(--reader-bg); border-color: var(--reader-border);"
+          class="flex items-center p-0.5 rounded-lg border text-xs"
+        >
+          <button onclick="setLibraryTheme('midnight')" id="theme-btn-midnight" class="px-2 py-1 rounded-md transition" title="Midnight Ink">🌙</button>
+          <button onclick="setLibraryTheme('sepia')" id="theme-btn-sepia" class="px-2 py-1 rounded-md transition" title="Parchment Sepia">📜</button>
+          <button onclick="setLibraryTheme('jade')" id="theme-btn-jade" class="px-2 py-1 rounded-md transition" title="Immortal Jade">🎋</button>
+          <button onclick="setLibraryTheme('light')" id="theme-btn-light" class="px-2 py-1 rounded-md transition" title="Alabaster Light">☀️</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 px-4 py-8 sm:py-10">
+    <div class="max-w-5xl mx-auto">
+      <!-- Stats & Search Bar -->
+      <div
+        style="background-color: var(--reader-card); border-color: var(--reader-border);"
+        class="rounded-2xl border p-5 sm:p-6 mb-8 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+      >
+        <div>
+          <div class="text-xs font-semibold uppercase tracking-wider mb-1" style="color: var(--reader-accent);">
+            Library Overview
+          </div>
+          <div id="library-stats" class="text-sm sm:text-base font-semibold">
+            Loading novels...
+          </div>
+        </div>
+
+        <div class="w-full sm:w-72">
+          <input
+            id="novel-search"
+            type="text"
+            placeholder="🔍 Search novels, authors, tags..."
+            oninput="renderNovelGrid()"
+            style="background-color: var(--reader-bg); border-color: var(--reader-border); color: var(--reader-fg);"
+            class="w-full px-3.5 py-2 rounded-xl border text-xs sm:text-sm outline-none"
+          />
+        </div>
+      </div>
+
+      <!-- Novels Grid -->
+      <div id="novels-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+    </div>
+  </main>
+
+  <footer class="px-4 py-6 text-center text-xs opacity-60 border-t" style="border-color: var(--reader-border);">
+    Translated Novels • Built with zero-dependency static HTML &amp; interactive glossary tooltips
+  </footer>
+
+  <script>
+    document.write('<script src="novels_data.js?v=' + Date.now() + '"><\\/script>');
+  </script>
+  <script>
+    const LIBRARY_DATA = window.NOVELS_LIBRARY_DATA || { novels: [] };
+    const NOVELS = LIBRARY_DATA.novels || [];
+    const IS_LOCAL_SERVER = (
+      window.location.protocol.startsWith("http") &&
+      (window.location.hostname === "127.0.0.1" || window.location.hostname === "localhost")
+    );
+    const progressBySlug = {};
+
+    function escapeHtml(str) {
+      if (!str) return "";
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    function setLibraryTheme(theme) {
+      document.body.setAttribute("data-reader-theme", theme);
+      localStorage.setItem("reader_theme", theme);
+      ["midnight", "sepia", "jade", "light"].forEach(t => {
+        const btn = document.getElementById("theme-btn-" + t);
+        if (!btn) return;
+        if (t === theme) {
+          btn.style.backgroundColor = "var(--reader-card)";
+          btn.style.boxShadow = "0 1px 2px rgba(0,0,0,0.12)";
+        } else {
+          btn.style.backgroundColor = "transparent";
+          btn.style.boxShadow = "none";
+        }
+      });
+    }
+
+    function readLocalProgressForNovel(novel) {
+      const key = "reader_progress_db:" + novel.slug;
+      let raw = localStorage.getItem(key);
+      if (!raw && novel.allowLegacyMigration) {
+        raw = localStorage.getItem("reader_progress_db");
+      }
+      if (raw) {
+        try {
+          return JSON.parse(raw);
+        } catch (_) {}
+      }
+      return novel.initialProgress || null;
+    }
+
+    async function hydrateProgress() {
+      for (const novel of NOVELS) {
+        progressBySlug[novel.slug] = readLocalProgressForNovel(novel);
+        if (IS_LOCAL_SERVER) {
+          try {
+            const resp = await fetch("/api/progress?novel=" + encodeURIComponent(novel.slug), { cache: "no-store" });
+            if (resp.ok) {
+              progressBySlug[novel.slug] = await resp.json();
+            }
+          } catch (_) {}
+        }
+      }
+      renderNovelGrid();
+    }
+
+    async function syncLibrary() {
+      const btn = document.getElementById("library-sync-btn");
+      if (btn) btn.textContent = "⏳ Syncing...";
+      if (IS_LOCAL_SERVER) {
+        try {
+          await fetch("/api/rebuild", { method: "POST" });
+        } catch (_) {}
+      }
+      const url = new URL(window.location.href);
+      url.searchParams.set("t", Date.now());
+      window.location.href = url.toString();
+    }
+
+    function renderStats() {
+      const totalNovels = NOVELS.length;
+      const totalChapters = NOVELS.reduce((acc, n) => acc + (n.translatedCount || 0), 0);
+      const totalWords = NOVELS.reduce((acc, n) => acc + (n.totalWords || 0), 0);
+      const statsEl = document.getElementById("library-stats");
+      statsEl.textContent = `${totalNovels} ${totalNovels === 1 ? "Novel" : "Novels"} • ${totalChapters.toLocaleString()} Translated Chapters • ${totalWords.toLocaleString()} Words`;
+    }
+
+    function renderNovelGrid() {
+      const q = (document.getElementById("novel-search").value || "").trim().toLowerCase();
+      const grid = document.getElementById("novels-grid");
+
+      const filtered = NOVELS.filter(n => {
+        if (!q) return true;
+        const haystack = [
+          n.title,
+          n.titleZh,
+          n.author,
+          n.status,
+          n.synopsis,
+          ...(n.tags || [])
+        ].join(" ").toLowerCase();
+        return haystack.includes(q);
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div style="background-color: var(--reader-card); border-color: var(--reader-border);" class="col-span-full rounded-2xl border p-10 text-center">
+            <h2 class="text-lg font-bold mb-1">No matching novels found</h2>
+            <p class="text-xs opacity-70">Add a novel folder under <code>Novels/</code> and run <code>build_reader.py</code>.</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(novel => {
+        const prog = progressBySlug[novel.slug];
+        const readList = (prog && Array.isArray(prog.read_chapters)) ? prog.read_chapters : [];
+        const readCount = readList.length;
+        const lastCode = prog && prog.last_read_code ? prog.last_read_code : null;
+        const hasStarted = readCount > 0;
+
+        const totalCh = novel.totalCount || novel.translatedCount || 0;
+        const transCh = novel.translatedCount || 0;
+        const pct = totalCh > 0 ? Math.min(100, Math.round((transCh / totalCh) * 100)) : 0;
+
+        const tagsHtml = (novel.tags || []).map(tag => `
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-medium" style="background-color: var(--reader-pill-bg); color: var(--reader-accent);">
+            ${escapeHtml(tag)}
+          </span>
+        `).join("");
+
+        const metaParts = [];
+        if (novel.titleZh) metaParts.push(escapeHtml(novel.titleZh));
+        if (novel.author) metaParts.push("by " + escapeHtml(novel.author));
+
+        return `
+          <article
+            style="background-color: var(--reader-card); border-color: var(--reader-border);"
+            class="rounded-2xl border p-6 shadow-sm flex flex-col justify-between transition hover:shadow-md"
+          >
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  ${tagsHtml}
+                </div>
+                ${novel.status ? `
+                  <span class="px-2.5 py-0.5 rounded-md border text-xs font-semibold opacity-85" style="border-color: var(--reader-border);">
+                    ${escapeHtml(novel.status)}
+                  </span>
+                ` : ""}
+              </div>
+
+              <h2 class="text-xl font-bold tracking-tight mb-1">
+                <a href="./${encodeURIComponent(novel.slug)}/" class="hover:underline">${escapeHtml(novel.title)}</a>
+              </h2>
+              ${metaParts.length > 0 ? `<div class="text-xs sm:text-sm opacity-75 mb-3">${metaParts.join(" • ")}</div>` : ""}
+
+              ${novel.synopsis ? `<p class="text-xs sm:text-sm opacity-85 leading-relaxed mb-5">${escapeHtml(novel.synopsis)}</p>` : ""}
+            </div>
+
+            <div class="pt-4 border-t space-y-3" style="border-color: var(--reader-border);">
+              <div class="flex flex-wrap items-center justify-between gap-2 text-xs opacity-80">
+                <span>📑 <strong>${transCh}</strong> / ${totalCh} Chapters (${pct}%)</span>
+                <span>✍️ ${(novel.totalWords || 0).toLocaleString()} words • 👥 ${novel.glossaryCount || 0} glossary</span>
+              </div>
+
+              <div class="w-full h-1.5 rounded-full overflow-hidden" style="background-color: var(--reader-bg);">
+                <div class="h-full rounded-full" style="width: ${pct}%; background-color: var(--reader-accent);"></div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+                <div class="text-xs font-medium">
+                  ${hasStarted
+                    ? `<span style="color: var(--reader-accent);">📍 ${readCount} Read${lastCode ? ` • Last #${escapeHtml(lastCode)}` : ""}</span>`
+                    : `<span class="opacity-65">✨ Not started yet</span>`
+                  }
+                </div>
+
+                <a
+                  href="./${encodeURIComponent(novel.slug)}/"
+                  style="background-color: var(--reader-accent); color: #fff;"
+                  class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold hover:opacity-90 transition shadow-sm"
+                >
+                  ${hasStarted ? "Continue Reading →" : "Read Novel →"}
+                </a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function initLibrary() {
+      const savedTheme = localStorage.getItem("reader_theme") || "midnight";
+      setLibraryTheme(savedTheme);
+      if (IS_LOCAL_SERVER) {
+        const syncBtn = document.getElementById("library-sync-btn");
+        if (syncBtn) {
+          syncBtn.classList.remove("hidden");
+          syncBtn.classList.add("flex");
+        }
+      }
+      renderStats();
+      renderNovelGrid();
+      hydrateProgress();
+    }
+
+    initLibrary();
+  </script>
+</body>
+</html>
+"""
+
+
+def _safe_inline_json(obj: Any) -> str:
+    return json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
+
+
+def render_reader_html(novel: NovelConfig) -> str:
+    """Render `READER_HTML_TEMPLATE` populated with `novel`'s title, slug, and storage key."""
+    page_title = html.escape(f"{novel.title} — Translated Novels")
+    header_sub = html.escape(novel.title_zh or novel.author or novel.title)
+    storage_key = f"reader_progress_db:{novel.slug}"
+    allow_legacy = novel.slug == LEGACY_DEFAULT_SLUG
+    novel_cfg = {
+        "slug": novel.slug,
+        "title": novel.title,
+        "titleZh": novel.title_zh,
+        "author": novel.author,
+        "allowLegacyMigration": allow_legacy,
+    }
+    return (
+        READER_HTML_TEMPLATE.replace("__PAGE_TITLE_HTML__", page_title)
+        .replace("__HEADER_SUBTITLE_HTML__", header_sub)
+        .replace("__NOVEL_CONFIG_JSON__", _safe_inline_json(novel_cfg))
+        .replace("__STORAGE_KEY__", storage_key)
+        .replace("__ALLOW_LEGACY_BOOL__", "true" if allow_legacy else "false")
+    )
+
+
+def build_novel_site(novel: NovelConfig, site_root: Path = SITE_DIR) -> dict[str, Any]:
+    """Compile a single novel folder into `site_root/<novel.slug>/` and return its library summary."""
+    novel_site_dir = site_root / novel.slug
+    novel_site_dir.mkdir(parents=True, exist_ok=True)
+    generate_ico_file(novel_site_dir / "favicon.ico")
+
+    progress_data = load_progress_db(novel.progress_file)
+    glossary_entries, auto_links = parse_glossary(novel.glossary_file)
     processor = InlineProcessor(glossary_entries, auto_links)
     all_chapters_meta, translated_chapters = collect_all_chapters(
-        RAW_CHAPTERS_DIR, TRANSLATED_CHAPTERS_DIR, processor
+        novel.raw_dir, novel.translated_dir, processor
     )
 
     payload = {
+        "novel": {
+            "slug": novel.slug,
+            "title": novel.title,
+            "titleZh": novel.title_zh,
+            "author": novel.author,
+            "status": novel.status,
+            "tags": novel.tags,
+            "synopsis": novel.synopsis,
+        },
         "glossaryEntries": glossary_entries,
         "allChaptersMeta": all_chapters_meta,
         "translatedChapters": translated_chapters,
@@ -2333,10 +2898,56 @@ def build_site() -> tuple[int, int, int]:
     }
 
     data_js = "window.READER_DATA = " + json.dumps(payload, ensure_ascii=False, indent=2) + ";\n"
-    (SITE_DIR / "chapters_data.js").write_text(data_js, encoding="utf-8")
-    (SITE_DIR / "index.html").write_text(READER_HTML_TEMPLATE, encoding="utf-8")
+    (novel_site_dir / "chapters_data.js").write_text(data_js, encoding="utf-8")
+    (novel_site_dir / "index.html").write_text(render_reader_html(novel), encoding="utf-8")
 
-    return len(translated_chapters), len(all_chapters_meta), len(glossary_entries)
+    total_words = sum(int(ch.get("words", 0)) for ch in all_chapters_meta if ch.get("status") == "translated")
+    return {
+        "slug": novel.slug,
+        "title": novel.title,
+        "titleZh": novel.title_zh,
+        "author": novel.author,
+        "status": novel.status,
+        "tags": novel.tags,
+        "synopsis": novel.synopsis,
+        "translatedCount": len(translated_chapters),
+        "totalCount": len(all_chapters_meta),
+        "totalWords": total_words,
+        "glossaryCount": len(glossary_entries),
+        "allowLegacyMigration": novel.slug == LEGACY_DEFAULT_SLUG,
+        "initialProgress": {
+            "last_read_code": progress_data.get("last_read_code", "000"),
+            "read_chapters": progress_data.get("read_chapters", []),
+        },
+    }
+
+
+def build_all_sites(root_dir: Path = ROOT_DIR) -> list[dict[str, Any]]:
+    """
+    Discover all novel subfolders under `root_dir`, build each novel's reader under `site/<slug>/`,
+    and generate the multi-novel library hub at `site/index.html` + `site/novels_data.js`.
+    """
+    site_root = root_dir / "site"
+    site_root.mkdir(parents=True, exist_ok=True)
+
+    icon_path = root_dir / "reader_icon.ico"
+    if not icon_path.exists():
+        generate_ico_file(icon_path)
+    generate_ico_file(site_root / "favicon.ico")
+
+    novels = discover_novels(root_dir)
+    summaries: list[dict[str, Any]] = []
+    for novel in novels:
+        summaries.append(build_novel_site(novel, site_root))
+
+    library_payload = {
+        "generatedAt": datetime.datetime.now().isoformat(timespec="seconds"),
+        "novels": summaries,
+    }
+    manifest_js = "window.NOVELS_LIBRARY_DATA = " + json.dumps(library_payload, ensure_ascii=False, indent=2) + ";\n"
+    (site_root / "novels_data.js").write_text(manifest_js, encoding="utf-8")
+    (site_root / "index.html").write_text(LIBRARY_HTML_TEMPLATE, encoding="utf-8")
+    return summaries
 
 
 def find_available_port(start_port: int = 8080) -> int:
@@ -2347,20 +2958,18 @@ def find_available_port(start_port: int = 8080) -> int:
     return start_port
 
 
-def serve_site(port: int = 8080) -> None:
-    """Run local HTTP server with `/api/progress` JSON DB sync and `/api/rebuild` support."""
-    actual_port = find_available_port(port)
+def make_request_handler(root_dir: Path = ROOT_DIR) -> type[http.server.SimpleHTTPRequestHandler]:
+    """Create an HTTP request handler serving `root_dir / 'site'` and per-novel JSON sync routes."""
+    site_root = root_dir / "site"
 
     class ReaderRequestHandler(http.server.SimpleHTTPRequestHandler):
         def __init__(self, *args: Any, **kwargs: Any) -> None:
-            super().__init__(*args, directory=str(SITE_DIR), **kwargs)
+            super().__init__(*args, directory=str(site_root), **kwargs)
 
         def log_message(self, format: str, *args: Any) -> None:
-            # Keep console output clean; only log rebuilds or errors
             pass
 
         def end_headers(self) -> None:
-            # Prevent browser caching of any served files so fresh chapters and live rebuilds are always seen
             self.send_header("Cache-Control", "no-cache, no-store, must-revalidate")
             self.send_header("Pragma", "no-cache")
             self.send_header("Expires", "0")
@@ -2374,32 +2983,50 @@ def serve_site(port: int = 8080) -> None:
             self.end_headers()
             self.wfile.write(body)
 
+        def _extract_novel_param(self) -> str:
+            parsed = urlsplit(self.path)
+            params = parse_qs(parsed.query)
+            vals = params.get("novel")
+            return vals[0].strip() if vals else ""
+
         def do_GET(self) -> None:
-            if self.path.startswith("/api/progress"):
-                self._send_json(200, load_progress_db())
+            parsed = urlsplit(self.path)
+            if parsed.path == "/api/novels":
+                novels = [
+                    {"slug": n.slug, "title": n.title, "titleZh": n.title_zh, "author": n.author}
+                    for n in discover_novels(root_dir)
+                ]
+                self._send_json(200, {"novels": novels})
                 return
-            if self.path.startswith("/api/rebuild"):
+
+            if parsed.path == "/api/progress":
+                slug = self._extract_novel_param()
+                novel = resolve_novel_by_slug(root_dir, slug)
+                if novel is None:
+                    self._send_json(404, {"error": "Unknown novel slug"})
+                    return
+                self._send_json(200, load_progress_db(novel.progress_file))
+                return
+
+            if parsed.path == "/api/rebuild":
                 try:
-                    t_count, total_count, g_count = build_site()
-                    print(
-                        f"[Sync] Rebuilt site: {t_count}/{total_count} chapters, {g_count} glossary entries."
-                    )
-                    self._send_json(
-                        200,
-                        {
-                            "ok": True,
-                            "translated": t_count,
-                            "total": total_count,
-                            "glossary": g_count,
-                        },
-                    )
+                    summaries = build_all_sites(root_dir)
+                    print(f"[Sync] Rebuilt library: {len(summaries)} novel(s).")
+                    self._send_json(200, {"ok": True, "novels": len(summaries), "summaries": summaries})
                 except Exception as exc:
                     self._send_json(500, {"error": str(exc)})
                 return
+
             super().do_GET()
 
         def do_POST(self) -> None:
-            if self.path.startswith("/api/progress"):
+            parsed = urlsplit(self.path)
+            if parsed.path == "/api/progress":
+                slug = self._extract_novel_param()
+                novel = resolve_novel_by_slug(root_dir, slug)
+                if novel is None:
+                    self._send_json(404, {"error": "Unknown novel slug"})
+                    return
                 try:
                     length = int(self.headers.get("Content-Length", "0"))
                     if length <= 0 or length > MAX_API_BODY_BYTES:
@@ -2407,51 +3034,51 @@ def serve_site(port: int = 8080) -> None:
                         return
                     raw_body = self.rfile.read(length)
                     incoming = json.loads(raw_body.decode("utf-8"))
-                    saved = save_progress_db(incoming)
+                    if not isinstance(incoming, dict):
+                        self._send_json(400, {"error": "Payload must be a JSON object"})
+                        return
+                    saved = save_progress_db(novel.progress_file, incoming)
                     self._send_json(200, saved)
                 except Exception as exc:
                     self._send_json(500, {"error": str(exc)})
                 return
 
-            if self.path.startswith("/api/rebuild"):
+            if parsed.path == "/api/rebuild":
                 try:
-                    t_count, total_count, g_count = build_site()
-                    print(
-                        f"[Sync] Rebuilt site: {t_count}/{total_count} chapters, {g_count} glossary entries."
-                    )
-                    self._send_json(
-                        200,
-                        {
-                            "ok": True,
-                            "translated": t_count,
-                            "total": total_count,
-                            "glossary": g_count,
-                        },
-                    )
+                    summaries = build_all_sites(root_dir)
+                    print(f"[Sync] Rebuilt library: {len(summaries)} novel(s).")
+                    self._send_json(200, {"ok": True, "novels": len(summaries), "summaries": summaries})
                 except Exception as exc:
                     self._send_json(500, {"error": str(exc)})
                 return
 
             self._send_json(404, {"error": "Not found"})
 
-    # Generate a Windows Internet Shortcut (.url) with the custom .ico icon so the user has an iconized launcher
-    shortcut_url_file = ROOT_DIR / "Open Reader (Icon).url"
+    return ReaderRequestHandler
+
+
+def serve_site(port: int = 8080, root_dir: Path = ROOT_DIR) -> None:
+    """Run local HTTP server with per-novel `/api/progress?novel=<slug>` JSON DB sync and `/api/rebuild` support."""
+    actual_port = find_available_port(port)
+    icon_path = root_dir / "reader_icon.ico"
+    handler_cls = make_request_handler(root_dir)
+
+    shortcut_url_file = root_dir / "Open Novels Library (Icon).url"
     url = f"http://127.0.0.1:{actual_port}/index.html"
     shortcut_content = (
         "[InternetShortcut]\r\n"
         f"URL={url}\r\n"
-        f"IconFile={ICON_FILE}\r\n"
+        f"IconFile={icon_path}\r\n"
         "IconIndex=0\r\n"
     )
     shortcut_url_file.write_text(shortcut_content, encoding="utf-8")
 
     socketserver.TCPServer.allow_reuse_address = True
-    with socketserver.TCPServer(("127.0.0.1", actual_port), ReaderRequestHandler) as httpd:
-        print(f"  - Progress DB:                  {PROGRESS_DB_FILE}")
-        print(f"  - Custom Icon:                  {ICON_FILE}")
-        print(f"  - Live Reader URL:              {url}")
+    with socketserver.TCPServer(("127.0.0.1", actual_port), handler_cls) as httpd:
+        print(f"  - Custom Icon:                  {icon_path}")
+        print(f"  - Live Library URL:             {url}")
         print("\n[Server Running] Opening browser... Keep this window open while reading so")
-        print("your reading progress & last-read chapter automatically save to reading_progress.json!")
+        print("each novel's reading progress automatically saves to its own reading_progress.json!")
         print("(Press Ctrl+C at any time to stop the server.)")
         webbrowser.open(url)
         try:
@@ -2462,12 +3089,12 @@ def serve_site(port: int = 8080) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Convert translated Markdown chapters and GLOSSARY.md into the local HTML reader website."
+        description="Build the multi-novel Translated Novels library and per-novel interactive HTML readers."
     )
     parser.add_argument(
         "--serve",
         action="store_true",
-        help="Start the local progress-sync server and open the reader website in your default browser.",
+        help="Start the local progress-sync server and open the Translated Novels library in your default browser.",
     )
     parser.add_argument(
         "--port",
@@ -2477,16 +3104,18 @@ def main() -> int:
     )
     args = parser.parse_args()
 
-    t_count, total_count, g_count = build_site()
-    print(
-        f"Built reader website in {SITE_DIR}:\n"
-        f"  - Translated chapters compiled: {t_count} / {total_count}\n"
-        f"  - Glossary entries linked:      {g_count}\n"
-        f"  - Entry point:                  {SITE_DIR / 'index.html'}"
-    )
+    summaries = build_all_sites(ROOT_DIR)
+    print(f"Built Translated Novels library in {SITE_DIR} ({len(summaries)} novel(s)):")
+    for s in summaries:
+        print(
+            f"  - [{s['slug']}] {s['title']}: "
+            f"{s['translatedCount']} / {s['totalCount']} chapters, "
+            f"{s['glossaryCount']} glossary entries"
+        )
+    print(f"  - Library Homepage:             {SITE_DIR / 'index.html'}")
 
     if args.serve:
-        serve_site(args.port)
+        serve_site(args.port, ROOT_DIR)
     return 0
 
 

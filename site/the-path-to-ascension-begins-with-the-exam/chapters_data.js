@@ -1,4 +1,18 @@
 window.READER_DATA = {
+  "novel": {
+    "slug": "the-path-to-ascension-begins-with-the-exam",
+    "title": "The Path to Ascension Begins with the Exam",
+    "titleZh": "《飞升从考试开始》",
+    "author": "雾入 (Wu Ru)",
+    "status": "Completed",
+    "tags": [
+      "Xianxia",
+      "Comedy",
+      "Academy",
+      "Sect Building"
+    ],
+    "synopsis": "After grinding relentlessly for several lifetimes only for his sect to perish every time, Zhou Hui decides to retire early as a salted-fish slacker and squander his fortune—accidentally dragging his disciples, his sect, and the entire cultivation world into standardized exams and collective ascension."
+  },
   "glossaryEntries": [
     {
       "id": "char-zhou-hui",
@@ -10718,7 +10732,7 @@ window.READER_DATA = {
   "initialProgress": {
     "last_read_code": "212",
     "last_read_title": "Chapter 212: Fox Borrowing the Tiger's Might",
-    "last_read_at": "2026-10-28T04:26:07",
+    "last_read_at": "2026-10-28T04:26:21",
     "read_chapters": [
       "000",
       "001",
@@ -10983,7 +10997,7 @@ window.READER_DATA = {
       "209": 26477,
       "210": 20076,
       "211": 19798,
-      "212": 0
+      "212": 15500
     },
     "settings": {
       "theme": "midnight",

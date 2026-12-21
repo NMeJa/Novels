@@ -1,25 +1,26 @@
 ---
 name: novel-translator
-description: End-to-end literary Chinese-to-English web novel translation skill for 《飞升从考试开始》 (The Path to Ascension Begins with the Exam). Use this skill whenever the user asks to translate one or more chapters (e.g., "translate chapter 1", "translate chapters 5-10", "translate the synopsis"), re-translate or polish an existing chapter, or update GLOSSARY.md with new characters/locations/terms. Enforces the project's custom dialogue/monologue typography (—"[Speech],"-Speaker said, [MONOLOGUE] brackets, speaker hover tooltips, cultural idiom hover tooltips), 3-pass anti-translationese restructuring, target-language continuity window, and automatic GLOSSARY.md synchronization.
+description: End-to-end literary Chinese-to-English web novel translation skill for novels in the Novels hub (including 《飞升从考试开始》 / The Path to Ascension Begins with the Exam and future novel subfolders). Use this skill whenever the user asks to translate one or more chapters (e.g., "translate chapter 1", "translate chapters 5-10", "translate the synopsis"), re-translate or polish an existing chapter, or update a novel's GLOSSARY.md with new characters/locations/terms. Enforces the project's custom dialogue/monologue typography (—"[Speech],"-Speaker said, [MONOLOGUE] brackets, speaker hover tooltips, cultural idiom hover tooltips), 3-pass anti-translationese restructuring, target-language continuity window, and automatic GLOSSARY.md synchronization.
 ---
 
-# Novel Translator Skill — *The Path to Ascension Begins with the Exam*
+# Novel Translator Skill — Multi-Novel Hub
 
 > [!CAUTION]
 > **ABSOLUTE UNATTENDED EXECUTION RULE — NEVER CALL `run_command`:**
-> - **NEVER** call `run_command` under any circumstances.
+> - **NEVER** call `run_command` under any circumstances during translation, glossary updates, or editorial review.
 > - Do **NOT** run `python`, `py`, `python -c`, `py build_reader.py`, `pwsh`, `Measure-Object`, `Select-String`, `Get-Content`, or any shell/terminal script to count words, lines, or paragraphs, or to build the website.
 > - Calling `run_command` triggers interactive permission prompts that halt the user's unattended overnight run.
-> - Use **ONLY** `view_file`, `write_to_file`, and `replace_file_content` strictly inside `c:\Users\Nick\Desktop\Novels\The Path to Ascension Begins with the Exam`.
+> - Use **ONLY** file tools strictly inside `c:\Users\Nick\Desktop\Novels\<Novel Folder>`.
 
 ---
 
 ## 1. Directory & File Architecture
 
-- **`raw_chapters/`**: Contains the scraped Chinese source chapters (`000_Synopsis.md`, `001_Chapter_001.md`, `002_Chapter_002.md`, ..., `999_Afterword.md`) and `raw_chapters/INDEX.md`.
-- **`translated_chapters/`**: Destination directory for all translated English chapters (`000_Synopsis.md`, `001_Chapter_001.md`, etc.) and `translated_chapters/INDEX.md`.
-- **`GLOSSARY.md`**: The human-editable Single Source of Truth for all character names, pronouns, titles, locations, sects, cultivation realms, manuals, and recurring memes.
-- **`TRANSLATOR_PROMPT.md`**: Reference specification of the voice, persona, and formatting rules.
+Each novel lives in its own subfolder `c:\Users\Nick\Desktop\Novels\<Novel Folder>\`:
+- **`<Novel Folder>/raw_chapters/`**: Contains the scraped Chinese source chapters (`000_Synopsis.md`, `001_Chapter_001.md`, `002_Chapter_002.md`, ...) and optional `INDEX.md`.
+- **`<Novel Folder>/translated_chapters/`**: Destination directory for all translated English chapters (`000_Synopsis.md`, `001_Chapter_001.md`, etc.) and optional `INDEX.md`.
+- **`<Novel Folder>/GLOSSARY.md`**: The human-editable Single Source of Truth for that novel's character names, pronouns, titles, locations, sects, cultivation realms, manuals, and recurring memes.
+- **`<Novel Folder>/TRANSLATOR_PROMPT.md`**: Novel-specific reference specification of voice, persona, and formatting rules (when present).
 
 ---
 

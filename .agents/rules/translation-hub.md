@@ -1,15 +1,16 @@
-# Workspace Rule: Novel Translation Hub (《飞升从考试开始》)
+# Workspace Rule: Multi-Novel Translation Hub
 
-Whenever working in this repository (`c:\Users\Nick\Desktop\Novels\The Path to Ascension Begins with the Exam`):
+Whenever translating, editing, or updating glossaries for a novel in this repository (`c:\Users\Nick\Desktop\Novels\<Novel Folder>`):
 
 1. **ZERO TERMINAL COMMANDS (`run_command` IS STRICTLY FORBIDDEN)**:
    - **NEVER call `run_command`** (do NOT run `pwsh`, `Measure-Object`, `Select-String`, `Get-Content`, `python`, or any shell command) during translation, glossary updates, or editorial review.
    - Calling `run_command` triggers interactive permission prompts that halt unattended/overnight runs.
    - Use **ONLY** native file tools (`view_file`, `write_to_file`, `replace_file_content`). `view_file` already displays `Total Lines` and `Total Bytes` in its output header.
 2. **Strict Workspace Boundary**:
-   - **NEVER** read, write, or reference any file outside `c:\Users\Nick\Desktop\Novels\The Path to Ascension Begins with the Exam`.
+   - **NEVER** read, write, or reference any file outside `c:\Users\Nick\Desktop\Novels`.
+   - Each novel lives in its own subfolder `c:\Users\Nick\Desktop\Novels\<Novel Folder>\` with its own `raw_chapters/`, `translated_chapters/`, `GLOSSARY.md`, `TRANSLATOR_PROMPT.md`, and `novel.json`. Always resolve chapter and glossary files inside the active novel's subfolder.
 3. **Activate `novel-translator` Skill**:
-   - For any request to translate chapters, polish translations, or manage terminology, follow `.agents/skills/novel-translator/SKILL.md` and `TRANSLATOR_PROMPT.md`.
+   - For any request to translate chapters, polish translations, or manage terminology, follow `.agents/skills/novel-translator/SKILL.md` and the active novel's `TRANSLATOR_PROMPT.md` (if present in that novel's folder).
 4. **Subagent Model Tier Requirement (Explicit User Preference)**:
    - When the main Reviewer/Editor agent (running on Gemini 3.8 High) invokes subagents via `invoke_subagent` to translate chapters, **ALWAYS** set `Model: "flash"` (Gemini 3.8 Flash Medium) or `Model: "flash_lite"` (Gemini 3.8 Flash Low).
 5. **Always Consult & Sync `GLOSSARY.md`**:
