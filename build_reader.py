@@ -1740,17 +1740,24 @@ READER_HTML_TEMPLATE = """<!DOCTYPE html>
       if (!serverLoaded) {
         // Fallback to per-novel localStorage if opened via file:// or static web hosting (e.g. GitHub Pages)
         let localRaw = localStorage.getItem(STORAGE_KEY);
+        let migratedFromLegacy = false;
         if (!localRaw && ALLOW_LEGACY_STORAGE_MIGRATION) {
           const legacyRaw = localStorage.getItem("reader_progress_db");
           if (legacyRaw) {
             localRaw = legacyRaw;
-            localStorage.setItem(STORAGE_KEY, legacyRaw);
+            migratedFromLegacy = true;
           }
         }
         if (localRaw) {
           try {
-            progressDB = JSON.parse(localRaw);
-            readChaptersSet = new Set(progressDB.read_chapters || []);
+            const parsed = JSON.parse(localRaw);
+            if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+              progressDB = parsed;
+              readChaptersSet = new Set(Array.isArray(progressDB.read_chapters) ? progressDB.read_chapters : []);
+              if (migratedFromLegacy) {
+                localStorage.setItem(STORAGE_KEY, localRaw);
+              }
+            }
           } catch (_) {}
         }
       }
@@ -1915,7 +1922,7 @@ READER_HTML_TEMPLATE = """<!DOCTYPE html>
       await fetchLatestProgressFromServer();
 
       const s = progressDB.settings || {};
-      const savedTheme = s.theme || localStorage.getItem("reader_theme") || "midnight";
+      const savedTheme = localStorage.getItem("reader_theme") || s.theme || "midnight";
       const savedMono = s.monologueStyle || localStorage.getItem("reader_mono") || "pill";
       const savedSpk = s.speakerMode || localStorage.getItem("reader_spk") || "hidden";
       const savedSlang = s.slangMode || localStorage.getItem("reader_slang") || "hidden";
@@ -2162,8 +2169,10 @@ READER_HTML_TEMPLATE = """<!DOCTYPE html>
 
     function setTheme(theme, persist = true) {
       document.body.setAttribute("data-reader-theme", theme);
-      localStorage.setItem("reader_theme", theme);
-      if (persist) saveSetting("theme", theme);
+      if (persist) {
+        localStorage.setItem("reader_theme", theme);
+        saveSetting("theme", theme);
+      }
     }
 
     function setFontFamily(family, persist = true) {
@@ -2874,7 +2883,7 @@ def build_novel_site(novel: NovelConfig, site_root: Path = SITE_DIR) -> dict[str
     novel_site_dir.mkdir(parents=True, exist_ok=True)
     generate_ico_file(novel_site_dir / "favicon.ico")
 
-    progress_data = load_progress_db(novel.progress_file)
+    clean_initial_progress = _default_progress_db()
     glossary_entries, auto_links = parse_glossary(novel.glossary_file)
     processor = InlineProcessor(glossary_entries, auto_links)
     all_chapters_meta, translated_chapters = collect_all_chapters(
@@ -2894,7 +2903,7 @@ def build_novel_site(novel: NovelConfig, site_root: Path = SITE_DIR) -> dict[str
         "glossaryEntries": glossary_entries,
         "allChaptersMeta": all_chapters_meta,
         "translatedChapters": translated_chapters,
-        "initialProgress": progress_data,
+        "initialProgress": clean_initial_progress,
     }
 
     data_js = "window.READER_DATA = " + json.dumps(payload, ensure_ascii=False, indent=2) + ";\n"
@@ -2916,8 +2925,8 @@ def build_novel_site(novel: NovelConfig, site_root: Path = SITE_DIR) -> dict[str
         "glossaryCount": len(glossary_entries),
         "allowLegacyMigration": novel.slug == LEGACY_DEFAULT_SLUG,
         "initialProgress": {
-            "last_read_code": progress_data.get("last_read_code", "000"),
-            "read_chapters": progress_data.get("read_chapters", []),
+            "last_read_code": "000",
+            "read_chapters": [],
         },
     }
 

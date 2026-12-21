@@ -51,14 +51,16 @@ Whenever translating chapter $N$:
 - **Eliminate Translationese**:
   - Avoid stiff connectors (`Moreover`, `Furthermore`, `One had to know that`, `It could be seen that`, `didn't know whether to laugh or cry`).
   - Restructure Chinese topic-comment comma chains into punchy English sentences.
-- **Maintain Distinct Character Voices**:
-  - **Zhou Hui**: Calm, polite, clinical, terrifyingly patient professor.
-  - **Yuwen Xuan**: Boisterous, hot-blooded, dramatic jock who dreads written tests.
-  - **Qu Qianxing**: Sharp-tongued, sarcastic, perpetually exhausted administrator.
-  - **Ran Deng**: Lazy, unbothered slacker full of random folklore trivia.
-  - **Guan Ye**: Quiet, gloomy, earnest, methodical practitioner.
-  - **Lu Shulong**: Nervous plant/alchemy nerd who panics outside his specialty.
-  - **Mo Bei & Mo Xi**: Lively, mischievous twin teenagers.
+- **Maintain Distinct Character Voices (from the active novel's `GLOSSARY.md` & `TRANSLATOR_PROMPT.md`)**:
+  - Derive every character's speech register, temperament, and verbal tics from the active novel's `GLOSSARY.md` (`Speech Style & Personality`) and `TRANSLATOR_PROMPT.md`.
+  - *Example (*The Path to Ascension Begins with the Exam*)*:
+    - **Zhou Hui**: Calm, polite, clinical, terrifyingly patient professor.
+    - **Yuwen Xuan**: Boisterous, hot-blooded, dramatic jock who dreads written tests.
+    - **Qu Qianxing**: Sharp-tongued, sarcastic, perpetually exhausted administrator.
+    - **Ran Deng**: Lazy, unbothered slacker full of random folklore trivia.
+    - **Guan Ye**: Quiet, gloomy, earnest, methodical practitioner.
+    - **Lu Shulong**: Nervous plant/alchemy nerd who panics outside his specialty.
+    - **Mo Bei & Mo Xi**: Lively, mischievous twin teenagers.
 
 #### Pass 3 — Strict Custom Typography & Formatting Enforcement
 Apply all formatting rules below without exception:

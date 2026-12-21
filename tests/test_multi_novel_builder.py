@@ -197,6 +197,57 @@ class MultiNovelBuilderTests(unittest.TestCase):
                 finally:
                     httpd.shutdown()
 
+    def test_static_build_does_not_leak_personal_reading_progress_into_site_bundles(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            b1 = root / "Secret Progress Book"
+            (b1 / "translated_chapters").mkdir(parents=True)
+            (b1 / "translated_chapters" / "001_Chapter_001.md").write_text(
+                "# Chapter 1\n\nBody.\n", encoding="utf-8"
+            )
+            build_reader.save_progress_db(
+                b1 / "reading_progress.json",
+                {"last_read_code": "212", "read_chapters": ["000", "212"], "scroll_positions": {"212": 15500}},
+            )
+
+            build_reader.build_all_sites(root)
+
+            novels_js = (root / "site" / "novels_data.js").read_text(encoding="utf-8")
+            chapters_js = (root / "site" / "secret-progress-book" / "chapters_data.js").read_text(encoding="utf-8")
+            self.assertNotIn('"212"', novels_js)
+            self.assertNotIn("15500", chapters_js)
+
+            # Local disk DB remains intact for /api/progress
+            disk_db = build_reader.load_progress_db(b1 / "reading_progress.json")
+            self.assertEqual(disk_db["last_read_code"], "212")
+
+    def test_reader_preserves_library_theme_and_validates_legacy_migration_json(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            b1 = root / "The Path to Ascension Begins with the Exam"
+            (b1 / "translated_chapters").mkdir(parents=True)
+            (b1 / "translated_chapters" / "001_Chapter_001.md").write_text(
+                "# Chapter 1\n\nBody.\n", encoding="utf-8"
+            )
+            build_reader.build_all_sites(root)
+
+            r_html = (root / "site" / "the-path-to-ascension-begins-with-the-exam" / "index.html").read_text(
+                encoding="utf-8"
+            )
+            # Library theme takes precedence over default s.theme, and setTheme only writes localStorage when persist is true
+            self.assertIn('localStorage.getItem("reader_theme") || s.theme || "midnight"', r_html)
+            self.assertNotIn(
+                'function setTheme(theme, persist = true) {\n      document.body.setAttribute("data-reader-theme", theme);\n      localStorage.setItem("reader_theme", theme);',
+                r_html,
+            )
+            # Legacy migration validates parsed plain object before writing STORAGE_KEY
+            self.assertIn("!Array.isArray(parsed)", r_html)
+
+    def test_translator_skill_scopes_character_voices_per_novel(self) -> None:
+        skill_text = (ROOT / ".agents" / "skills" / "novel-translator" / "SKILL.md").read_text(encoding="utf-8")
+        self.assertIn("active novel's `GLOSSARY.md`", skill_text)
+        self.assertIn("Example (*The Path to Ascension Begins with the Exam*)", skill_text)
+
 
 if __name__ == "__main__":
     unittest.main()
