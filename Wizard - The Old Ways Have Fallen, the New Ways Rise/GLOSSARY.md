@@ -17,7 +17,7 @@ Chinese Name: 羅恩
 English Name (optional): 
 Sex: Male (he/him)
 Titles / Epithets: The Transmigrator (穿越者), Pure White Light Sphere (純白光球)
-Sect & Role: Resident of Town of Sis (Kingdom of Helius); former Qidian web novel author from Blue Star — Hua Country
+Sect & Role: Resident of Town of Sis (Kingdom of Helius); former programmer and side-job Qidian web novel author from Blue Star — Hua Country
 Aliases & Forms of Address: 
   - Called "Ron" (羅恩) by townsfolk and in internal narration
 Relationships: Soul transmigrated as a pure white sphere of light into the dying body of a frontier orphan/youth of the same name who succumbed to world pollution after encountering a Remnant Apparition outside town at dusk.
@@ -30,11 +30,481 @@ Chinese Name: 西斯領主
 English Name (optional): 
 Sex: Male (he/him)
 Titles / Epithets: Lord of Sis Territory (西斯領領主)
-Sect & Role: Ruler of Sis Territory, Kingdom of Helius
+Sect & Role: Ruler of Sis Territory, Kingdom of Helius; the territory's sole High-Rank Knight
 Aliases & Forms of Address: 
   - Referred to as "Lord of Sis" or "the Lord" (領主) by residents and patrol soldiers
-Relationships: Architect of Sis Territory's unusually progressive, citizen-participatory rule-of-law system with public statutes engraved on the Central Clock Tower.
-Speech Style & Personality: Benevolent yet strict about dusk curfew enforcement and containment of Evil Spirit Invasions.
+  - Addressed as "Lord Sis" / "His Lordship" (領主大人) by Pierce and "Father" (父親) by Waynes and Foss
+Relationships: Father of Waynes and Foss; architect of Sis Territory's unusually progressive, citizen-participatory rule-of-law system with public statutes engraved on the Central Clock Tower. Bedridden for five years in an unlit inner chamber of Fort Sis after overdrawing his Life Energy to spearhead the defense against the sudden Aberrant Beast Invasion surge.
+Speech Style & Personality: Publicly benevolent and strict about dusk curfew enforcement and rule of law; in private, speaks from darkness in a labored, rusted-iron voice and urgently demands priority resources for youths with High-Rank Knight potential, even at the risk of appearing unfair.
+```
+
+```yaml
+Character Name: Dalian
+Chinese Name: 達利安
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Local boy in Town of Sis (Kingdom of Helius)
+Aliases & Forms of Address: 
+  - Called "Dalian" (達利安)
+Relationships: Local rival/bully to the original Ron; goaded him into trying to spend the night outside town. Has a hot-tempered father and crushes on Leah.
+Speech Style & Personality: Brash, loud-mouthed, and stubborn, with a boy's pride in knowing the territory's statutes; easily cowed by the threat of flogging and his father's temper.
+```
+
+```yaml
+Character Name: Leah
+Chinese Name: 莉雅
+English Name (optional): 
+Sex: Female (she/her)
+Titles / Epithets: 
+Sect & Role: Local girl in Town of Sis (Kingdom of Helius)
+Aliases & Forms of Address: 
+  - Called "Leah" (莉雅)
+Relationships: Daughter of Uncle Jason (a towering member of the Territory Guard) and Aunt Mary. Her family was once saved from Aberrant Beasts by Ron's father; deeply grateful and openly fond of Ron.
+Speech Style & Personality: Gentle, warm, and proactive with her affection. Half a head taller than Ron; regarded as a great beauty by local boys.
+```
+
+```yaml
+Character Name: Uncle Willy
+Chinese Name: 威利大叔
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Patrol soldier in Town of Sis
+Aliases & Forms of Address: 
+  - Referred to as "Uncle Willy" (威利大叔) by Ron
+Relationships: Town patrolman who saw Ron returning with firewood on the day of his transmigration.
+Speech Style & Personality: Familiar local watchman.
+```
+
+```yaml
+Character Name: Uncle Jason
+Chinese Name: 傑森大叔
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Member of the Territory Guard (Sis Territory); Formal Knight (condensed a Life Seed two years prior)
+Aliases & Forms of Address: 
+  - Referred to as "Uncle Jason" (傑森大叔 / 傑森叔叔) by Ron, and "Jason" (傑森) in narration
+Relationships: Leah's father and Aunt Mary's husband; towering Guard warrior whose family was once saved from Aberrant Beasts by Ron's father. Trained in the same apprentice batch as Head Instructor Arnold.
+Speech Style & Personality: Protective and imposing veteran of the Territory Guard who looks out for Ron.
+```
+
+```yaml
+Character Name: Aunt Mary
+Chinese Name: 瑪麗嬸嬸
+English Name (optional): 
+Sex: Female (she/her)
+Titles / Epithets: 
+Sect & Role: Resident of Town of Sis (Kingdom of Helius)
+Aliases & Forms of Address: 
+  - Referred to as "Aunt Mary" (瑪麗嬸嬸 / 瑪麗大嬸) by Ron
+Relationships: Leah's mother and Uncle Jason's wife; her family was once saved from Aberrant Beasts by Ron's father.
+Speech Style & Personality: Warm neighborly figure to Ron.
+```
+
+```yaml
+Character Name: Herro
+Chinese Name: 赫羅
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Former Territory Guard member (deceased)
+Aliases & Forms of Address: 
+  - Referred to as "Herro" (赫羅) by Uncle Jason
+Relationships: Father of the original Ron. Saved Uncle Jason's family from Aberrant Beasts; died five years prior fighting Aberrant Beasts in battle, witnessed by Territory Guard members including Uncle Jason and many ordinary townsfolk.
+Speech Style & Personality: Remembered by Uncle Jason as talented enough to have potentially become a High-Rank Knight had he lived.
+```
+
+```yaml
+Character Name: Foss
+Chinese Name: 福斯
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Young Master Foss (福斯少爺)
+Sect & Role: Second son of the Lord of Sis; young noble overseeing Territory Guard recruitment in Sis Territory
+Aliases & Forms of Address: 
+  - Referred to as "Young Master Foss" (福斯少爺) by Uncle Jason, the castle steward, and Ron
+  - Introduces himself simply as "Foss" (福斯) to incoming recruits
+Relationships: Second son of the Lord of Sis; younger brother of Waynes.
+Speech Style & Personality: Wears gleaming silver armor without a helmet; brief, authoritative, and lets Chief Instructor Pierce handle drill commands directly.
+```
+
+```yaml
+Character Name: Corbett
+Chinese Name: 科貝特
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Commander of the Territory Guard (領地衛隊統領)
+Sect & Role: Commander of the Territory Guard (Sis Territory)
+Aliases & Forms of Address: 
+  - Referred to as "Corbett" (科貝特)
+Relationships: Serves under Foss and the Lord of Sis alongside Deputy Commander Popescu and Chief Instructor Pierce.
+Speech Style & Personality: Booming, crisp military formality.
+```
+
+```yaml
+Character Name: Popescu
+Chinese Name: 波佩斯庫
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Deputy Commander of the Territory Guard (領地衛隊副統領)
+Sect & Role: Deputy Commander of the Territory Guard (Sis Territory)
+Aliases & Forms of Address: 
+  - Referred to as "Popescu" (波佩斯庫)
+Relationships: Serves under Commander Corbett and Foss in the Territory Guard.
+Speech Style & Personality: Disciplined and formal knight officer.
+```
+
+```yaml
+Character Name: Pierce
+Chinese Name: 皮爾斯
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Chief Instructor of the Territory Guard (領地衛隊首席教官)
+Sect & Role: Chief Instructor of the Territory Guard (Sis Territory)
+Aliases & Forms of Address: 
+  - Referred to as "Pierce" (皮爾斯)
+Relationships: Directly drills incoming Territory Guard knight apprentices under Foss's authority.
+Speech Style & Personality: Harsh, exacting drillmaster ("You're the worst batch of apprentices I've ever trained!"); tests endurance and formation discipline on horseback without abandoning lagging recruits completely.
+```
+
+```yaml
+Character Name: Justin
+Chinese Name: 賈斯廷
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Local youth in Town of Sis; incoming Knight Apprentice of the Territory Guard; member of the Bloodfire Squad
+Aliases & Forms of Address: 
+  - Called "Justin" (賈斯廷) by Ron and in narration
+Relationships: Lives three or four streets away from Ron; two or three years older than him. His father is a Formal Knight. Not close friends day to day, but acquainted by name; enters Fort Sis's Inheritance Chamber in the same second batch as Ron.
+Speech Style & Personality: Friendly and considerate; checks on Ron after the Inheritance Chamber and offers to help steady him without prying too hard.
+```
+
+```yaml
+Character Name: Waynes
+Chinese Name: 韋恩斯
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Young Master Waynes (韋恩斯少爺), Deputy Commander of the Territory Guard (領地衛隊副統領), Chief Military Judge (首席軍法官)
+Sect & Role: Eldest son of the Lord of Sis; Deputy Commander of the Territory Guard and Chief Military Judge of Sis Territory
+Aliases & Forms of Address: 
+  - Referred to as "older brother" (大哥) by Foss, "Young Master Waynes" (韋恩斯少爺) by Knight Apprentices, and "Waynes" (韋恩斯) in narration
+Relationships: Eldest son of the Lord of Sis and older brother of Foss.
+Speech Style & Personality: Wears full armor; brooding, unapproachable, terse, and brisk, carrying the stern presence of a Military Judge—far less approachable than Foss.
+```
+
+```yaml
+Character Name: Page
+Chinese Name: 派格
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Deputy Commander (副統領)
+Sect & Role: Deputy Commander of the Territory Guard (Sis Territory)
+Aliases & Forms of Address: 
+  - Referred to as "Deputy Commander Page" (派格副統領) by Waynes
+Relationships: Serves under the Lord of Sis and Waynes; personally leads patrols on the south side of Town of Sis.
+Speech Style & Personality: Not yet seen directly; trusted with leading southern patrol defenses.
+```
+
+```yaml
+Character Name: Kale
+Chinese Name: 卡雷
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Local youth in Town of Sis; incoming Knight Apprentice of the Territory Guard; member of the Bloodfire Squad
+Aliases & Forms of Address: 
+  - Called "Kale" (卡雷) by Justin and Ron
+Relationships: Like Ron, his father died in the Aberrant Beast Invasion battle five years prior. Acquainted with Justin; immediately welcomes Ron with a generous serving of boiled meat while assigned to distribute food at the training ground. Forms the Bloodfire Squad alongside Justin, Dimi, Pat, and Ron.
+Speech Style & Personality: Warm, straightforward, and quick to offer camaraderie; possesses an unusually sharp sensitivity to physical strength.
+```
+
+```yaml
+Character Name: Dimi
+Chinese Name: 迪米
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Local youth in Town of Sis; incoming Knight Apprentice of the Territory Guard; member of the Bloodfire Squad
+Aliases & Forms of Address: 
+  - Called "Dimi" (迪米) by Kale
+Relationships: Close friend of Kale, Pat, and Justin; lost a relative to Aberrant Beasts. Looked out for by Pat's mother (a Formal Knight) alongside Kale.
+Speech Style & Personality: Skinny like Ron used to be, yet surprisingly strong. Less standout in direct combat than in tracking and perception, so he deliberately focuses on lookout and sentry duties while playing a supporting role in fights.
+```
+
+```yaml
+Character Name: Pat
+Chinese Name: 帕特
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Local youth in Town of Sis; incoming Knight Apprentice of the Territory Guard; member of the Bloodfire Squad
+Aliases & Forms of Address: 
+  - Called "Pat" (帕特) by Kale
+Relationships: Close friend of Kale, Dimi, and Justin. His father fell in battle when he was very young; his mother is a Formal Knight who looked out for Kale and Dimi over the years.
+Speech Style & Personality: Quiet and observant; shares silent understanding with Justin regarding Knight Squad sizing and Battle Formations.
+```
+
+```yaml
+Character Name: Morris
+Chinese Name: 莫里斯
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Instructor Morris (莫里斯教官)
+Sect & Role: Instructor of the Territory Guard (Sis Territory); High-Rank Knight (secretly advanced from Mid-Rank Formal Knight during the Gnarlwood Forest battle in Ch. 64–66); dedicated instructor assigned to the Bloodfire Squad for their three-month training
+Aliases & Forms of Address: 
+  - Addressed as "Instructor Morris" (莫里斯教官) by Ron and the squad
+Relationships: Assigned to drill the Bloodfire Squad (Ron, Justin, Kale, Dimi, and Pat) for three months before they formally join the Territory Guard and begin garrison duty.
+Speech Style & Personality: Switches abruptly between easygoing smiles and dead-serious military discipline; blunt, practical, and willing to reward recruits who finish ahead of schedule with a trip outside Sis Territory's borders.
+```
+
+```yaml
+Character Name: Aunt Lishan
+Chinese Name: 利珊大嬸
+English Name (optional): 
+Sex: Female (she/her)
+Titles / Epithets: 
+Sect & Role: Kitchen attendant / cook at the West Clock Tower Training Ground (Sis Territory)
+Aliases & Forms of Address: 
+  - Referred to as "Aunt Lishan" (利珊大嬸) by Kale
+Relationships: Lets Kale take home leftover meat from the training ground so he can feed his growing younger siblings.
+Speech Style & Personality: Not yet seen directly; kindly and sympathetic toward Kale's family circumstances.
+```
+
+```yaml
+Character Name: Arnold
+Chinese Name: 阿諾德
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Head Instructor of the Apprentices (學徒總教官)
+Sect & Role: Senior instructor of the Territory Guard (Sis Territory) overseeing collective Knight Apprentice drills at the West Clock Tower Training Ground
+Aliases & Forms of Address: 
+  - Addressed as "Instructor" (教官) or "Head Instructor Arnold" (阿諾德總教官) by apprentices and "Captain" (隊長) by Leland and fellow instructors
+Relationships: Commands fellow instructors such as Leland at the West Clock Tower Training Ground. Was in the same apprentice batch as Uncle Jason, advanced to Formal Knight earlier, and earned numerous battle honors; keeps a horn from an extraordinarily powerful Aberrant Beast as a war trophy.
+Speech Style & Personality: Stern, uncompromising, and coldly decisive when enforcing discipline; keeps an Aberrant Beast's horn (a slate-gray cone-shaped object) in a wooden box to shock defiant apprentices into taking soldierhood seriously.
+```
+
+```yaml
+Character Name: Leland
+Chinese Name: 利蘭
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Territory Guard instructor (Sis Territory) serving under Arnold
+Aliases & Forms of Address: 
+  - Called "Leland" (利蘭) by Arnold
+Relationships: Serves under Arnold at the West Clock Tower Training Ground.
+Speech Style & Personality: Burly and hesitant to retrieve Arnold's eerie wooden box, yet immediately obeys under Arnold's chilling stare.
+```
+
+```yaml
+Character Name: Laurie
+Chinese Name: 勞瑞
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Captain of the Ninth Squad (第九小隊隊長)
+Sect & Role: Knight Apprentice in the Territory Guard (Sis Territory); captain of the Ninth Squad in the Recruit Training Camp
+Aliases & Forms of Address: 
+  - Called "Laurie" (勞瑞) by Ron
+Relationships: Commands the Ninth Squad during the Blackstone Outpost field training exercise; coordinates defensive plans with Ron.
+Speech Style & Personality: Direct, decisive, and pragmatic; immediately shares their squad's defensive-counterattack plan behind the palisade.
+```
+
+```yaml
+Character Name: Milo
+Chinese Name: 米洛
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Knight Apprentice in the Territory Guard (Sis Territory); squad captain during the Blackstone Outpost field training exercise
+Aliases & Forms of Address: 
+  - Called "Milo" (米洛) by Ron
+Relationships: Leads one of the apprentice squads fighting outside Blackstone Outpost alongside Ron's Bloodfire Squad and Laurie's Ninth Squad.
+Speech Style & Personality: Decisive in committing to the sortie, yet cautiously asks who will take point when danger rises.
+```
+
+```yaml
+Character Name: Brandon
+Chinese Name: 布蘭登
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Instructor of the Territory Guard (Sis Territory); Formal Knight
+Aliases & Forms of Address: 
+  - Called "Brandon" (布蘭登) by Morris
+Relationships: Old friend and fellow apprentice instructor alongside Morris (appeared unnamed in Ch. 46). Refused an invitation to join the Malin Merchant Guild because his family remains in Sis Territory and he wants the southern Aberrant Beast source eradicated first.
+Speech Style & Personality: Loyal to his family, nosy about Morris's confidential southern reconnaissance mission, and keeps his word to protect his own source (Marin).
+```
+
+```yaml
+Character Name: Marin
+Chinese Name: 瑪林
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Member of Morris's knight squad (Territory Guard, Sis Territory)
+Aliases & Forms of Address: 
+  - Called "Marin" (瑪林) by Morris
+Relationships: Squadmate under Morris who broke his promise of secrecy and leaked news of discovering the Aberrant Beast source to Brandon. Owes Morris several vials of *Fire-Kindling Potion*.
+Speech Style & Personality: Blunt and envious—complains openly in Gnarlwood Forest about wishing he had saved his merit for a Transcendent Weapon instead of *Fire-Kindling Potions*, yet promises to repay Morris out of upcoming emergency-muster allowances. Morris considers him unreliable and resolves to expel or demote him to reserve after learning of his breach of oath, noting his poor recent state from depleted Power of Order.
+```
+
+```yaml
+Character Name: Charles
+Chinese Name: 查爾斯
+English Name (optional): 
+Sex: Unspecified
+Titles / Epithets: Captain of the Twelfth Squad (第十二小隊隊長)
+Sect & Role: Knight Apprentice in the Territory Guard (Sis Territory); captain of the Twelfth Squad in the Recruit Training Camp
+Aliases & Forms of Address: 
+  - Called "Charles" (查爾斯) by Ron
+Relationships: Trained on the same field as Ron for a month; rarely spoke directly with Ron, though Ron holds a favorable impression of Charles and chooses to reinforce the Twelfth Squad first outside Blackstone Outpost.
+Speech Style & Personality: Not yet heard speaking directly; holds the squad together under heavy pressure during the Wastelander fight.
+```
+
+```yaml
+Character Name: Sivara
+Chinese Name: 席瓦拉
+English Name (optional): 
+Sex: Unspecified
+Titles / Epithets: 
+Sect & Role: Knight Apprentice in the Territory Guard (Sis Territory)
+Aliases & Forms of Address: 
+  - Called "Sivara" (席瓦拉) in narration
+Relationships: One of the eight apprentices remaining at the end of the Domain of Chaos trial outside Blackstone Outpost; serves as point attacker (主攻手) in the final charge against the four Wastelander elders.
+Speech Style & Personality: Decisive and lethal in close quarters; pierces the nearest elder straight through and finishes the last one standing.
+```
+
+```yaml
+Character Name: First Lord of Sis
+Chinese Name: 初代領主
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: First Lord of Sis (初代西斯領主), Great Knight (大騎士)
+Sect & Role: Founder and first ruler of Sis Territory (Kingdom of Helius), over two hundred years ago
+Aliases & Forms of Address: 
+  - Referred to as "the First Lord" (初代領主) or "the First Lord of Sis" (初代西斯領主) by Aunt Mary
+Relationships: Predecessor to the current Lord of Sis. Earned a fief for his service and chose the frontier over the kingdom's prosperous heartland, intending to expand eastward into the fallen Kingdom of Gustala using a Wizard Relic.
+Speech Style & Personality: Ambitious; reportedly met a grim end from the cost of frequently wielding a Wizard Relic, leaving Sis Territory unable to expand rapidly and temporarily cut off from the kingdom's interior.
+```
+
+```yaml
+Character Name: Ionel
+Chinese Name: 伊奧內爾
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Bishop (主教)
+Sect & Role: Bishop (Priest sequence) of the Church of World Salvation (救世教); leader of the oracle expedition to the eastern border of the Kingdom of Helius
+Aliases & Forms of Address: 
+  - Addressed as "Bishop Ionel" (伊奧內爾主教) or "My Lord Bishop" (主教大人) by Nasar
+Relationships: Leads a depleted band (down from nearly a hundred to fewer than ten) alongside knights including Nasar and Athanasi; possesses a past record of invoking Divine Punishment.
+Speech Style & Personality: Stern, zealous, and volatile when challenged; eyes emit a faint golden glow when preparing to invoke Divine Punishment. Pragmatic enough to accept Athanasi's mediation and claim the Scepter of the Mind only "for safekeeping."
+```
+
+```yaml
+Character Name: Nasar
+Chinese Name: 納薩爾
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Descendant of the Forsaken (棄絕者後裔)
+Sect & Role: Mid-Rank Knight of the Church of World Salvation (救世教)
+Aliases & Forms of Address: 
+  - Called "Nasar" (納薩爾) by Ionel and Athanasi
+Relationships: Subordinate knight in Bishop Ionel's expedition; owner of the ancestral heirloom Scepter of the Mind and secretly carries a relic talisman strong enough to withstand a Great Knight's strike.
+Speech Style & Personality: Blunt, grumbling, and impulsive—openly complains about leaving the Empire of Oz for the Morning Star mission—yet immediately turns humble and obedient when threatened with Divine Punishment. Deeply protective of his ancestral scepter.
+```
+
+```yaml
+Character Name: Athanasi
+Chinese Name: 阿塔納西
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Captain (隊長), Deacon of the Sacred Sword (聖劍執事)
+Sect & Role: Respected knight captain of Bishop Ionel's escort knight order in the Church of World Salvation (救世教); temporarily promoted to Deacon of the Sacred Sword after sharing a month of hardship with Bishop Ionel
+Aliases & Forms of Address: 
+  - Called "Athanasi" (阿塔納西) by Ionel, "Deacon Athanasi" (阿塔納西執事) when invoked formally, and "Captain" (隊長) by Nasar
+Relationships: Mediates between Bishop Ionel and Nasar during their standoff over the Scepter of the Mind; tasked by Ionel with supervising Nasar afterward.
+Speech Style & Personality: Calm, authoritative, and diplomatic; commands real respect among the expedition's knights, yet strictly defers to Bishop Ionel's church authority.
+```
+
+```yaml
+Character Name: Garrick
+Chinese Name: 加里克
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Member of Morris's knight squad (Territory Guard, Sis Territory); Formal Knight
+Aliases & Forms of Address: 
+  - Called "Garrick" (加里克) by Morris
+Relationships: Squadmate under Morris at Gnarlwood Outpost; manages the squad's reserve pouch of Kingdom Gold Coins (205 coins total).
+Speech Style & Personality: Dependable and methodical; brings the squad's entire gold coin reserve in anticipation of heavy combat.
+```
+
+```yaml
+Character Name: Meredi
+Chinese Name: 梅瑞迪
+English Name (optional): 
+Sex: Unspecified
+Titles / Epithets: 
+Sect & Role: Member of Morris's knight squad (Territory Guard, Sis Territory); Formal Knight
+Aliases & Forms of Address: 
+  - Called "Meredi" (梅瑞迪) in narration
+Relationships: Quiet squadmate under Morris; earns Morris's full backing for extra *Fire-Kindling Potions* as Meredi prepares to break through the organ limit after the Gnarlwood Forest mission.
+Speech Style & Personality: Reserved and speaks up only when it matters; focused on advancing past current physical limits.
+```
+
+```yaml
+Character Name: Pence
+Chinese Name: 彭斯
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Member of the Territory Guard (Sis Territory) stationed at Gnarlwood Outpost
+Aliases & Forms of Address: 
+  - Called "Pence" (彭斯) by Morris
+Relationships: Leads the rear support party sent to Gnarlwood Forest to collect Purified Meat after Morris's squad kills the Aberrant Beast; on familiar first-name terms with Morris.
+Speech Style & Personality: Has a rough, booming voice and checks on Morris immediately upon arriving.
+```
+
+```yaml
+Character Name: Lupp
+Chinese Name: 盧普
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Knight Apprentice in the Territory Guard (Sis Territory)
+Aliases & Forms of Address: 
+  - Called "Lupp" (盧普) by a fellow apprentice
+Relationships: Only Knight Apprentice absent from the Clock Tower Square emergency muster in Ch. 75; remains unconscious and sheltered inside the Clock Tower, with his father attending him.
+Speech Style & Personality: Not yet seen directly.
+```
+
+```yaml
+Character Name: Severn
+Chinese Name: 塞汶
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Castle Steward (領主管家 / 塞汶管家)
+Sect & Role: Steward of Fort Sis (Sis Territory); previously appeared unnamed in Ch. 78
+Aliases & Forms of Address: 
+  - Addressed as "Steward Severn" (塞汶管家) by Ron
+Relationships: Serves the Lord of Sis; manages civilian evacuation logistics inside Fort Sis and delivers the Royal Edict concerning the Lord of Radiance to Ron in Ch. 79.
+Speech Style & Personality: Utterly composed and unflappable, with a calm expression and steady gaze even amid chaos.
+```
+
+```yaml
+Character Name: Dennis
+Chinese Name: 丹尼斯
+English Name (optional): 
+Sex: Unspecified
+Titles / Epithets: 
+Sect & Role: Knight Apprentice in the Territory Guard (Sis Territory)
+Aliases & Forms of Address: 
+  - Called "Dennis" (丹尼斯) in narration
+Relationships: One of the apprentice squad captains/representatives summoned to meet Steward Severn before the main keep in Ch. 80. First to recite the Radiant Maxim aloud and lead the townsfolk in chanting it.
+Speech Style & Personality: Eager and impulsive; immediately reads and recites the Royal Edict's maxim without waiting for Ron.
 ```
 
 ---
@@ -62,7 +532,7 @@ Location Name: Town of Sis
 Location Chinese Name: 西斯鎮
 Location English Name (optional): 
 Type: Frontier Town
-Notes: The main settlement of Sis Territory. Protected by Evil-Warding Runes carved into wooden dwellings, patrol soldiers, and strict Dusk/Dawn curfew bells.
+Notes: The main settlement of Sis Territory. Protected by Evil-Warding Runes adorning wooden dwellings, patrol soldiers, and strict Dusk/Dawn curfew bells.
 ```
 
 ```yaml
@@ -79,6 +549,182 @@ Location Chinese Name: 藍星
 Location English Name (optional): 
 Type: Origin World
 Notes: Ron's modern Earth-like homeworld (specifically Hua Country / 華國), where he worked as a web novel author before transmigrating.
+```
+
+```yaml
+Location Name: Territory Guard
+Location Chinese Name: 領地衛隊
+Location English Name (optional): 
+Type: Armed Force / Faction
+Notes: Armed defensive force of Sis Territory wielding transcendent power. Protects the settlement against Evil Spirits and the annual midsummer Aberrant Beast Invasion.
+```
+
+```yaml
+Location Name: West Clock Tower Training Ground
+Location Chinese Name: 鐘樓西訓練場
+Location English Name (optional): 
+Type: Training Facility / Landmark
+Notes: Training ground west of the Central Clock Tower in Town of Sis where Territory Guard recruitment takes place.
+```
+
+```yaml
+Location Name: Lord's Castle
+Location Chinese Name: 領主城堡
+Location English Name (optional): 
+Type: Landmark / Fortress
+Notes: Castle situated along the north edge of Town of Sis's main market square alongside the Central Clock Tower. Also known as Fort Sis (西斯堡).
+```
+
+```yaml
+Location Name: Fort Sis
+Location Chinese Name: 西斯堡
+Location English Name (optional): 
+Type: Fortress / Landmark
+Notes: Name of the Lord's Castle north of the Central Clock Tower. Built against a mountain on a low hill encircled by a long river flowing from northwest to northeast; the Central Clock Tower is also enclosed on the mountainside castle's bank by this river.
+```
+
+```yaml
+Location Name: Clock Tower Square
+Location Chinese Name: 鐘樓廣場
+Location English Name (optional): 
+Type: Landmark / Public Square
+Notes: Main square surrounding the Central Clock Tower in Town of Sis, crossed during Territory Guard apprentice recruitment runs.
+```
+
+```yaml
+Location Name: Inheritance Chamber
+Location Chinese Name: 傳承室
+Location English Name (optional): 
+Type: Landmark / Secret Facility
+Notes: Natural stone cavern beneath the main keep of Fort Sis (also called 地下傳承室 / underground Inheritance Chamber), housing a plain circular pool filled with blue-dyed water and a nearly meter-tall miniature blue iceberg that emits bone-piercing cold. Used to pass down the *Frost Breathing Method* to incoming Knight Apprentices.
+```
+
+```yaml
+Location Name: Royal Capital
+Location Chinese Name: 王都
+Location English Name (optional): 
+Type: City / Landmark
+Notes: Capital of the Kingdom of Helius; hosts a Midsummer Festival auction where Sun Holy Water is slated to go up for bidding at a starting price of 5,000 Kingdom Gold Coins.
+```
+
+```yaml
+Location Name: Merchant Guild
+Location Chinese Name: 商會
+Location English Name (optional): 
+Type: Organization / Guild
+Notes: Merchant guilds mandated by the Kingdom of Helius to visit remote frontier territories like Sis Territory once a year, trading necessities such as salt and arms and exchanging warped Kingdom Gold Coins at a loss.
+```
+
+```yaml
+Location Name: Bloodfire Squad
+Location Chinese Name: 血火小隊
+Location English Name (optional): 
+Type: Military Squad / Faction
+Notes: Five-man Knight Apprentice squad (future Knight Squad) in the Territory Guard formed by Kale, Justin, Dimi, Pat, and Ron. Named for hatred toward Aberrant Beasts as deep as blood and friendship between comrades as fierce as fire.
+```
+
+```yaml
+Location Name: Blackstone Outpost
+Location Chinese Name: 黑石崗哨
+Location English Name (optional): 
+Type: Outpost / Landmark
+Notes: Territory Guard perimeter outpost located in the southwest corner of Sis Territory, less than 500 meters beyond the borders. Built of black stone from a nearby quarry (which also supplies the territory's paving flagstones) with a timber roof and a surrounding palisade of trimmed living trees woven with vines; destination of the Knight Apprentices' first field training march.
+```
+
+```yaml
+Location Name: Ninth Squad
+Location Chinese Name: 第九小隊
+Location English Name (optional): 
+Type: Military Squad / Faction
+Notes: Apprentice squad of the Recruit Training Camp (新兵訓練營) in Sis Territory's Territory Guard, led by Laurie. One of the six squads (30 recruits total) to reach Blackstone Outpost.
+```
+
+```yaml
+Location Name: Seventh Squad
+Location Chinese Name: 第七小隊
+Location English Name (optional): 
+Type: Military Squad / Faction
+Notes: Temporarily assembled Knight Apprentice squad fighting outside Blackstone Outpost alongside the Bloodfire Squad and Ninth Squad.
+```
+
+```yaml
+Location Name: Malin Merchant Guild
+Location Chinese Name: 麥林商會
+Location English Name (optional): 
+Type: Organization / Guild
+Notes: Merchant guild whose steward attempted to recruit Brandon and Morris—even promising Morris he could bring his family along—away from Sis Territory.
+```
+
+```yaml
+Location Name: Twelfth Squad
+Location Chinese Name: 第十二小隊
+Location English Name (optional): 
+Type: Military Squad / Faction
+Notes: Apprentice squad of the Recruit Training Camp (新兵訓練營) in Sis Territory's Territory Guard, led by Charles. First squad reinforced by Ron and the Bloodfire Squad outside Blackstone Outpost.
+```
+
+```yaml
+Location Name: Kingdom of Gustala
+Location Chinese Name: 古斯塔拉王國
+Location English Name (optional): 
+Type: Fallen Kingdom / Realm
+Notes: Powerful kingdom that ruled the eastern wilderness and the region now occupied by Sis Territory before falling long ago. Over two hundred years ago, the First Lord of Sis aimed to reclaim its former lands using a Wizard Relic.
+```
+
+```yaml
+Location Name: Empire of Oz
+Location Chinese Name: 奧茲帝國
+Location English Name (optional): 
+Type: Empire / Realm
+Notes: Distant empire where Bishop Ionel and Nasar enjoyed comfortable positions before setting out on the Church of World Salvation's Morning Star mission to the eastern border of the Kingdom of Helius.
+```
+
+```yaml
+Location Name: Church of World Salvation
+Location Chinese Name: 救世教
+Location English Name (optional): 
+Type: Religious Organization / Cult
+Notes: Religious faction (also called `救世教會` and `救世會` in Ch. 71) worshipping the God of Redemption, divided into two internal orders/sequences—Priests (`祭司`) and Knights (`騎士`). Maintains footholds across multiple nations, enabling Ionel's expedition to travel over five thousand kilometers to Sis Territory's southern frontier. Its strict doctrine (`必彰顯救贖正道`) forbids members from disguising their identities. By Ch. 60, Ionel's remaining expedition consists of himself plus seven knights (two High-Rank Knights and five Mid-Rank Knights).
+```
+
+```yaml
+Location Name: Land of Divine Punishment
+Location Chinese Name: 神罰之地
+Location English Name (optional): 
+Type: Region / Landmark
+Notes: Forbidden or cursed expanse lying immediately east of Sis Territory and the Kingdom of Helius, marking the eastern edge of the nations.
+```
+
+```yaml
+Location Name: Ruins of the Forsaken
+Location Chinese Name: 棄絕者遺蹟
+Location English Name (optional): 
+Type: Ruins / Landmark
+Notes: Brambled ruins situated near Sis Territory's southern border where dormant Aberrant Beasts shelter. Used by Bishop Ionel to rouse and drive Aberrant Beasts northward via the Scepter of the Mind.
+```
+
+```yaml
+Location Name: Gnarlwood Outpost
+Location Chinese Name: 虯木崗哨
+Location English Name (optional): 
+Type: Outpost / Landmark
+Notes: Territory Guard outpost south of Sis Territory bordering Gnarlwood Forest (虯木森林); features a watchtower (虯木哨塔) and serves as the forward staging point and first defensive line against the Aberrant Beast and cultist incursion.
+```
+
+```yaml
+Location Name: Holy Spirit Cult
+Location Chinese Name: 聖靈教
+Location English Name (optional): 
+Type: Religious Organization / Cult
+Notes: Infamous cult suspected by Morris of orchestrating four or five large-scale sacrifices along the eastern border during the year.
+```
+
+```yaml
+Location Name: Order of Supreme Virtue
+Location Chinese Name: 至善騎士團
+Location English Name (optional): 
+Type: Religious Organization / Cult
+Notes: Cultist knightly order mentioned alongside the Holy Spirit Cult by one of Morris's squadmates when hearing cultists were sighted south of Sis Territory.
 ```
 
 ---
@@ -106,13 +752,238 @@ Notes: Ron's modern Earth-like homeworld (specifically Hua Country / 華國), wh
 | 殘影 | Remnant Apparition | Deadly spectral anomaly wandering outside town at dusk; even glancing at one inflicts pollution. |
 | 邪靈 | Evil Spirit | Malicious supernatural entities feared by townsfolk and hunted by patrol soldiers. |
 | 邪靈入侵 | Evil Spirit Invasion | Possession or corruption by an Evil Spirit; patrol soldiers execute suspected victims on sight. |
-| 退邪符文 | Evil-Warding Runes | Protective runes carved onto wooden houses in Town of Sis to repel supernatural threats. |
+| 退邪符文 | Evil-Warding Runes | Protective runes adorning wooden houses in Town of Sis to repel supernatural threats. |
 | 雜質 | Impurities | Stray foreign rune patterns from outside pollution tangled into the Ron Patterns on Ron's sphere. |
 | 落幕鐘聲 | Dusk Curfew Bell | Evening bell from the Central Clock Tower signaling mandatory curfew indoors. |
 | 晨鐘 | Dawn Bell | Morning bell signaling the end of nighttime curfew. |
+| 世界汙染 | World Pollution | Ron's hypothesis for ambient supernatural contamination directed at all things in the Wizarding World. |
+| 法則資訊 | Law Information | Ron's alternate hypothesis that the Mysterious Rune Patterns represent world-law data targeting him specifically. |
+| 王國祝福 | Kingdom's Blessing | A protective blessing purportedly held by territories of the Kingdom of Helius to repel Evil Spirits. |
+| 超凡之力 | Transcendent Power | Supernatural power wielded by knights and members of the Territory Guard. |
+| 騎士 | Knight | Warriors wielding transcendent power; even they cannot guarantee surviving a night outside protected lands. |
+| 畸變獸 | Aberrant Beast | Monstrous mutated creatures posing an annual midsummer threat to Sis Territory. |
+| 畸變獸入侵 | Aberrant Beast Invasion | Annual midsummer onslaught against Sis Territory; the original Ron's father died in the invasion five years prior. |
+| 鞭刑 | Flogging | Most common corporal punishment under Sis Territory law (12 lashes per party for brawling, doubled to 24 at night). |
+| 完全代入模式 | Full Immersion Mode | State in which Ron fully engages his light-sphere soul to directly pilot and control his host body. |
+| 待機狀態 | Standby Mode | Ron's term for the idle rest state of his Pure White Sphere of Light when disengaged from Full Immersion Mode. |
+| 超凡者 | Transcendent | Individuals who wield transcendent power, such as Knights and members of the Territory Guard. |
+| 載體 | Vessel | Ron's term for the native 'Ron's' physical body acting as a container and shelter for his light-sphere soul. |
+| 綜合煉體術 | Comprehensive Body-Refining Art | Suite of effective exercise Programs Ron compiled by tracking rune pattern shifts on his light sphere; can be executed as a full suite or as individual body-part modules. |
+| 程式 | Program | Ron's preferred term (reflecting his pre-transmigration job as a programmer) for a specific set of Mysterious Rune Pattern changes that can execute automatically in the background. |
+| 超凡因子 | Transcendent Factor | Ubiquitous mysterious element discovered by Ron (abundant in Leah's wondrous beef and present in trace amounts in 'Ron's' body) that triggers drifting rune patterns on his light sphere. |
+| 高階騎士 | High-Rank Knight | Upper knightly rank; Sis Territory has only one (the Lord of Sis). |
+| 正式騎士 | Formal Knight | Full-fledged knight who has condensed a Life Seed; Territory Guard members are not sent outside the territory to fight before reaching this rank. |
+| 生命種子 | Life Seed | Core condensed to advance into a Formal Knight. |
+| 生命能量 | Life Energy | Vital transcendent energy whose circulation signals exceptional talent and can be applied practically (such as instantly drying a damp bench). Jason later describes it as a hypothetical energy rather than a real physical one—more like a manifestation of transcendent power circulating inside a knight's body. |
+| 火牛肉 | Fire Beef | Special beef rich in the Transcendent Factor (the wondrous roasted beef Leah gave Ron); consumed by knights and Territory Guard recruits to build strength and cultivate Life Energy. |
+| 騎士種子 | Knight Seed | Jason's term for a youth possessing extraordinary innate aptitude to become a knight (e.g., his astonishment at watching Ron practice precision strength control). |
+| 預備隊員 | Reserve Member | Newly enlisted member of the Territory Guard with limited capability; generally assigned logistics duties (hauling arrows, fetching weapons, helping Formal Members don armor) rather than frontline combat, unless they advance to Formal Knight within six months. |
+| 正式隊員 | Formal Member | Full-fledged combat member of the Territory Guard tasked with frontline defense against Aberrant Beasts. |
+| 騎士學徒 | Knight Apprentice | Newly recruited youth training in the Territory Guard (also shortened to `學徒` / apprentice). |
+| 統領 | Commander | Commanding officer of the Territory Guard (held by Corbett). |
+| 副統領 | Deputy Commander | Second-in-command officer of the Territory Guard (held by Popescu, Page, and Waynes). |
+| 首席教官 | Chief Instructor | Head training instructor of the Territory Guard (held by Pierce). |
+| 寒冰呼吸法 | Frost Breathing Method | Sis Territory's knight inheritance breathing technique (also shortened to `寒冰呼吸` / Frost Breathing); cannot be taught directly by ordinary knights and must be received in the Inheritance Chamber beneath Fort Sis. Rapidly drains bodily reserves if practiced without Fire-Kindling Potion and sufficient meat. |
+| 騎士傳承 | Knight Inheritance | Transcendent breathing method and knightly lineage passed down to incoming Knight Apprentices inside the Lord's Castle. |
+| 元素律動 | Elemental Rhythm | Wave-like rhythmic pulse sensed inside the ceaseless cold radiating from the blue iceberg in the Inheritance Chamber. |
+| 燃火藥劑 | Fire-Kindling Potion | Glowing, perpetually warm alchemical potion stored in near-unbreakable glass vials; required to prevent frost devouring/assimilation when practicing *Frost Breathing* outside the Inheritance Chamber's wondrous ice (monthly ration: 2 vials noted in Ch. 13–14, 3 vials in Ch. 25 for apprentices; 5 base for Formal Knights, or exchangeable via Military Merit). |
+| 初級騎士 | Junior Knight | Beginning tier of knighthood; Ron notes Uncle Jason is only a Junior Knight and may not fully understand the true nature of Life Energy. |
+| 軍功 | Military Merit | Service merit earned in the Territory Guard, exchangeable for resources such as *Fire-Kindling Potion*. |
+| 鍊金師 | Alchemist | Craftspeople who forge specialized equipment such as the nearly unbreakable glass vials used to hold *Fire-Kindling Potion*. |
+| 太陽聖水 | Sun Holy Water | Rare restorative treasure slated to be auctioned in the Royal Capital during the Midsummer Festival (starting bid: 5,000 Kingdom Gold Coins); sought to heal the bedridden Lord of Sis. |
+| 王國金幣 | Kingdom Gold Coin | Official gold currency of the Kingdom of Helius; wards off Evil Spirits and Aberrant Beast Pollution. Knights carry them in combat, where they warp and must be exchanged via the Merchant Guild at less than a 1:1 ratio. |
+| 仲夏節 | Midsummer Festival | Midsummer holiday in the Kingdom of Helius; coincides with Sis Territory's annual Aberrant Beast Invasion. |
+| 中級騎士 | Mid-Rank Knight | Intermediate knightly tier between Junior Knight and High-Rank Knight; in pure physical stats, a High-Rank Knight is not necessarily stronger than a Mid-Rank Knight. |
+| 超凡武器裝備 | Transcendent Arms and Armor | Specialized weapons and armor able to withstand fierce knightly combat; far costlier than Sis Territory's herbs or furs. |
+| 秘紋 | Arcane Patterns | Ron's umbrella term for the luminous patterns on his Pure White Sphere of Light (shorthand for Mysterious Rune Patterns). |
+| 汙染秘紋 | Pollution Patterns | Arcane Patterns that flooded onto Ron's light sphere when it first transmigrated and lay exposed to the outside world; acts like contamination. |
+| 人體秘紋 | Body Patterns | Arcane Patterns representing the native 'Ron's' body and memories; accurately reflects physical state and can be manipulated in reverse to alter it. |
+| 超凡秘紋 | Transcendent Patterns | Arcane Patterns that appeared on Ron's light sphere while receiving the *Frost Breathing Method* inheritance; tied to the Path of Transcendence. |
+| 冗餘秘紋 | Redundant Patterns | Extra Arcane Patterns mixed into the *Frost Breathing Method* cluster whose exact function Ron has not yet determined. |
+| 奇冰 | Wondrous Ice | Miniature blue iceberg in Fort Sis's underground Inheritance Chamber; lets those who already know a breathing method exists and its principle comprehend it by approaching or touching it. |
+| 寒冰劍術 | Frost Swordsmanship | Sis Territory targeted training technique focused on strengthening a practitioner's physical power; requires territory permission to learn. |
+| 準騎士 | Quasi-Knight | Trainees/aspiring knights not yet formally inducted as knights who drill Battle Formations on the Territory Guard training ground. |
+| 戰陣 | Battle Formation | Tightly ordered military formation drilled by the Territory Guard; provides protection against chaos-induced mutation for non-knights and extra resistance for knights. |
+| 混亂之源 | Source of Chaos | Supernatural threats such as Evil Spirits and Aberrant Beasts that emit chaos capable of mutating ordinary humans on contact. |
+| 秩序之勢 | Aura of Order | Collective protective momentum formed through coordinated drills and strict adherence to laws and formations. |
+| 練法 | Conditioning Method | Practical training technique paired with a breathing method (e.g., *Frost Swordsmanship* paired with the *Frost Breathing Method*). |
+| 劍勢 | Sword Stance | Poised posture just before a strike launches in *Frost Swordsmanship*, when the body's tissues are fully linked and primed for motion; there are twelve stances in total (First: right arm, right leg, waist — straight thrust; Second: both arms, both legs, torso — rear backswing; Fourth: right arm, left leg, torso). |
+| 騎士小隊 | Knight Squad | Small combat unit of the Territory Guard, typically five to ten knights configured around a Battle Formation. |
+| 原始煉體狀態 | Primitive Body-Refining State | The most basic body-refining state known in Sis Territory (also called `原始法門` / primitive method), triggered by overloading the whole body past its limits so Life Energy actively joins vital functions. |
+| 藏火法 | Fire-Concealing Method | Important Territory Guard technique letting an apprentice perform *Frost Breathing* up to five times in a row on a single *Fire-Kindling Potion* while suppressing Life Energy generation so it gradually recovers over roughly half a month; Ron deduces it sustains multiple identical physical states simultaneously, bounded by the potion's finite 'heat' vs. each breath's 'chill'. |
+| 運動科學 | Sports Science | Ron's systematic discipline studying the human body, the interplay between body and motion, and their governing laws—framing the entire Path of Knighthood under this umbrella. |
+| 屬性欄 | Attribute Panel | HUD-like analytical framework Ron eagerly plans to develop using his Pure White Sphere of Light's perspective. |
+| 框架程式 | Framework Program | Ron's programmer metaphor for the Body Patterns acting as a foundational framework that Transcendent Patterns attach to and extend without replacing. |
+| 秘紋程式 | Pattern Program | Compiled Arcane Pattern Program (e.g., *Comprehensive Body-Refining Art*) tracked on Ron's prototype Attribute Panel. |
+| 載體羅恩 | Vessel Ron | Ron's designation for his physical host body on his prototype Attribute Panel list. |
+| 學徒總教官 | Head Instructor of the Apprentices | Senior Territory Guard instructor overseeing all incoming Knight Apprentices' collective drills (held by Arnold). |
+| 軍法官 | Military Judge | Territory Guard disciplinary officer who administers punishments such as flogging for insubordination. |
+| 行刑人 | Executioner | Specialized disciplinary enforcer in Sis Territory who carries out corporal punishments such as flogging alongside the Military Judge. |
+| 實戰訓練 | Combat Training | Practical combat drill category in the Territory Guard's apprentice curriculum. |
+| 持劍訓練 | Sword-Holding Training | Practical Combat Training drill tied directly to the First Sword Stance of *Frost Swordsmanship*. |
+| 震懾光環 | Aura of Dread | Supernatural intimidating aura emitted by Aberrant Beasts (and potent trophies such as Arnold's horn) that tests Knights and Knight Apprentices the instant they make eye contact; the closer one is to transcendence, the stronger its effect. |
+| 整勁 | Unified Force | Traditional martial arts concept recalled by Ron from his homeland: integrating every part of the body into a single coordinated force rather than localized muscle strength; matches the underlying essence of holding a Sword Stance and advancing to Formal Knight. |
+| 出劍訓練 | Sword-Thrusting Training | Second part of the Territory Guard's Sword-Holding Training, practicing the follow-through strike of each Sword Stance (e.g., straight thrust for the First Sword Stance) against a numbered gridded cloth target. |
+| 格布 | Gridded Cloth | Numbered gray cloth target draped across frames along the training ground's edge; ruled like a Go board starting at `(1, 1)` in the bottom-left corner for thrust-accuracy drills. |
+| 訓練劍 | Training Sword | Unsharpened practice sword issued to Knight Apprentices for Sword-Holding and Sword-Thrusting Training. |
+| 超凡煉體術 | Transcendent Body-Refining Art | Evolved form of the *Comprehensive Body-Refining Art* created by integrating all twelve *Frost Swordsmanship* stances plus a custom stance into a single Pattern Program that circulates unified force anywhere throughout the body. |
+| 通用合力定律 | Universal Law of Unified Force | Ron's term (also `通用合力規律`) for the underlying rule governing how transcendent power manifests through unified force inside the body. |
+| 完美先行版 | Perfect Advance Edition | Ron's precision training program built on the *Transcendent Body-Refining Art* to calculate and repeatedly preview the ideal unified-force version of everyday actions (walking, sitting, standing). |
+| 軍需官 | Quartermaster | Territory Guard logistics officer who issues live weapons, leather armor, and field supplies to departing squads. |
+| 首席軍法官 | Chief Military Judge | Senior judicial/disciplinary rank in Sis Territory (held by Waynes concurrently with Deputy Commander of the Territory Guard). |
+| 世界真實 | World's Reality | Term used for the underlying harsh reality sensed outside Sis Territory's protective order, inflicting intense mental pressure on those near transcendence; Ron suspects it corresponds directly to the omnipresent Pollution Patterns visible outside the borders. |
+| 骨哨 | Bone Whistle | Small whistle worn on a cord beneath the collar by apprentices/squad captains to signal direction changes mid-combat. |
+| 荒民 | Wastelander | Morris's term (also `荒野之民` / people of the wilderness) for the freakishly durable humanoid enemies outside Blackstone Outpost; human in nature yet branded enemies of civilization and order across the Kingdom of Helius and the entire continent for utterly rejecting both. The childlike foes fought by the apprentices were premature Wastelander infants force-grown with evil sorcery. |
+| 超凡武器 | Transcendent Weapon | High-value enchanted/specialized weapon (e.g., Morris's pitch-black longsword, weighing 4–5× a standard territory-issued longsword) procured by Sis Territory at great cost. |
+| 秩序之力 | Power of Order | Collective protective force bound to a knight's adherence to oaths and promises; depleted when an individual breaks a vow, weakening the entire squad's resistance against Evil Spirits and Aberrant Beasts. |
+| 聽勁 | Listening to Force | Traditional martial arts concept referenced in the Ch. 47 title describing acute tactile sensitivity to minute shifts in an opponent's force/resistance (achieved by Ron through maintaining Sword Stance unified force). |
+| 超凡自愈 | Transcendent Self-Healing | Extreme regenerative ability displayed by the Wastelander child outside Blackstone Outpost, capable of knitting a shredded heart and reconnecting blood vessels until completely decapitated. |
+| 原始巫術 | Primitive Witchcraft | Referenced in the Ch. 49 title for the dark magical art used by the elderly Wastelander (black mist poured into and drawn from wolf corpses). |
+| 負能量 | Negative Energy | Ron's hypothesis for the black mist drawn from wolf corpses by the elderly Wastelander. |
+| 黑魔法 | Black Magic | Ron's alternate hypothesis for the dark energy wielded by the elderly Wastelander. |
+| 邪術 | Evil Sorcery | Morris's term for the dark art used by Wastelanders to prematurely force-grow infants for combat. |
+| 文明之敵 | Enemies of Civilization | Continent-wide designation for Wastelanders (alongside `秩序之敵` / Enemies of Order); anyone in the Kingdom of Helius or across the continent who kills a Wastelander earns merit rather than punishment. |
+| 秩序之源 | Source of Order | Counterpart to `混亂之源` (Source of Chaos); human civilization, kingdoms, and orderly territories that naturally draw coordinated hostility from Chaos-aligned threats. |
+| 混亂陣營 | Chaos Faction | Loose umbrella for forces aligned against order—Wastelanders, Evil Spirits, and Aberrant Beasts—who may fight each other in isolation yet instinctively prioritize attacking any nearby Source of Order. |
+| 傳承儀式 | Inheritance Ritual | Reward offered by Waynes for killing each remaining Wastelander elder outside Blackstone Outpost. |
+| 混亂之域 | Domain of Chaos | Space-distorting zone (also shortened to `亂域` / chaos domain) formed by the Wastelander elders' black-mist canopy of writhing Pollution Patterns; dulls senses, warps perceived distance, and muffles sound. Limited in area while unlinked to other chaos domains. |
+| 隔音結界 | Soundproofing Barrier | Hypothesized magical barrier Ron suspects Waynes used to prevent Kale from overhearing their post-trial conversation. |
+| 傳音入密 | Voice Transmission | Traditional *wuxia* martial arts technique (also rendered as *secret voice transmission*) recalled by Ron as an alternate hypothesis for how Waynes isolated their conversation. |
+| 邪教徒 | Cultist | Hostile enemy force blurted out by Instructor Morris alongside Aberrant Beasts during the sudden southern raid near Blackstone Outpost (Ch. 56). |
+| 守備部隊 | Garrison Troops | Defensive garrison branch of the Territory Guard; most Knight Apprentices who fail to advance into Formal Knights become garrison soldiers and serve at least five years according to their own choice. |
+| 文書 | Official Document | Official paperwork or contracts; in Town of Sis, the word "book" (`書`) immediately makes ordinary townsfolk think of official documents rather than bound books (`書籍`), which are shunned as wizard-related taboos. |
+| 巫師 | Wizard | Legendary transcendent beings referenced in folk lore; Aunt Mary claims books were invented by wizards and that anything connected to wizards attracts Evil Spirits. |
+| 大騎士 | Great Knight | Knightly rank held by the First Lord of Sis over two hundred years ago when he received his frontier fief. |
+| 巫師遺寶 | Wizard Relic | Treasure/relic left behind by wizards; the First Lord of Sis possessed one able to dispel Evil Spirits over a vast area, though frequent use led to a grim end. |
+| 巫師遺物 | Wizard Artifact | Term used by Aunt Mary for remnants/items left by wizards that draw Evil Spirits and bring misfortune. |
+| 赫琉斯秩序 | Order of Helius | Collective order of the Kingdom of Helius; lords across the kingdom agreed that newly opened land brought into the Order of Helius would be formally recognized as theirs. |
+| 東方血統 | Eastern lineage | Heritage shared by many Sis Territory residents whose ancestors fled westward from the fallen Kingdom of Gustala in the east; Ron's father carried him as an infant across the wilderness alone from the east. |
+| 超凡強化 | Transcendent Enhancement | Attribute Panel metric tracking how many bodily systems tied to the twelve Sword Stances Ron has enhanced (e.g., `12/12` balanced whole-body enhancement). |
+| 強化等級 | Enhancement Tier | Ron's three-tier physical enhancement framework: Tier 1 = reaching the natural human peak in at least one attribute (on par with Blue Star's top athletes); Tier 2 = all systems at peak plus at least one pushed past the limit; Tier 3 = all systems pushed to the ceiling allowed by Life Energy / the practitioner's breathing method. |
+| 待整理程式 | Programs Pending Organization | Attribute Panel field for techniques whose Arcane Patterns have not yet been compiled into a finished Pattern Program (e.g., *Frost Breathing Method* in Ch. 58). |
+| 啟明星 | Morning Star | Mysterious target sought by the Church of World Salvation under a divine oracle; even Bishop Ionel does not know what it actually is, only that the God of Redemption demands it. |
+| 神諭任務 | Oracle Mission | Divine mandate undertaken by Bishop Ionel and his expedition from the Church of World Salvation to locate the Morning Star. |
+| 救贖之神 | God of Redemption | Deity worshipped by the Church of World Salvation (also invoked as `救贖之主` / Lord of Redemption). |
+| 祭司 | Priest | One of the two internal orders/sequences of the Church of World Salvation (alongside Knights); uniquely capable of communing with their deity and channeling Divine Punishment. |
+| 神罰 | Divine Punishment | Supernatural judgment invoked in the deity's name by qualified Priests (such as Bishop Ionel). |
+| 心靈權杖 | Scepter of the Mind | Foot-long metal short-scepter topped with a cracked white gemstone; ancestral heirloom of Nasar capable of controlling up to six Aberrant Beasts at once before risking overload and shattering. |
+| 偽神之國 | Nation of False Gods | Derogatory term used by the Church of World Salvation (e.g., Bishop Ionel) for the Kingdom of Helius. |
+| 救贖使者 | Envoy of Redemption | Bishop Ionel's term for members of his Church of World Salvation expedition. |
+| 救贖正道 | True Path of Redemption | Core tenet cited in Church of World Salvation doctrine ("must make manifest the true path of redemption"), forbidding disguises. |
+| 信鴉 | Messenger Raven | Trained raven used by Sis Territory's knights/guards to scout and relay sightings of Aberrant Beasts in the dark. |
+| 大陸六國 | Six Nations of the Continent | Collective geopolitical term for the six major nations on the continent, led in strength by the Empire of Oz and followed by the Kingdom of Helius. |
+| 荒民王子之亂 | Wastelander Prince Rebellion | Historical upheaval that weakened the Kingdom of Helius; without it, Helius might already have surpassed the Empire of Oz as the continent's strongest power. |
+| 東境大開拓 | Great Eastern Expansion | Anticipated eastward frontier expansion into the vast untamed lands beyond Sis Territory; would place Sis Territory at the centerpiece of kingdom plans. |
+| 戰鬥形態 | Combat Form | Mutated battle state entered by most Aberrant Beasts after prolonged fighting (e.g., a thick-hided, feathered meat-sphere bristling with venomous, fanged tongue-like tentacles); shrugs off anything short of a Transcendent Weapon and costs several times more to kill. |
+| 超凡感知 | Transcendent Perception | Also called `超凡直覺` (*Transcendent Intuition*); the core breakthrough threshold of a High-Rank Knight, detaching awareness beyond the physical body to perceive every detail across roughly twenty paces in every direction. |
+| 淨肉 | Purified Meat | Edible meat harvested from Aberrant Beast limbs/carcasses and purified; yields 5–10× the Life Energy of an equal weight of Fire Beef (comparable to a Mid-Rank Knight vs. a Knight Apprentice). Only obtainable during the annual midsummer Aberrant Beast Invasion, and its transcendent factors gradually fade over time in storage. |
+| 蛻變獸 | Metamorphosed Beast | Ultimate form of an Aberrant Beast mutated to its limits; sheds its chaotic body to emerge as the perfected form of a single creature (e.g., the two full-bodied wolf Metamorphosed Beasts five years ago). Nearly at peak strength upon emergence, intelligent enough to target Battle Formation weak points, and capable of overwhelming Formal Knights in formation. |
+| 棄絕者 | the Forsaken | People cast out by the entire world and era—known in the wider world as Wizards. Anyone who dares try to become a Wizard meets a tragic end; if unlucky, their entire family dies alongside them. |
+| 棄絕者遺物 | Relics of the Forsaken | Artifacts left behind by the Forsaken (Wizards). Anyone may wield them at a cost, though followers of the true gods pay a lighter price (e.g., Nasar suffering only a temporary headache from using the *Scepter of the Mind*). Bishop Ionel identifies Sis Territory's Messenger Ravens as Relics of the Forsaken. |
+| 棄絕者後裔 | Descendant of the Forsaken | Lineage descriptor applied to Nasar; grants deep familiarity with the workings and power of Relics of the Forsaken. |
+| 荒野之友 | Friend of the Wild | Statuette artifact/relic (`【荒野之友】雕像`) controlled by Bishop Ionel to part and close gnarled Gnarlwood Forest branches silently around his expedition. |
+| 寂靜護符 | Amulet of Silence | Stealth/concealment relic (`【寂靜護符】`) channeled by Bishop Ionel alongside the *Friend of the Wild* statuette to slip past Sis Territory patrols. |
+| 執事 | Deacon | Internal rank/title within the Church of World Salvation (`救世教`), carrying varying authority depending on the specific duties assigned. |
+| 聖劍執事 | Deacon of the Sacred Sword | Higher-tier deacon title within the Church of World Salvation, one step below a knightly order commander. Bestowed temporarily upon Athanasi after enduring a month of hardship alongside Bishop Ionel. |
+| 辟火蛛絲布 | Fire-Warding Spidersilk Cloth | Lightweight, fireproof specialty fabric from the Empire of Oz (raw Ch. 71 S2T `闢火蛛絲布`) able to stop any non-transcendent blade; rivals or edges past knight armor. Finished garments must be tailored with matching spidersilk thread and special craft inside the empire. |
+| 金幣卡槽 | Gold-Coin Slot | Recessed slots forged into the interior of every suit of armor across the Six Nations of the Continent to hold Kingdom/national gold coins against chaos; notably absent from cultist armor. |
+| 呼吸法同步進度 | Breathing Method Sync Progress | Attribute Panel metric tracking how close Ron is to reproducing the exact inheritance state beside the Wondrous Ice (`60%` in Ch. 73). |
+| 肉身強化進度 | Physical Enhancement Progress | Attribute Panel metric tracking incremental gains from each bout of physical enhancement (down to `0.01%`). |
+| 身體合力進度 | Unified Body Force Progress | Attribute Panel metric tracking Ron's progress toward unifying his body's force to become a Formal Knight (`70%` peak outside knight state; `100%` inside knight state in Ch. 73). |
+| 騎士中隊 | Knight Squadron | Mobile combat arm of Sis Territory's Territory Guard, paired with the fixed garrison Quasi-Knights (`固定駐防的準騎士`). |
+| 血脈異能 | Bloodline Ability | Supernatural ability awakened or forged at the Mid-Rank Knight stage (e.g., Waynes's sound-isolating speech, Morris's Extreme-Cold Ability); merely an amplification/byproduct of the knight's body and will. |
+| 超凡血脈 | Transcendent Bloodline | Innate or forged transcendent lineage required to advance past Junior Knight; knights without one may forge their own after a second limit-break (`二次破限`) and pass it to descendants. |
+| 新晉騎士 | Newly Promoted Knight | Alternate designation for Junior Knight (`初級騎士`) upon condensing a Life Seed. |
+| 血繼儀式 | Bloodline Inheritance Ritual | Rumored Royal Capital ritual that transfers a Transcendent Bloodline to an ordinary person at the cost of the life of another person who possesses one. |
+| 二次破限 | Second Limit-Break | Breaking past physical/organ limits a second time; lays the foundation for a knight without an innate Transcendent Bloodline to tap into and forge their own bloodline power. |
+| 極寒異能 | Extreme-Cold Ability | Bloodline Ability derived from the *Frost Breathing Method* that coats skin in frost so cold it feels like burning fire; in Sis Territory, only Morris and Commander Corbett can push it to that level. |
+| 王國敕令 | Royal Edict | Official decree of the Kingdom of Helius delivered by the Malin Merchant Guild, proclaiming veneration of the Lord of Radiance. Printed-looking heavy paper topped with the Kingdom of Helius crest (a griffin, blossoms, and framing vines curving like cupped hands). |
+| 光輝之主 | Lord of Radiance | True god (`正神`) newly proclaimed for veneration across the Kingdom of Helius by Royal Edict in Ch. 79. Governs light and order; titled *Incarnation of the Great Sun* (`大日的化身`). |
+| 正神 | True God | Orthodox/legitimate deity recognized by a kingdom (e.g., the Lord of Radiance), as opposed to false gods or cult deities. |
+| 神聖箴言 | Sacred Maxim | Sacred precept/words of the Lord of Radiance (also called `光輝箴言` / *Radiant Maxim*); reciting them wards off and dissolves chaos. Opens with "Resplendent radiance, guard life and shield the spirit..." (`濯濯光輝，保命護靈……`). |
+| 光輝箴言 | Radiant Maxim | Alternate name for the Sacred Maxim (`神聖箴言`) of the Lord of Radiance. Temporary effect requiring repeated chanting; collective chanting also shields bystanders from mental pressure. |
 
 ---
 
 ## 4. Formatting & S2T Repair Notes (排版與繁簡修正備忘)
 
 - Source `69shuba.tw` uses automated Simplified-to-Traditional conversion; verify anomalous Taiwanese vocabulary (`計程車` inside `...的士...`, `發/髮`, `幹/干`, `後/后`, `滑鼠`, `程式`, `記憶體`) against surrounding context before translating.
+- Chapter 2 repairs: `波函式` → `波函數` (*wave function*), `不斷默：` → `不斷默念：` (*silently chanted inwardly*), `互相認知` → `互相認識` (*know each other*), `檢視` → `查看` (*read/check*), `大機率` → `大概率` (*almost certainly*).
+- Chapter 3 repairs: `挺齊` → `挺起` (*shot upright*), `開啟門` → `打開門` (*pulled the door open* — automated S2T conversion artifact for `打开门`), `我不關` → `我不管` (*I don't care*), `埃了一巴掌` → `挨了一巴掌` (*been slapped*), `最快地速度` → `最快的速度` (*at top speed*), `三步並做兩步` → `三步並作兩步` (*in two long strides*), `溼意` → `濕意` (*dampness*).
+- Chapter 4 repairs: `開啟莉雅送來的紙包` → `打開莉雅送來的紙包` (*unwrapped the paper parcel* — automated S2T conversion artifact for `打开`), `最直接地接觸` → `最直接的接觸` (*most direct chance*), `如人人都懼怕危險` → `如果人人都懼怕危險` (*if everyone feared danger*), `不在像` → `不再像` (*no longer like*).
+- Chapter 5 repairs: `本土光球` → `本體光球` (*his true-form light sphere*), `進在眼前` → `近在眼前` (*looming right in front of him*), `對他來說一種威脅` → `對他來說是一種威脅` (*a genuine threat to him*), `並未收到直接威脅` → `並未受到直接威脅` (*suffered any direct harm/threat*), `而是隻代入了` → `而是只代入了` (*linked only*), `帶上了VR眼睛` → `戴上了VR眼鏡` (*slipping on a VR headset*), `當然是，否熟練` → `當然是否熟練` (*whether he was any good at it*).
+- Chapter 6 repairs: `隻要` → `只要` (*simply by*), `收到了某種未知力量的影響` → `受到了某種未知力量的影響` (*affected by some unknown force*), `這種情況下` → `這種情況` (*that exact predicament*), `一種表面` → `一種表現` (*a manifestation*), `穿越則羅恩` → `穿越者羅恩` (*Ron the transmigrator*), `日積月累地過程中` → `日積月累的過程中` (*accumulated day by day*), `開啟房門` / `大門突然開啟` → `打開房門` / `大門突然打開` (*pulled open the door* / *suddenly swung open* — automated S2T conversion artifact for `打开`), `接下來要的那個人` → `接下來要見的那個人` (*the man he was about to meet*), `支援` → `支持` (*supporting*). Note: `程式` / `程式設計師` / `後臺` / `模組` here are genuine modern programming terms (not S2T glitches).
+- Chapter 7 repairs: `訊息` → `消息` (*word/news* — automated S2T artifact), `資訊` → `信息` (*details/information* — automated S2T artifact), `支援` → `支持` (*supporting* — automated S2T artifact), `潮溼` → `潮濕` (*damp*), `雪沒在下了` → `雪沒再下了` (*stopped snowing*), `壓抑著地爭吵聲` → `壓抑著的爭吵聲` (*muffled sound of an argument*), `猜的出來` → `猜得出來` (*figure out*).
+- Chapter 8 repairs: `應該超凡之力` → `應該是超凡之力` (missing `是`, *ought to be a manifestation of transcendent power*), `那超凡之力又什麼？` → `那超凡之力又是什麼？` (missing `是`, *then what is transcendent power?*), `搧風` → `扇風` (TW variant for *fanning*, alongside `扇出來的風` right after it), `侷促` → `局促` (*awkward / ill at ease*).
+- Chapter 9 repairs: `屋內內` → `屋內` (duplicated `內`, *inside the cottage*), `手上了力量` → `手上的力量` (`了` → `的`, *strength in his hands*), `再將` → `在將` (homophone typo, *by the time he finished*), `挑了起來` → `跳了起來` (homophone typo, *sprang right up*), `佔據上方` → `佔據上風` (homophone typo, *with a clear head / regained the upper hand*), `人體本體的控制` → `人體本能的控制` (typo echoing the earlier line, *instinctive bodily control*).
+- Chapter 10 repairs: `又什麼人有資格談公平呢` → `又有什麼人有資格談公平呢` (missing `有`, *who had any right to speak of fairness?*), `訊息` (4×) → `消息` (automated S2T artifact for *news/word*), `機率` / `大機率` → `概率` / `大概率` (automated S2T artifact for *odds/almost certainly*), `儘管他所有猜測` → `儘管他有所猜測` (transposed typo, *even though he had his suspicions*), `如何不加改變的話` → `如果不加改變的話` (typo `如何` → `如果`, *if nothing changed*), `一個只著輕甲計程車兵` → `一個只著輕甲的士兵` (classic `69shuba.tw` `計程車` splitting `的士` bug for *a soldier wearing only light armor*).
+- Chapter 11 repairs: `這三隻隊伍` → `這三支隊伍` (`隻` → `支` measure word typo for *three columns*), `沒在鋪新的了` → `沒再鋪新的了` (`在` → `再` homophone typo, *stopped laying fresh flagstones*), `那位帶著羅恩等人進來計程車兵` → `那位帶著羅恩等人進來的士兵` (classic `69shuba.tw` `計程車` splitting `的士` bug for *the soldier who led Ron and the others in*), `未帶頭盔` → `未戴頭盔` (`帶` → `戴` homophone typo, *without a helmet*), `將頭盔面罩拉下` (contextualized as *flipped open their helmet visors* to align with `合上面罩` *snapped their visors shut* later in line 63), `楞了一下` → `愣了一下` (*blinked in surprise*), `大機率` → `大概率` (automated S2T artifact for *almost certainly*), `將西斯堡所在的矮山，又向東北而去` → missing verb (`環繞` / *curving around*, confirmed by the following line's `圈在`).
+- Chapter 12 repairs: `城邦主樓` → `城堡主樓` (typo, *castle's main keep*), `只能需要在領主城堡接受傳承` → `只能在領主城堡接受傳承` (redundant `需要`), `眼下這種情況下` → `眼下這種情況` (extra `下`), `虛託` → `虛脫` (homophone typo, *completely drained*), `夏多` (2×, lines 41 & 43) → `羅恩` (*Ron* — author name slip from another protagonist), `佇列` → `隊列` (Taiwan S2T artifact for `队列`, *column/line*), `一眾` → `一眾人` (missing `人`), `階段` → `階梯` / `台階` (typo, *steps*), `迴圈` → `循環` (automated S2T CS mapping for *cycle*), `甫一齣現` → `甫一出現` (automated S2T homograph bug `出` → `齣`, *the moment it appeared*), `淵源不斷` → `源源不斷` (homophone typo, *endless stream*).
+- Chapter 13 repairs: `提到一定程度` → `提高到一定程度` (missing `高`, *risen to a certain degree*), `大機率` → `大概率` (automated S2T artifact for *almost certainly*), `真正門檻` → `真正的門檻` (missing `的`, *the real threshold*), `明天盛夏` → `明年盛夏` (typo `天` → `年`, *next midsummer's Aberrant Beast Invasion*), `佇列` → `隊列` (Taiwan S2T artifact for `队列`, *formation/column*).
+- Chapter 14 repairs: `放下吧` → `放心吧` (typo, *don't worry*), `叮鈴鈴地清脆聲音` → `叮鈴鈴的清脆聲音` (`地` → `的`), `比其他這個初來乍到者` → `比起他這個初來乍到者` (typo, *compared to a newcomer like himself*), `開啟看看吧` / `開啟袋子` → `打開看看吧` / `打開袋子` (automated S2T conversion artifact for `打开`), `躺著地五根` → `躺著的五根` (`地` → `的`).
+- Chapter 15 repairs: `訊息` (2×) → `消息` (automated S2T conversion artifact for *news/word*), `別想太擔心了` → `別太擔心了` (typo, *don't worry too much*), `中級其實` → `中級騎士` (homophone typo, *Mid-Rank Knight*), `對此確實知之甚深` → `對此卻是知之甚深` (homophone typo `確實` → `卻是`, *however, knew it well*).
+- Chapter 16 repairs: `向福斯一樣` → `像福斯一樣` (homophone typo `向` → `像`, *just like Foss*), `本體光圈` → `本體光球` (typo `圈` → `球`, *true-form light sphere*), `反應` (4×, lines 41, 59, 75, 77) → `反映` (homophone typo, *reflect*), `集中的其中一個` → `集中到其中一個` (typo `的` → `到`, *focused on one*), `同時發生的聯動` → `同時發生了聯動` (typo `的` → `了`, *linked together at once*), `從來開始` → `從頭開始` (typo, *from scratch*), `逕自` → `徑自` (variant, *straight / without another word*).
+- Chapter 17 repairs: `只准備` → `只準備` (variant `准` → `準`, *planned only to*), `開啟房門` / `開啟門` → `打開房門` / `打開門` (automated S2T conversion artifact for `打开`), `即便在執行` → `即便再執行` (homophone typo `在` → `再`, *even if he ran it again*), `名為【寒冰劍術】鍛鍊技巧` → `名為【寒冰劍術】的鍛鍊技巧` (missing `的`).
+- Chapter 18 repairs: `難道遇見` → `難得遇見` (typo `道` → `得`, *rarely / for once met*), `佇列` (4×) → `隊列` (Taiwan S2T artifact for `队列`, *drill formations*), `大機率` → `大概率` (automated S2T artifact for *almost certainly*), `明明傑森明明` → `明明傑森` (duplicated `明明`), `蓋應` → `蓋因` (homophone typo, *because*), `戰場上計程車兵` → `戰場上的士兵` (classic `69shuba.tw` `計程車` splitting `的士` bug for *a soldier on the battlefield*).
+- Chapter 19 repairs: `佇列` → `隊列` (Taiwan S2T artifact for `队列`, *front rank/column*), `一種學徒` → `一眾學徒` (typo, *the apprentices*), `模仿者` → `模仿著` (typo, *imitating*), `因為沿著斜坡` → `應該/會沿著斜坡` (typo `因為`, *ought to roll down*), `持劍鍛鍊的會必然會` → `持劍鍛鍊必然會` (extra `的會`), `等帶` → `等待` (homophone typo, *wait for*), `聯絡第一劍勢` → `練習第一劍勢` (homophone typo `聯絡` → `練習`, *practice*), `不想幹的事` → `不相干的事` (homophone typo, *unrelated things*).
+- Chapter 20 repairs: `他母親也是一位的正式騎士` → `他母親也是一位正式騎士` (extra `的`, *his mother is also a Formal Knight*), `行不行懂` → `行不行通` (typo, *whether it'll actually work*), `部份` → `部分` (TW variant, *part*), `大機率` → `大概率` (automated S2T artifact, *almost certainly*), `說這` → `說著` (homophone typo, *with that / as he spoke*), missing `?` after `要不要練寒冰劍術`.
+- Chapter 21 repairs: `訊號` (4×) → `信號` (automated S2T artifact for *signal*), `混不受力` → `渾不受力` (typo, *utterly weightless*), `但其實此刻的已經被` → `但其實此刻的他已經被` (missing `他`, *in truth he was firmly pinned*), `資訊` → `信息` (automated S2T artifact for *detail/information*), `把扶著` → `扶著` / `把著` (duplicated/garbled verb, *braced/held*), `如果說只羅恩一個人` → `如果說只有羅恩一個人` (missing `有`, *if Ron alone*), `在自己並沒什麼更好辦法的情況` → `的情況下` (missing `下`, *with no better ideas*), `一半多人` → `一百多人` (typo `半` → `百`, *over a hundred recruits*), `在明顯不過了` → `再明顯不過了` (homophone typo `在` → `再`, *couldn't have been clearer*).
+- Chapter 22 repairs: `佇列` (6×) → `隊列` (Taiwan S2T artifact for `队列`, *formation/drill*), `聯絡過多次` → `練習過多次` (homophone typo `聯絡` → `練習`, *practiced many times*), `發現類似的發現` → redundant `發現` (*made a similar discovery*), `生命能量的執行` → `生命能量的運行` (automated S2T CS mapping `运行` → `執行`, *flow/circulation of Life Energy*), `這個反應可是運動` → `可以是運動` (missing `以`, *can be movement*), `點得不同了` → `點得不動了` (homophone typo `不同` → `不動`, *frozen stiff / unable to move*), `大機率` → `大概率` (automated S2T artifact, *almost certainly*).
+- Chapter 23 repairs: `地球上` → harmonized to `Blue Star` (author slip in line 71; `藍星` appears six lines later in line 77), `想像` → `想象` (TW variant), `儘可能` → `盡可能` (TW variant). No new named characters, locations, or spells introduced (Justin's unnamed father briefly referenced).
+- Chapter 24 repairs: `完全一圈` → `完成一圈` (typo, *finishing a lap*), `一週` → `一周` (automated S2T homograph bug `周` → `週`, *one lap around*), `提羅恩選擇了` → `替羅恩選擇了` (homophone typo `提` → `替`, *chose for Ron*), `區域性` → `局部` (automated S2T conversion bug, *locally*), `並不屬於` → `並不遜於` (homophone typo, *didn't fall short of*), `迴歸` → `回歸` (TW variant), `溼潤` → `濕潤` (TW variant), `身影后` → `身影後` (automated S2T homograph bug `後` → `后`), `訓練專案` (2×) → `訓練項目` (TW S2T artifact for `项目`, *training drill*).
+- Chapter 25 repairs: `給每月給` → `每月給` (duplicated `給`), `接過就這麼` → `結果就這麼` (homophone typo `接過` → `結果`, *as a result*), `教練` → `教官` (author slip, *instructor*), `儘可能` → `盡可能` (TW variant), `佇列` → `隊列` (Taiwan S2T artifact for `队列`, *formation*), `大機率` → `大概率` (automated S2T artifact, *almost certainly*), `最上限` → redundant `最` (*upper limit*), `准備妥當準備` → `準備妥當，準備` (variant `准` → `準`), `開啟，喝下去` → `打開，喝下去` (automated S2T conversion artifact for `打开`, *open it, drink it down*), `說去來` → `說起來` (typo `去` → `起`, *come to think of it*), `反應` (2×, lines 93 & 97) → `反映` (homophone typo, *reflect*). Also harmonized Ch. 25's stated monthly apprentice ration (`三支` / 3 vials) in the glossary alongside Ch. 13–14's 2-vial note.
+- Chapter 26 repairs: `雪畫` → `雪花` (typo, *snowflakes*), `挺懂了` → `聽懂了` (homophone typo, *understood*), `支援` → `支持` (automated S2T artifact, *support*), `繞是` → `饒是` (homophone typo, *even someone as seasoned as*), `說提到` → `提到` (redundant `說`, *mentioned*), `大機率` → `大概率` (automated S2T artifact, *almost certainly*), `剋制` → `克制` (TW variant, *countered/restrained*). No new named characters, locations, or spells introduced.
+- Chapter 27 repairs: `訊息` → `消息` (automated S2T artifact, *information/news*), `其他不一定` → `其他人不一定` (missing `人`, *the others don't necessarily*), `這次回到` → `這才回到` (homophone typo `次` → `才`, *finally headed back*), `會和了` → `會合了` (homophone typo `和` → `合`, *rejoined*), `空蕩蕩的獨自` → `空蕩蕩的肚子` (homophone typo, *empty stomachs*), `要是在不能` → `要是再不能` (homophone typo `在` → `再`, *if he still couldn't*), `未必太過清澈了` → `未免太過清澈了` (typo, referencing the meme `清澈的愚蠢` / naive cluelessness), `引數` → `參數` (automated S2T CS mapping, *parameters*), `儘可能` → `盡可能` (TW variant, *as thoroughly as possible*). No new named characters, locations, or spells introduced.
+- Chapter 28 repairs: `在這個時間` → `在這個世界` (IME `sj` typo echoing Ch. 27's ending, *in this world*), `好不夠` → `還不夠` (typo, *not nearly enough*), `大機率` → `大概率` (automated S2T artifact, *almost certainly*), `儘量` → `盡量` (TW variant, *as much as possible*), `升起了火` → `生起了火` (variant/homophone typo, *lit a fire*), `記得帶通過` → `亟待通過` / `等待通過` (garbled typo, *waiting to be re-examined*), `生命能量執行機制` → `生命能量運行機制` (automated S2T CS mapping `运行` → `執行`, *operating/circulation mechanism of Life Energy*). Added `運動科學` (*Sports Science*) and `屬性欄` (*Attribute Panel*); updated `劍勢` note with Fourth Sword Stance emphasis.
+- Chapter 29 repairs: `這點羅恩並不意味` → `這點羅恩並不意外` (homophone typo `意味` → `意外`, *Ron wasn't surprised by this*), `最佳化` → `优化` (automated S2T/TW mapping, *optimizing*), `也就說` → `也就是說` (missing `是`, *in other words*), `模版` → `模板` (variant, *template*), `來是人體秘紋發生改變` → `來使人體秘紋發生改變` (homophone typo `是` → `使`, *let the Body Patterns change*), `即時` (3×) → `实时` (automated S2T/TW mapping, *real-time / on the spot*), `即時反應身體狀態` → `即時反映身體狀態` (homophone typo `反應` → `反映`, *reflect his physical state in real time*), `出現視野當中` → `出現在視野當中` (missing `在`, *appear inside his field of vision*), `視覺化面板` / `視覺化` (automated S2T/TW mapping for `可视化`, *visual panel*). Added `框架程式` (*Framework Program*), `秘紋程式` (*Pattern Program*), and `載體羅恩` (*Vessel Ron*).
+- Chapter 30 repairs: `儘量` → `盡量` (TW variant, *as much as possible*), `傑森能任務中` → `傑森能在任務中` (missing `在`, *in his missions*), `佇列` (7×) → `隊列` (Taiwan S2T artifact for `队列`, *formation*), `一遍遍的練` → `一遍遍地練` (`的` → `地`, *repeat them over and over*), `難以承受著枯燥的訓練` → `難以承受這枯燥的訓練` (homophone typo `著` → `這`, *couldn't bear this tedious training*), `開啟` (3×) → `打開` (automated S2T conversion artifact for `打开`, *open*), `真正計程車兵` → `真正的士兵` (classic `69shuba.tw` `計程車` splitting `的士` bug for *real soldiers*), `產生的非常濃厚的興趣` → `產生了非常濃厚的興趣` (typo `的` → `了`, *felt a keen surge of interest*). Added characters `Aunt Lishan` (`利珊大嬸`), `Arnold` (`阿諾德`), and `Leland` (`利蘭`), plus terms `學徒總教官` (*Head Instructor of the Apprentices*) and `軍法官` (*Military Judge*).
+- Chapter 31 repairs: `開啟` (2×) → `打開` (automated S2T conversion artifact for `打开`, *open*), `收到什麼傷害` → `受到什麼傷害` (homophone typo `收` → `受`, *suffered any injury*), `交個之前去取的利蘭` → `交給之前去取的利蘭` (typo `個` → `給`, *handed to Leland*), `慾言又止` → `欲言又止` (automated S2T homograph bug `欲` → `慾`, *opened their mouths to speak then held back*), `直視畸變獸程度` → `直視畸變獸的程度` (missing `的`), `只畸變獸的一隻角` → `只是畸變獸的一隻角` (missing `是`, *just a single horn*), `矇混過關` → `蒙混過關` (variant, *shrug off*), `十遍` → `十鞭` (homophone typo `遍` → `鞭`, *ten lashes*), `當場磨鍊心智的手段` → `當作磨鍊心智的手段` (typo `場` → `作`, *as a way to temper his mind*), `上位被執行鞭刑` → `上午被執行鞭刑` (typo `位` → `午`, *flogged that morning*), `新專案` → `新項目` (TW S2T artifact for `项目`, *new drill*), `大機率` → `大概率` (automated S2T artifact, *a strong chance*), `瑪麗大嬸` → harmonized to `Aunt Mary` (`瑪麗嬸嬸`), `怕了拍` → `拍了拍` (typo `怕` → `拍`, *clapped/patted*). Added terms `行刑人` (*Executioner*), `實戰訓練` (*Combat Training*), and `持劍訓練` (*Sword-Holding Training*).
+- Chapter 32 repairs: `那隻角來來自` → `那隻角來自` (duplicated `來`, *that horn came from*), `普通畸變獸震懾光環` → `普通畸變獸的震懾光環` (missing `的`, *ordinary Aberrant Beast's Aura of Dread*), `大機率` → `大概率` (automated S2T artifact, *almost certainly*), `訊息` → `消息` (automated S2T artifact, *news/revelation*). Added term `震懾光環` (*Aura of Dread*).
+- Chapter 33 repairs: `在進行劍勢訓練時會光球表面會自然生成` → duplicated `會` (*naturally appeared on the light sphere*), `假象出來的虛擬能量` → `假想出來的虛擬能量` (homophone typo `假象` → `假想`, *hypothetical virtual energy*), `其反應的本就是` → `其反映的本就是` (homophone typo `反應` → `反映`, *what it reflects*), `變數` → `變量` (TW S2T CS mapping, *variables*), `正確的那樣` → `正確的那一個` (typo, *the right solution*), `而是隻有正式騎士` → `而是只有正式騎士` (S2T artifact `只` → `隻`, *only a Formal Knight*), `區域性的肌肉力量` → `局部的肌肉力量` (automated S2T conversion bug, *localized muscle strength*). Added term `整勁` (*Unified Force*).
+- Chapter 34 repairs: `更復雜` → `更複雜` (S2T homograph artifact `复` → `復` instead of `複`, *more complex*), `將右手向前退出` → `將右手向前推出` (homophone typo `退` → `推`, *thrust his right hand forward*), `兩者時間應該是存在一定差距的` → `兩者之間應該是存在一定差距的` (homophone typo `時間` → `之間`, *a gap between the two*), `便宜不多` → `偏移不多` (homophone typo `便宜` → `偏移`, *hadn't missed by much*). Added terms `出劍訓練` (*Sword-Thrusting Training*), `格布` (*Gridded Cloth*), and `訓練劍` (*Training Sword*).
+- Chapter 35 repairs: `沒有在報座標` → `沒有再報座標` (homophone typo `在` → `再`, *stopped calling out coordinates*), `從來也聽說過` → `從來沒聽說過` (typo `也` → `沒`, *never heard of*), `實打實的出現了` → `實打實地出現了` (`的` → `地`), `收到了莫里斯的一點點特殊對待` → `受到了莫里斯的一點點特殊對待` (homophone typo `收` → `受`, *received a touch of special attention*), `查了至少六七個格子` → `差了至少六七個格子` (homophone typo `查` → `差`, *off by at least six or seven squares*), `連續刺激` → `連續刺擊` (typo `刺激` → `刺擊`, *repeated thrusts*), `身體之外東西` → `身體之外的東西` (missing `的`), `聽到羅恩冷汗直冒` → `聽得羅恩冷汗直冒` (typo `到` → `得`, *cold sweat broke out on Ron's back*), `練出來這份熟練度` → `練出來的這份熟練度` (missing `的`). No new named characters, locations, or spells introduced.
+- Chapter 36 repairs: `打出不錯的成就` → `打出不錯的成績` (typo `成就` → `成績`, *score respectable marks*), `迴圈往復` → `循環往復` (automated S2T CS mapping `循环` → `迴圈`, *in a repeating cycle*), `報到名字的隊伍` → `報出/點到名字的隊伍` (typo `到` → `出` / `報` → `點`, *every squad whose name is called*). Added terms `超凡煉體術` (*Transcendent Body-Refining Art*), `通用合力定律` (*Universal Law of Unified Force*), `完美先行版` (*Perfect Advance Edition*), and `軍需官` (*Quartermaster*).
+- Chapter 37 repairs: `楞了幾秒` → `愣了幾秒` (*froze solid for several seconds*), `隨機就是一陣惡寒` → `隨即就是一陣惡寒` (homophone typo `隨機` → `隨即`, *followed immediately by a chill*), `這話一齣` → `這話一出` (automated S2T homograph bug `出` → `齣`, *the moment those words left his mouth*), `沉甸甸的時候` → `沉甸甸的石頭` (typo `時候` → `石頭`, *a heavy stone pressing down*), `這可真實到底體現在什麼地方呢` → `這個真實到底體現在什麼地方呢` (typo `可` → `個`, *where does that reality actually show itself?*), `有一個意外出現了` → `又一個意外出現了` (homophone typo `有` → `又`, *the next incident*). Added location `Blackstone Outpost` (`黑石崗哨`), rank `首席軍法官` (*Chief Military Judge*), and updated `Waynes` (`韋恩斯`) and `副統領` entries.
+- Chapter 38 repairs: `避免自己也別淘汰` → `避免自己也被淘汰` (homophone typo `別` → `被`, *avoid getting eliminated himself*), `檢視` → `查看` (automated S2T artifact, *inspect*), `強壯鎮定` → `強裝鎮定` (homophone typo `強壯` → `強裝`, *forced himself to look calm*), `說這話` → `說著話` (homophone typo `這` → `著`, *trading casual remarks*), `對中` → `隊中` (homophone typo `對` → `隊`, *middle of the column*), `都是絕對呢` → `都是絕地呢` (homophone typo `絕對` → `絕地`, *a dead zone / death trap*), `是不是我亂陣型了` → `是不是我打亂/弄亂陣型了` (missing verb, *Did I mess up the formation?*), `開啟存放畸變獸角的盒子` → `打開存放畸變獸角的盒子` (automated S2T conversion artifact for `打开`, *opened the box*), `大機率` → `大概率` (automated S2T artifact, *almost certainly*), `聯絡在一起` → `聯繫在一起` (S2T artifact `联系` → `聯絡`, *tied to*). No new named characters, locations, or spells introduced.
+- Chapter 39 repairs: `再次基礎上` → `在此基礎上` (homophone typo `次` → `此`, *on top of that*), `但絕對騙過他自己` → `但絕對騙不過他自己` (missing `不`, *could never fool himself*), `更多隻求` → `更多只求` (S2T artifact `隻` → `只`, *only sought*), `窮這獨善其身` → `窮則獨善其身` (typo `這` → `則`, Mencius proverb), `南段` → `南端` (typo `段` → `端`, *southern edge*), `教官本質` → `教官本職` (homophone typo `本質` → `本職`, *an instructor's job*), `空伐其身` (classical variant/typo of `空乏其身` in Mencius quote). No new named characters, locations, or spells introduced.
+- Chapter 40 repairs: `對映到現實世界` → `映射到現實世界` (automated S2T CS mapping `映射` → `對映`, *projected onto the real world*), `不敢那這個問題去請教莫里斯` → `不敢拿這個問題去請教莫里斯` (homophone typo `那` → `拿`, *didn't dare bring that question to Morris*), `非常強烈預感` → `非常強烈的預感` (missing `的`), `大機率` → `大概率` (automated S2T artifact, *almost certainly*). Added character `Laurie` (`勞瑞`), squad `Ninth Squad` (`第九小隊`), and term `世界真實` (*World's Reality*); expanded `Blackstone Outpost` notes.
+- Chapter 41 repairs: `考驗的眾人` → `考驗的是眾人` (missing `是`, *testing how everyone performed*), `檢視` → `查看` (automated S2T artifact, *peering/checking*), `有原生樹木組成的柵欄` → `由原生樹木組成的柵欄` (homophone typo `有` → `由`, *a palisade of living trees*), `訊息` → `消息` (automated S2T artifact, *warning/news*), `資訊` → `信息` (automated S2T artifact, *reports/information*), `那麼那麼` → duplicated `那麼`, `做為瞭望組` → `作為瞭望組` (variant `做為` → `作為`, *as a lookout team*), `世界真是` → `世界真實` (homophone typo, *World's Reality*), `深處秩序當中` → `身處秩序當中` (homophone typo, *inside an order*), `而這是` → `而這時` (homophone typo, *by then*), `當時是毫不猶豫地` → `當然是毫不猶豫地` (typo `當時` → `當然`, *didn't hesitate*), `不斷迴圈` → `不斷循環` (automated S2T CS mapping `循环` → `迴圈`, *cycling repeatedly*), `一邊倒的碾壓` → `一邊倒地碾壓` (`的` → `地`), `實際` → `實際上` (missing `上`), `儘快` → `盡快` (TW variant, *right now*). No new named characters, locations, or spells introduced; Laurie's sex remains unspecified.
+- Chapter 42 repairs: `哪怕區域儘管也有` (garbled phrasing in raw L5, *even though wolves had battered that section too*), `習慣秩序意外` → `習慣秩序以外` (homophone typo `意外` → `以外`, *besides being accustomed to order*), `隨機高呼` → `隨即高呼` (homophone typo `隨機` → `隨即`, *immediately raised his voice*), `被狼群激進` → `被狼群擠進` (homophone typo `激進` → `擠進`, *wolves squeezing through the gate*), `面對的人或者` → `面對的是人或者` (missing `是`), `大興生物` → `大型生物` (typo `興` → `型`, *large creatures*), `賈斯汀` → `賈斯廷` (character name variant for *Justin*), `作為像是一柄尖刀` → redundant `作為`, `什麼其他什麼劍勢動作` → duplicated `什麼`, `各自選擇的一個方向` → `各自選擇了一個方向` (`的` → `了`), `儘可能` → `盡可能` (TW variant), `從未想過到的程度` → `從未想過的程度` (redundant `到`), `六隻流動小隊` → `六支流動小隊` (measure word typo `隻` → `支`), `兩三百隻` / `幾百只` (S2T inconsistency on `隻`), `來來回衝殺` → `來來回回衝殺` (missing `回`). Added character `Milo` (`米洛`, male) and term `骨哨` (*Bone Whistle*); Laurie's sex remains unspecified.
+- Chapter 43 repairs: `排除了迪米` → `派出了迪米` (typo `除` → `出`, *contributed/sent Dimi*), `訊息` → `消息` (automated S2T artifact, *news/word*), `確實對普通人` → `卻是對普通人` (homophone typo `確實` → `卻是`, *yet for ordinary folk*), `彙報` → `匯報` (variant, *report*). No new named characters, locations, or spells introduced; Laurie's sex remains unspecified.
+- Chapter 44 repairs: `分別出` → `分辨出` (typo `別` → `辨`, *tell/judge*), `大機率` → `大概率` (automated S2T artifact, *almost certainly*), `直至靜默地等待著` → `只是靜默地等待著` (typo `直至` → `只是`, *just waited in silence*), `手持武器計程車兵` → `手持武器的士兵` (classic `69shuba.tw` `計程車` splitting `的士` bug for *armed soldiers*), `浸溼` → `浸濕` (*blood-soaked*), `著實不想一般孩子` → `著實不像一般孩子` (typo `不想` → `不像`, *hardly like ordinary children*), `相通的地面` → `相同的地面` (homophone typo `相通` → `相同`, *the same ground*), `不弱與他` → `不弱於他` (homophone typo `與` → `於`, *no weaker than his own*), `也就罷了了` → `也就罷了` (duplicated `了`), `儘量` → `盡量` (TW variant), `就在羅恩面前安撫好` → `就在羅恩勉強安撫好` (IME `mianqiang` → `mianqian` typo `面前` → `勉強`, *just as Ron barely managed to steady*), `一隻小隊` → `一支小隊` (measure word typo `隻` → `支`, *a squad*), `永遠不會好結果` → `永遠不會有好結果` (missing `有`, *never ends well*). No new named characters, locations, or spells introduced; Laurie's sex remains unspecified.
+- Chapter 45 repairs: `一隻標槍` → `一支標槍` (measure word typo `隻` → `支`, *a javelin*), `一刀兩段` → `一刀兩斷` (homophone typo `段` → `斷`, *cleave in two*), `完成超出想像` → `完全超出想象` (typo `完成` → `完全` and TW variant `想像` → `想象`, *completely beyond imagination*), `對方四隻撞擊在劍身上` → `對方四指撞擊在劍身上` (homophone typo `四隻` → `四指`, *four fingers*), `提出的那一腳` → `踢出的那一腳` (homophone typo `提` → `踢`, *the kick he had just thrown*), `兩隻劍` → `兩支劍` (measure word typo `隻` → `支`, *two swords*), `喝到` → `喝道` (homophone typo `到` → `道`, *barked*), `滑稽了一步` → `滑稽的一幕` (typo, *an absurd, comical sight*), `捱打` → `挨打` (variant, *taking a beating*), `主要是那裡老人在對峙` → `主要是那些老人在對峙` (typo `那裡` → `那些`, *mainly those elderly figures*), `迴圈往復` → `循環往復` (automated S2T CS mapping `循环` → `迴圈`, *in a repeating cycle*), `極限到底哪兒` → `極限到底在哪兒` (missing `在`, *where this creature's limit lay*), `泛著金屬光澤的胸口` → `泛著金屬光澤的胸骨` (word-slip `胸口` → `胸骨`, *ribcage/sternum*), `肉頭上的肉芽` → `骨頭/傷口上的肉芽` (typo `肉頭`, *along the torn edges of the wound*). Added `Seventh Squad` (`第七小隊`); Laurie did not appear and remains unspecified.
+- Chapter 46 repairs: `訊號` → `信號` (automated S2T artifact for *signal*), `更像是再拿棍子捅人` → `更像是在拿棍子捅人` (homophone typo `再` → `在`, *poking someone with sticks*), `侷限性` → `局限性` (TW variant, *limitations*), `不要再最後幾步鬧出笑話來` → `不要在最後幾步鬧出笑話來` (homophone typo `再` → `在`, *don't make fools of ourselves in the final few steps*), `羅恩獲取可以拿起這柄劍` → `羅恩或許可以拿起這柄劍` (homophone typo `獲取` → `或許`, *might have managed to pick it up*), `保留編製` → `保留編制` (TW variant, *kept their rosters*). Added terms `荒民` (*Wastelander*) and `超凡武器` (*Transcendent Weapon*). Laurie spoke briefly with no gender cues; sex remains unspecified.
+- Chapter 47 repairs: stray comma in `安心呢！，至少也要`; `去外看看外面的世界` → `去外邊/出去看看外面的世界` (missing word/extra `外`); `看中` → `看重` (homophone typo, *how highly they valued Morris*); `訊息` (2×) → `消息` (automated S2T artifact for *news/word/report*); `反應` → `反映` (homophone typo, *reflect/show up first in*); `此時在看場上還在於荒民小孩戰鬥的羅恩` → `此時再看場上還在與荒民小孩戰鬥的羅恩` (homophone typos `在` → `再`, `於` → `與`); `儘可能` → `盡可能` (TW variant); `瞭解` → `了解` (TW variant). Added characters `Brandon` (`布蘭登`, male) and `Marin` (`瑪林`, male), guild `Malin Merchant Guild` (`麥林商會`), and terms `秩序之力` (*Power of Order*) and `聽勁` (*Listening to Force*). Laurie did not appear; sex remains unspecified.
+- Chapter 48 repairs: `物件` → `對象` (Taiwanese S2T mapping artifact for `对象`, *victim/target*); `相當對的現代特點` → `相當多的現代特點` (typo `對` → `多`, *quite a few modern traits*); `大機率` → `大概率` (automated S2T artifact, *almost certainly*); `很難在退回去了` → `很難再退回去了` (homophone typo `在` → `再`, *hard to slip back*); `資訊` → `信息` (automated S2T artifact, *information*); `舒了一口` → `舒了一口氣` (missing `氣`, *let out a quiet breath of relief*); `血液迴圈` → `血液循環` (automated S2T CS mapping `循环` → `迴圈`, *blood circulation*). Added term `超凡自愈` (*Transcendent Self-Healing*). Laurie did not appear; sex remains unspecified.
+- Chapter 49 repairs: `當崗哨前的其餘六支隊伍卻並沒有結束` → `但崗哨前的其餘六支隊伍卻並沒有結束` (typo `當` → `但`, *yet the other six squads out front weren't done*); `比較危機` → `比較危急` (homophone typo, *dire/precarious*); `反覆切割` → `反復切割` (TW variant, *repeated cuts*); `磨鍊` → `磨練` (variant, *trial*); `幻象` (2×) → `幻想` (homophone typo, *idealized/imagined*); `看著對著遠處對峙的雙方` → `看著遠處對峙的雙方` (extra `對著`); `努力地衝記憶中找出` → `努力地從記憶中找出` (homophone typo `衝` → `從`, *racked his memory*); `資訊` (2×) → `信息` (automated S2T artifact, *information*); `瞭解` → `了解` (TW variant). Added character `Charles` (`查爾斯`, captain of the Twelfth Squad, sex unspecified), squad `Twelfth Squad` (`第十二小隊`), and terms `原始巫術` (*Primitive Witchcraft*), `負能量` (*Negative Energy*), `黑魔法` (*Black Magic*), `邪術` (*Evil Sorcery*), and `文明之敵` (*Enemies of Civilization*); expanded `荒民` entry. Laurie did not appear; sex remains unspecified.
+- Chapter 50 repairs: `想像` → `想象` (TW variant); `檯面` → `台面` (TW variant, *underhanded plots*); `曆史` → `歷史` (automated S2T homograph bug `历` → `曆`, *history*); `這很違反自覺` → `這很違反直覺` (homophone typo `自覺` → `直覺`, *flew in the face of all intuition*); `具備表現為強烈的反社會性` → `卻表現為強烈的反社會性` (garbled duplication from previous line); `地球上` → harmonized to `Blue Star` (author slip, echoing Ch. 23); `如果莫里斯所的都是真的` → `如果莫里斯所說的都是真的` (missing `說`); `揹負` → `背負` (TW variant, *carry guilt*); `那些荒民如果應付其他敵人呢` → `那些荒民如何應付其他敵人呢` (typo `如果` → `如何`, *how do they deal with*); `大機率` → `大概率` (automated S2T artifact, *good chance*). Added terms `秩序之源` (*Source of Order*) and `混亂陣營` (*Chaos Faction*). Neither Laurie nor Charles appeared; both remain unspecified.
+- Chapter 51 repairs: `傳了拉出來` → `傳了出來` (extra `拉`, *echoed out*); `資訊` → `信息` (automated S2T artifact, *information/messages*); `快速一邊交流一邊快速移動著` (duplicated `快速`); `距離莫名變成的情況` → `距離莫名變長的情況` (typo `變成` → `變長`, *distances stretching inexplicably*); `訊號` (2×) → `信號` (automated S2T artifact, *signal*); `各隊都投射的標槍` → `各隊都投射了標槍` (typo `的` → `了`); `天氣天幕` → `黑氣天幕` (typo, *canopy of black mist*); `連線起來` → `連接起來` (TW S2T CS mapping `连接` → `連線`, *linked up with*). Added terms `傳承儀式` (*Inheritance Ritual*) and `混亂之域` (*Domain of Chaos*). Neither Laurie nor Charles appeared; both remain unspecified.
+- Chapter 52 repairs: `羅恩准備` → `羅恩準備` (variant `准` → `準`); `傳遞訊號` → `傳遞信號` (automated S2T artifact, *signal*); `訊息` → `消息` (automated S2T artifact, *news/word*); `地球上的事` → harmonized to `Blue Star` (author slip, echoing Ch. 23 & Ch. 50); `寄託與別人的理性` → `寄託於別人的理性` (homophone typo `與` → `於`). No new named characters, locations, factions, or magic terms introduced. Neither Laurie nor Charles appeared; both remain unspecified.
+- Chapter 53 repairs: `大機率` → `大概率` (automated S2T artifact, *almost certainly*); `瞭解` → `了解` (TW variant); `時刻再變` → `時刻在變` (homophone typo `再` → `在`, *shifting from moment to moment*); `函式` (2×) → `函數` (TW S2T artifact, *function*); `這不過這倒和` → `只不過這倒和` (extra `這`, *though that did line up with*); `半個小時候` → `半個小時後` (homophone typo `候` → `後`, *after nearly half an hour*); `等著通紅的雙眼` → `瞪著通紅的雙眼` (homophone typo `等` → `瞪`, *staring with bloodshot eyes*); `四個人模糊人影` → `四個模糊人影` (extra `人`, *four blurry human silhouettes*). No new named characters, locations, factions, or magic terms introduced. Neither Laurie nor Charles appeared; both remain unspecified.
+- Chapter 54 repairs: `不然他稍微回覆理智` → `這才讓他稍微恢復理智` (typo `不然` → `這才` and variant `回覆` → `恢復`, *pulled him back to his senses*); `至於普通人相當` → `只與普通人相當` (typo `至於` → `只與`, *no stronger than ordinary mortals*); `更準確地說法` → `更準確的說法` (`地` → `的`, *to put it more accurately*); `這道這番結合現實的鼓舞話語` → `聽到這番結合現實的鼓舞話語` (typo `這道` → `聽到`, *hearing those stirring words*). Added character `Sivara` (`席瓦拉`, sex unspecified). Neither Laurie nor Charles appeared; both remain unspecified.
+- Chapter 55 repairs: `沒有可以壓低聲音` → `沒有刻意壓低聲音` (homophone typo `可以` → `刻意`, *hadn't deliberately lowered their voices*); `瞭解` → `了解` (TW variant); `表情` → `表現` (typo in Arnold's announcement, *performance*); `宣佈` → `宣布` (variant); `回覆清明` → `恢復清明` (variant/homophone typo, *cleared*); `按照哨塔牆腳` → `按在哨塔牆腳` (typo, *pinned firmly against the base of the watchtower wall*); `抓住羅恩的隔壁` → `抓住羅恩的胳膊` (typo `隔壁` → `胳膊`, *gripped Ron's arm*); `僅次與` → `僅次於` (homophone typo `與` → `於`, *second only to*); `資訊` (3×) → `信息` (automated S2T artifact, *message/information*); `訊號` (3×) → `信號` (automated S2T artifact, *signal*); `南方發現**` (authorial placeholder for the unfamiliar whistle syllable Ron hadn't learned yet, rendered contextually as *something unidentified*); `有一里作用` → `有一里左右` (typo `作用` → `左右`, *around half a kilometer out*, paired with Dimi's *less than five hundred meters*); `那是最好戰鬥準備的手勢` → `那是做好戰鬥準備的手勢` (typo `最好` → `做好`, *hand signal to prepare for combat*). Added terms `隔音結界` (*Soundproofing Barrier*) and `傳音入密` (*Voice Transmission*). Laurie, Charles, and Sivara did not appear; all remain unspecified.
+- Chapter 56 repairs: `訊號` (3×) → `信號` (automated S2T artifact, *signal*); `宣佈` → `宣布` (variant, *announced*); `意識到自己說了` → `意識到自己說漏了/說多了` (missing word, *realized he had let too much slip*); `羅恩還像再問` → `羅恩還想再問` (homophone typo `像` → `想`, *wanted to press for more*); `莫里斯也其他教官的催促下` → `莫里斯也在其他教官的催促下` (missing `在`, *urged on by the other instructors*); `浸溼` → `浸濕` (*drenched*); `社群` → `社區` (automated S2T artifact for `社区`, *neighborhoods*); `一隊巡邏計程車兵` → `一隊巡邏的士兵` (classic `69shuba.tw` `計程車` splitting `的士` bug for *a squad of patrolling soldiers*); `瑪麗大嬸` → harmonized to `Aunt Mary` (`瑪麗嬸嬸`); `嬌羞不一` → `嬌羞不已` (typo `不一` → `不已`, *blushed crimson*); `不瞭解` → `不了解` (TW variant). Added terms `邪教徒` (*Cultist*), `守備部隊` (*Garrison Troops*), `文書` (*Official Document*), and `巫師` (*Wizard*). Laurie, Charles, and Sivara did not appear; all remain unspecified.
+- Chapter 57 repairs: `瑪麗大嬸` (5×) → harmonized to `Aunt Mary` (`瑪麗嬸嬸`); `才決定將領地選擇王國邊陲` → missing `在` (*chose to place his territory on the kingdom's frontier*); `忙迴響` → `忙回想` (homophone/S2T typo, *hurriedly racked his memory*); `瞭解` → `了解` (TW variant); `還是隻能` / `當然這是隻按照` → `還是只能` / `當然這是只按照` (S2T artifact `隻` → `只`). Added character `First Lord of Sis` (`初代領主`, male), fallen kingdom `Kingdom of Gustala` (`古斯塔拉王國`), and terms `大騎士` (*Great Knight*), `巫師遺寶` (*Wizard Relic*), `巫師遺物` (*Wizard Artifact*), `赫琉斯秩序` (*Order of Helius*), and `東方血統` (*Eastern lineage*). Laurie, Charles, and Sivara did not appear; all remain unspecified.
+- Chapter 58 repairs: `視窗期` / `視窗` (title + 2× body) → `窗口期` / `窗口` (automated S2T artifact, *promotion/advancement window*, NOT computer window); `齊同並進` → harmonized as *advanced in lockstep*; `接著呼吸法` → `藉著呼吸法` (homophone typo, *through a breathing method*); `更只要要怎麼做` → `更知道要怎麼做` (typo, *knew what he had to do*); `以後一種都用` → `以後一直都用` (typo, *for the rest of his life* / *always*); `瑪麗大嬸` → harmonized to `Aunt Mary` (`瑪麗嬸嬸`); Qidian plea tag `【求推薦】` stripped from heading. Added terms `超凡強化` (*Transcendent Enhancement*), `強化等級` (*Enhancement Tier*), and `待整理程式` (*Programs Pending Organization*). Note: `程式` / `秘紋程式` / `待整理程式` / `第一人稱視角` / `第三人稱視角` are genuine programmer/gaming metaphors. Laurie, Charles, and Sivara did not appear; all remain unspecified.
+- Chapter 59 repairs: `瑪麗大嬸` → harmonized to `Aunt Mary` (`瑪麗嬸嬸`); `莫名奇妙` → `莫名其妙` (typo, *inexplicably*); `儘早` → `盡早` (TW variant); `這也他能夠成為主教的最大資歷` → missing `是` (`這也是他能夠成為主教的最大資歷`); `他同意扯下身上的長袍` → homophone typo `同意` → `同樣` (*likewise / also tore off his robe*); `阿納塔西` → typo for `阿塔納西` (*Athanasi*); `最多隻能` → `最多只能` (S2T artifact `隻` → `只`). Added characters `Ionel` (`伊奧內爾`, male), `Nasar` (`納薩爾`, male), and `Athanasi` (`阿塔納西`, sex unspecified); locations/factions `Empire of Oz` (`奧茲帝國`), `Church of World Salvation` (`救世教`), and `Land of Divine Punishment` (`神罰之地`); and terms `啟明星` (*Morning Star*), `神諭任務` (*Oracle Mission*), `救贖之神` (*God of Redemption*), `祭司` (*Priest*), `神罰` (*Divine Punishment*), and `心靈權杖` (*Scepter of the Mind*). Laurie, Charles, and Sivara did not appear; all remain unspecified alongside Athanasi.
+- Chapter 60 repairs: `自作主張為其實` → extra `為` (*taking matters into his own hands*); `阿納塔西` → typo for `阿塔納西` (*Athanasi*); `還這是快啊` → typo `這` → `真` (*they really are fast*); `深處偽神之國邊界` → homophone typo `深處` → `身處` (*living/sitting along the border of this nation of false gods*); `中階騎士` → harmonized to `Mid-Rank Knight` (`中級騎士`); `想像` → `想象` (TW variant); Qidian plea tag `【求推薦】` stripped from heading. Added location `Ruins of the Forsaken` (`棄絕者遺蹟`), updated `Church of World Salvation` (`救世教` / `救世教會`) notes (forbids disguises; 7 knights left: 2 High-Rank, 5 Mid-Rank), updated `Athanasi` (`阿塔納西`) to Male (`he/him`, confirmed by `他` in raw Ch. 60 L59), noted `救贖之主` (*Lord of Redemption*) under `God of Redemption`, and added terms `偽神之國` (*Nation of False Gods*), `救贖使者` (*Envoy of Redemption*), and `救贖正道` (*True Path of Redemption*). Laurie, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 61 repairs: `連線縫隙處` → `連接縫隙處` (TW S2T CS mapping `连接` → `連線`, *joints and seams*); `收到訊息後` / `傳回過訊息` / `帶來了一個訊息` → `消息` (automated S2T artifact for *news/word/report*); `反而一會兒還有得發` → `反正一會兒還有得發` (typo `反而` → `反正`, *anyway*); `開啟另外一隻一飲而盡` → `打開另外一支一飲而盡` (automated S2T artifact for `打开` + measure word `隻` → `支` for vial); `今天聖靈教在東境策劃了四五起大規模獻祭` → `今年` (typo `天` → `年`, echoing Ch. 13's `明天`→`明年`, *this year*); `即便即便是扭曲的金幣` → duplicated `即便` (*even warped gold coins*). Added character `Garrick` (`加里克`, male), location `Gnarlwood Outpost` (`虯木崗哨`, with `虯木森林` / *Gnarlwood Forest* and `虯木哨塔` / *Gnarlwood Watchtower*), cults `Holy Spirit Cult` (`聖靈教`) and `Order of Supreme Virtue` (`至善騎士團`), and term `信鴉` (*Messenger Raven*). Laurie, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 62 repairs: `就像便戲法一樣` → `就像變戲法一樣` (homophone typo `便` → `變`, *like a magic trick*); `中階騎士` → harmonized to `Mid-Rank Knight` (`中級騎士`); `開啟鎧甲面罩` → `打開鎧甲面罩` (automated S2T artifact for `打开`, *flipped open his visor*); `經驗豐富計程車兵` → `經驗豐富的士兵` (classic `69shuba.tw` `計程車` splitting `的士` bug for *experienced soldiers*); `位置資訊` (2×) / `同步資訊` → `信息` (automated S2T artifact, *location coordinates / relaying coordinates*); `估算資料` → `估算數據` (TW S2T artifact for `数据`, *rough estimate*); `相較於其他敵人要更加纖細一些` → `地方` (typo `敵人` → `地方`, *compared to timber elsewhere*); `大力支援` → `大力支持` (automated S2T artifact, *back wholeheartedly*; contrast with `支援高階騎士` in L97, which is genuine `支援` / *send High-Rank Knight reinforcements*); `不過是是為了` → duplicated `是`; `透露的訊息` → `消息` (automated S2T artifact, *information*); `有可能在這時候說話` → `說謊` (typo `說話` → `說謊`, *lied*, confirmed by the next clause); minor Simplified leak `几瓶` → `幾瓶`. Added character `Meredi` (`梅瑞迪`, sex unspecified) and updated `Marin` (`瑪林`, now appears directly). Laurie, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 63 repairs: `並不遠` → `並不願` (typo, *might not want to see*); `言辭拒絕` → `嚴詞拒絕` (typo, *flatly refused*); `也很在諸多不同的聲音` → `也存在諸多不同的聲音` (typo, *plenty of dissenting voices*); `報以同情` → `抱以同情` (homophone typo, *viewed with sympathy*); `古斯塔夫` (3×, author slip for *Gustav*) → harmonized to `古斯塔拉` (*Kingdom of Gustala*); `記憶中` → `記憶著` (typo, *memorizing*); `強大隻是其次` → `強大只是其次` (S2T artifact `隻` → `只`); `中階騎士` / `初階騎士` → harmonized to `Mid-Rank Knight` / `Junior Knight`; `資訊` → `信息` (automated S2T artifact, *every detail on the battlefield*); `才有能` → `才有可能` (missing `可`); `一直龐然大物` → `一隻龐然大物` (homophone typo `直` → `隻`, *a colossal creature*); `這隻有九首怪物` → `這隻九首怪物` (extra `有`). Added terms `大陸六國` (*Six Nations of the Continent*), `荒民王子之亂` (*Wastelander Prince Rebellion*), and `東境大開拓` (*Great Eastern Expansion*). Meredi, Laurie, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 64 repairs: `氣力將近` → `氣力將盡` (homophone typo, *whose momentum was nearly spent*); `已經纏上劍身毒蛇` → missing `的` (*the viper already coiled around his blade*); `心臟陡然加快了波動` → `搏動` (homophone typo, *heartbeat spiked violently*); `遊斗` → `遊鬥` (Simplified leak `斗` → `鬥`, *circling and skirmishing*); `反覆` → `反復` (TW variant); `表面溼噠噠也不是口水` → `濕噠噠的也不是口水` (missing `的` + TW variant `溼`); `我們這隻隊伍` → `我們這支隊伍` (measure word typo `隻` → `支`, *our squad*); `隊友臉色或擔憂或緊張的表情` → `臉上` (typo `臉色` → `臉上`, *expressions on his teammates' faces*); `實際他的意識` → `實際上他的意識` (missing `上`); `這樣變化` → `這樣的變化` (missing `的`); `心心念唸` → `心心念念` (TW variant/typo). Added terms `戰鬥形態` (*Combat Form*) and `超凡感知` (*Transcendent Perception* / `超凡直覺` *Transcendent Intuition*). Meredi, Laurie, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 65 repairs: `多少大了` → `有多大了` (typo, *how heavy the pressure was*); `或者提莫里斯擋一下` → `替莫里斯` (homophone typo `提` → `替`, *block an attack for Morris*); `這種情況下發生` → `這種情況發生` (extra `下`, *let that happen*); `中階騎士` → harmonized to `Mid-Rank Knight` (`中級騎士`); `親睞於淨肉` → `青睞於淨肉` (typo `親` → `青`, *favored Purified Meat*); `發訊號` → `發信號` (automated S2T artifact `讯号` → `信號`, *send the signal*); `如法徹底斬殺` → `無法徹底斬殺` (typo `如` → `無`, *couldn't finish it off cleanly*); `領隊衛隊的戰陣中` → `領地衛隊的戰陣中` (homophone typo `隊` → `地`, *Territory Guard's Battle Formation*). Added terms `淨肉` (*Purified Meat*) and `蛻變獸` (*Metamorphosed Beast*). Meredi appeared with no gender cues; Laurie, Charles, and Sivara did not appear; all four remain unspecified.
+- Chapter 66 repairs: `一隻小隊` → `一支小隊` (measure word typo `隻` → `支`, *a single squad*); `可那隻要狂吃猛塞` → `可那只要狂吃猛塞` (S2T artifact `隻` → `只`); `一箇中階騎士` → `一個中級騎士` (variant `箇` → `個` + harmonized `中級騎士` / *Mid-Rank Knight*); `成就高階的訊息` → `消息` (automated S2T artifact, *word/news of his breakthrough*); `向領主大人提建設的話` → `提建議` (typo `建設` → `建議`, *offered advice/suggestions to His Lordship*, confirmed by `而不是建議` and `答應他的建議`); Qidian plea tag `【求推薦、求追讀】` stripped from heading. Added character `Pence` (`彭斯`, male). Meredi, Laurie, Charles, and Sivara did not appear; all four remain unspecified.
+- Chapter 67 repairs: `你們怎麼讓他變異到戰鬥形態了` → `它` (pronoun typo referring to the Aberrant Beast); `更多隻提供了視野作用` → `更多只提供了視野作用` (S2T artifact `隻` → `只`); `畸變獸的訊息` / `傳回訊息說` → `消息` (automated S2T artifact, *word/reports*); `那種多話的嘴` → `那張多話的嘴` (typo, *his big mouth*); `鄉下領地吧` → `嘛` (particle typo, *just a backwater territory*); `阿納塔西` → `阿塔納西` (*Athanasi*, recurring typo); `窺探見到` → `窺見到` (redundant word); `能奧茲帝國` → missing `從` (*from the Empire of Oz*); `赫琉斯動靜` → `赫琉斯東境` (IME/homophone slip, *eastern border of Helius*); `的最大地盤` → `的最大底牌` (garbled homophone typo, *his greatest trump card*); `中階騎士` → harmonized to `Mid-Rank Knight` (`中級騎士`). Added terms `棄絕者` (*the Forsaken*), `棄絕者遺物` (*Relics of the Forsaken*), `棄絕者後裔` (*Descendant of the Forsaken*), `荒野之友` (*Friend of the Wild*), and `寂靜護符` (*Amulet of Silence*). Meredi, Laurie, Charles, and Sivara did not appear; all four remain unspecified.
+- Chapter 68 repairs: `邪教徒的訊息` → `消息` (automated S2T artifact, *word/reports of cultists*); `資訊` (16×) → `信息` (automated S2T artifact, *information/details*); `瞭解` → `了解` (TW variant); `毫無遺漏地出現這個意識重構的小世界中` → missing `在` (`出現在`); `感官資訊所組成卻出現了分層` → missing noun/phrase (`所組成的畫面`); `片區域卻出現了一個感知空洞` → missing `那` (`那片區域`, *that patch*); `哪怕區域` (4×, L87, L93, L95, L97) → `那片區域` (recurring typo, *that patch*); `極大機率` → `極大概率` (automated S2T artifact, *very high chance*); Qidian plea tag `【求推薦、求追讀】` stripped from heading. No new named characters, locations, factions, or formal spells/ranks introduced. Meredi, Laurie, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 69 repairs: `固定在要後側的標槍` → `腰後側` (homophone typo `要` → `腰`, *strapped behind his waist*); `就是毫無察覺地` → `就會毫無察覺地` (typo `是` → `會`); `一個就不在不久前剛剛獲得超凡感知的高階騎士` → extra `不在` (`就在不久前`, *not long ago*); `那隻標槍` → `那支標槍` (measure word typo `隻` → `支`, *that javelin*); `阿納塔西` (5×, recurring typo) → `阿塔納西` (*Athanasi*); `許可權` → `權限` (Taiwan S2T artifact, *authority*); `也不顧上剛剛死的同伴` → `也顧不上` (typo, *couldn't spare another thought for his fallen comrade*); `訓練小隊` → `巡邏小隊` (IME slip `xunlian` → `xunluo`, *patrol squad*). Added Church of World Salvation ranks `執事` (*Deacon*) and `聖劍執事` (*Deacon of the Sacred Sword*), and updated `Athanasi` (`阿塔納西`). Meredi, Laurie, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 70 repairs: `檢視` (2×) → `查看` (automated S2T artifact, *inspect/check*); `沒有來的感覺` → `沒由來的感覺` (typo, *unprovoked/sudden feeling*); `訊息` → `消息` (automated S2T artifact, *word/report*); `相識一眼` → `相視一眼` (homophone typo, *exchanged a glance*); `讓我們和你一去吧` → `一起去吧` (missing `起`, *go with you*); `敵情訊號` → `信號` (automated S2T artifact, *enemy-contact signal*); `推導後面大概二十步左右` → `退到後面` (homophone typo `推導` → `退到`, *pulled back roughly twenty paces*); `往前幾乎步` → `幾步` (typo, *a few steps forward*); `四個五人影` → `四五個` (typo, *four or five human silhouettes*); `途徑距離較近的枝椏` → `途經` (homophone typo, *close to its path*); `高聳纏綿` → `纏繞` (typo/slip, *high and tangled*). No new named characters, locations, factions, spells, or ranks introduced. Meredi, Laurie, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 71 repairs: `闢火蛛絲布` / `闢火` (title + 6× body) → `辟火蛛絲布` / `辟火` (automated S2T conversion artifact, *Fire-Warding Spidersilk Cloth*); `拉昇` → `拉升` (TW variant, *surged to a peak*); `一個的扭曲` → `一個扭曲` (extra `的`); `一推再推` → `一退再退` (homophone typo, *forced back again and again*); `再次在於那一齣` → `再次遭遇那一出` (typo + S2T `齣` → `出`, *running into that same trap again*); `訊號` → `信號` (automated S2T artifact, *signal*); `許可權` → `權限` (Taiwan S2T artifact, *command authority*); `彙報` → `匯報` (TW variant, *report*); `懷疑地目光` → `懷疑的目光` (`地` → `的`); `不甚誤中` → `不慎誤中` (homophone typo, *inadvertently tripped*); `反覆` → `反復` (TW variant); `極細金色` → `極細金絲` / `金線` (missing noun, *ultra-fine gold thread*); `隻能` → `只能` (S2T artifact); `製作成衣是` → `製作成衣時` (homophone typo `是` → `時`, *when tailoring*); `之所知道` → `之所以知道` (missing `以`); `訊息` → `消息` (automated S2T artifact, *news/information*); `舍不捨得` → `捨不捨得` (variant). Harmonized `救世會` to `Church of World Salvation` (`救世教` / `救世教會`). Added terms `辟火蛛絲布` (*Fire-Warding Spidersilk Cloth*) and `金幣卡槽` (*Gold-Coin Slot*). Meredi, Laurie, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 72 repairs: `闢火蛛絲布` → `辟火蛛絲布` (automated S2T conversion artifact, *Fire-Warding Spidersilk Cloth*); `已經陸續明顯裂縫的` → smoothed as *lined with spreading, unmistakable cracks*; `避免自身收到傷害` → `受到傷害` (homophone typo `收` → `受`, *suffering harm*); `迴歸` → `回歸` (TW variant); `反應了` → `反映了` (homophone typo `反應` → `反映`, *reflected*); `按找羅恩的觀察` → `按照羅恩的觀察` (typo `找` → `照`, *by Ron's observations*); `那麼他們一點也就只能8點經驗` → `一天` (typo `點` → `天`, *only 8 XP a day*); `也並影響` → `也並不影響` (missing `不`, *didn't ruin/affect*). Harmonized `救世會` (2×) to `Church of World Salvation`. No new named characters, locations, factions, spells, or ranks introduced. Meredi, Laurie, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 73 repairs: `捉襟現肘` → `捉襟見肘` (homophone typo, *stretched thin*); `反覆` → `反復` (TW variant); `儘可能` → `盡可能` (TW variant); `資料` (4×) / `資料分析` / `資料面板` → `數據` / `數據分析` / `數據面板` (Taiwan S2T artifact for `数据`, *data*); `帶入騎士狀態` / `帶入「羅恩」軀體` / `非帶入騎士狀態` → `代入` (homophone typo `帶入` → `代入`, *entering/immersing into*); `騎士基本` → `騎士級別` (homophone typo, *Formal Knight level*); `資訊` → `信息` (automated S2T artifact, *information*); `視覺化` (2×) → `可視化` (TW S2T artifact for `可视化`, *visual/visualize*); `切實反應` → `切實反映` (homophone typo `反應` → `反映`, *accurately reflect*); `剛剛作對了沒有` → `做對了沒有` (typo `作` → `做`, *got it right*); `也就說` → `也就是說` (missing `是`, *in other words*); `像汙染秘紋一樣載體身軀看到呢` → missing `被` (`被載體身軀看到呢`, *seen by his vessel's body*). Added Attribute Panel metrics `呼吸法同步進度` (*Breathing Method Sync Progress*), `肉身強化進度` (*Physical Enhancement Progress*), and `身體合力進度` (*Unified Body Force Progress*). Meredi, Laurie, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 74 repairs: `過往資料` → `過往數據` (Taiwan S2T artifact for `数据`, *past data*); `指標不治本` → `治標不治本` (homophone typo, *treats the symptoms without curing the root*); `反應著` → `反映著` (homophone typo `反應` → `反映`, *reflects*); `持續研究者` → `持續研究著` (homophone typo `者` → `著`, *kept researching*); `被他放在豎放在左手邊的長劍` → `被他豎放在左手邊的長劍` (duplicated `放在`, *propped upright beside his left side*); `瑪麗大嬸` (3×) → harmonized to `Aunt Mary` (`瑪麗嬸嬸`); `日次訓練` → `日常訓練` (typo `次` → `常`, *routine drills*); `瞭解` → `了解` (TW variant); `也先可以加入` → `也可以先加入` (transposed word order, *or join in the meantime*); `釋出避難的通知` → `發布避難的通知` (TW S2T artifact for `发布`, *issued an evacuation notice*); `儘量` → `盡量` (TW variant); `又這樣的領民` → `有這樣的領民` (homophone typo `又` → `有`, *with townsfolk like these*). Added term `騎士中隊` (*Knight Squadron*). Meredi, Laurie, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 75 repairs: `突然想起` → `突然響起` (homophone typo, *suddenly rang out*); `釋出` (2×) → `發布` (TW S2T artifact for `发布`, *issued*); `瑪麗大嬸` → harmonized to `Aunt Mary` (`瑪麗嬸嬸`); `儘量` (2×) → `盡量` (TW variant); `這時目前` → `這是目前` (homophone typo `時` → `是`, *that was currently*); `佇列` → `隊列` (Taiwan S2T artifact for `队列`, *orderly lines*); `放下吧` → `放心吧` (typo, *don't worry*); `會和` → `會合` (homophone typo, *link up*); `訊息` → `消息` (automated S2T artifact, *news/message*); `非常塊` → `非常快` (homophone typo `塊` → `快`, *very soon/fast*); `機率較小` → `概率較小` (automated S2T artifact, *slim chance*). Added character `Lupp` (`盧普`, male). Meredi, Laurie, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 76 repairs: `隨機問道` → `隨即問道` (homophone typo `隨機` → `隨即`, *paused mid-step / promptly asked*); `看你看來` → `在你看來` (typo `看` → `在`, *to your eyes / felt to you*); `說道這裡` → `說到這裡` (homophone typo `道` → `到`, *paused on purpose*); `初階騎士` / `中階騎士` (6×) → harmonized to `Junior Knight` (`初級騎士`) / `Mid-Rank Knight` (`中級騎士`); `普通選擇的一條路` → `普遍選擇的一條路` (typo `普通` → `普遍`, *the road the vast majority of people walk*); `至於如果培養血脈` → `至於如何培養血脈` (typo `如果` → `如何`, *how to cultivate a bloodline*); `最多隻能` → `最多只能` (S2T artifact `隻` → `只`, *barely chill*). Added terms `血脈異能` (*Bloodline Ability*), `超凡血脈` (*Transcendent Bloodline*), `新晉騎士` (*Newly Promoted Knight*), `血繼儀式` (*Bloodline Inheritance Ritual*), `二次破限` (*Second Limit-Break*), and `極寒異能` (*Extreme-Cold Ability*). Meredi, Laurie, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 77 repairs: `教員` → `教官` (variant/slip for *instructor*); `食物保險` → `食物保鮮` (typo `保險` → `保鮮`, *food preservation*, matching `保鮮` in the preceding line); Simplified leak `几乎` → `幾乎`; `一般意義是天賦的界限` → `一般意義上天賦的界限` (typo `是` → `上`, *what people normally mean by talent*); `還未自己發現了羅恩` → `還為自己發現了羅恩` (homophone typo `未` → `為`, *felt quietly smug over discovering Ron*); `會和` (2×) → `會合` (homophone typo `和` → `合`, *rejoin*); `資訊` (2×) → `信息` (automated S2T artifact, *details/information*); `想來到最壞的那種情況` → `想來到了最壞的那種情況` (missing `了`, *if things truly came to the worst*); `下了一跳` → `嚇了一跳` (homophone typo `下` → `嚇`, *gave everyone a fierce jolt*); `即時攔住了對方` → `及時攔住了對方` (homophone typo `即時` → `及時`, *intercepted them in time*). No new named characters, locations, factions, or magic terms introduced. Meredi, Laurie, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 78 repairs: `黎明瞭` (2×) → `黎明了` (automated S2T artifact, *dawn broke*); `這一齣` → `這一出` (automated S2T homograph bug `出` → `齣`, *a twist like this*); `支援` → `支持` (automated S2T artifact, *backed/supported*); `做這時` → `做這事` (typo `時` → `事`, *moving at once*); `在執行` → `再執行` (homophone typo `在` → `再`, *act while relaying*); `中階騎士` → harmonized to `Mid-Rank Knight` (`中級騎士`); `侷限性` → `局限性` (TW variant, *limits*); `機率` → `概率` (automated S2T artifact, *odds*); `準備事物` → `準備食物` (typo `事` → `食`, *prepare food*); `阿納塔西` (2×, lines 99 and 101) → `阿塔納西` (*Athanasi*, recurring typo); harmonized `救世會` to `Church of World Salvation`; Qidian plea tag `【求推薦、求追讀】` stripped from heading. No new named characters, locations, factions, spells, or ranks introduced. Meredi, Laurie, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 79 repairs: `明白髮生了什麼` → `明白發生了什麼` (automated S2T homograph bug `发` → `髮`, *knew what had happened*); `大聲喝到` → `大聲喝道` (homophone typo `到` → `道`, *shouted*); `安排事物` → `安排食物` (typo `事` → `食`, *arranged food*, echoing Ch. 78); `彙報` → `匯報` (TW variant, *report*); `唸誦` → `念誦` (TW variant, *recite*). Added character `Severn` (`塞汶`, male — previously unnamed castle steward in Ch. 78) and terms `王國敕令` (*Royal Edict*), `光輝之主` (*Lord of Radiance*), `正神` (*True God*), and `神聖箴言` (*Sacred Maxim*). Updated `Laurie` (`勞瑞`) to Male (`he/him`, confirmed by `但他很快就想通了...於是他立刻將這個辦法通知了出去` in raw Ch. 79 L83). Meredi, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 80 repairs: `瞭解` → `了解` (TW variant); `牴觸` → `抵觸` (TW variant, *aversion*); `是有誰` → `是由誰` (homophone typo, *who decides*); `唸誦` / `唸道` / `唸完` / `唸了` / `唸叨` → `念誦` / `念道` / `念完` / `念了` / `念叨` (TW variant, *recite/mutter*); `許可權` → `權限` (Taiwan S2T artifact, *authority*); `複雜檢查` → `負責檢查` (typo `複雜` → `負責`, *responsible for checking*); `給予瞭解答` → `給予了解答` (automated S2T homograph bug `了` → `瞭`, *answered*); Qidian plea tag `【求推薦、求追讀】` stripped from heading. Added character `Dennis` (`丹尼斯`, sex unspecified) and term `光輝箴言` (*Radiant Maxim*); updated `王國敕令`, `光輝之主`, and `神聖箴言` entries. Meredi, Charles, and Sivara did not appear and remain unspecified.

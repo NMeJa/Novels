@@ -118,9 +118,9 @@ When the user instructs the main agent to act as the **Chief Editor / Reviewer**
    - Neither the Chief Editor nor any Subagent may EVER call `run_command` (no `python -c`, no `py build_reader.py`, no `pwsh`, no `Measure-Object`, no `Select-String`).
 2. **Two-Stage Subagent Loop per Chapter (Keeps Main Chat Memory Clean While Reviewing 100% of Every Line)**:
    For each chapter $k$ sequentially inside the active novel's subfolder (`<Novel Folder>/`):
-   - **Stage 1 — Translation Subagent (`Model: "Gemini Helium (High)"` or `"Gemini Helium (Medium)"`)**:
-     - Invoke a `self` subagent with `Model: "Gemini Helium (High)"` (recommended quality/speed balance) or `Model: "Gemini Helium (Medium)"` (maximum quota efficiency; `"flash"` also maps to the fast tier) to translate `raw_chapters/{k:03d}_Chapter_{k:03d}.md` 100% unabridged into `translated_chapters/{k:03d}_Chapter_{k:03d}.md` and update `GLOSSARY.md`, using **only** file tools (strictly forbidding `run_command`).
-   - **Stage 2 — Full-Chapter Editorial Review (Read from Line 1 to End)**:
+   - **Stage 1 — Translation Subagent (`Model: "Gemini Helium (Medium)"` or `"Gemini Helium (Low)"`)**:
+     - Invoke a `self` subagent with `Model: "Gemini Helium (Medium)"` or `Model: "Gemini Helium (Low)"` (low/medium only for translation drafting — never High for drafting) to translate `raw_chapters/{k:03d}_Chapter_{k:03d}.md` 100% unabridged into `translated_chapters/{k:03d}_Chapter_{k:03d}.md` and update `GLOSSARY.md`, using **only** file tools (strictly forbidding `run_command`).
+   - **Stage 2 — Full-Chapter Editorial Review (Read from Line 1 to End — High Model Only)**:
      - The Chief Editor (running on **Gemini Neon (High)**, or a dedicated `Model: "Gemini Neon (High)"` Reviewer subagent for long sessions) **MUST read the ENTIRE `translated_chapters/{k:03d}_Chapter_{k:03d}.md` from line 1 to the last line** alongside `raw_chapters/{k:03d}_Chapter_{k:03d}.md`.
      - Verify every single section from start to finish:
        - **100% Completeness**: Every paragraph from the Chinese chapter is present; nothing in the middle or end was skipped or summarized.

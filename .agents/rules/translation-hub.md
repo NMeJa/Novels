@@ -12,7 +12,7 @@ Whenever translating, editing, or updating glossaries for a novel in this reposi
 3. **Activate `novel-translator` Skill**:
    - For any request to translate chapters, polish translations, or manage terminology, follow `.agents/skills/novel-translator/SKILL.md` and the active novel's `TRANSLATOR_PROMPT.md` (if present in that novel's folder).
 4. **Subagent Model Tier Requirement (Explicit User Preference)**:
-   - When the main Reviewer/Editor agent (running on **Gemini Neon (High)** or **Orchestrator (Neon)**) invokes subagents via `invoke_subagent` to translate chapters, **ALWAYS** set `Model: "Gemini Helium (High)"` (best quality/cost balance) or `Model: "Gemini Helium (Medium)"` (maximum speed/quota efficiency; `"flash"` also maps to the fast workhorse tier).
+   - When the main Reviewer/Editor agent (running on **Gemini Neon (High)** or **Orchestrator (Neon)**) invokes subagents via `invoke_subagent` to translate chapters, **ALWAYS** set `Model: "Gemini Helium (Medium)"` or `Model: "Gemini Helium (Low)"` (low/medium only for translation drafting — never High for drafting). Reserve **`Gemini Neon (High)`** strictly for Stage 2 Chief Editor checking.
 5. **Always Consult & Sync `GLOSSARY.md`**:
    - Read `GLOSSARY.md` before translating.
    - If `English Name (optional)` or `Location English Name (optional)` is filled in by the user, use that English name instead of the default name.
