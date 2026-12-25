@@ -93,3 +93,68 @@
 | [088_Chapter_088.md](088_Chapter_088.md) | Chapter 88: Tracking by Arcane Patterns and Remaking Heaven and Earth (秘紋尋蹤、改天換地) |
 | [089_Chapter_089.md](089_Chapter_089.md) | Chapter 89: Rewards and Sparring (獎勵、切磋) |
 | [090_Chapter_090.md](090_Chapter_090.md) | Chapter 90: Tai Chi Pushing Hands and Foss's Attention (太極推手、福斯的關注) |
+| [091_Chapter_091.md](091_Chapter_091.md) | Chapter 91: Still Not Giving Up, a New Plan (不死心、新計劃) |
+| [092_Chapter_092.md](092_Chapter_092.md) | Chapter 92: A True God Confirmed; Roads and Homes Rebuilt (正神認證、修路建房) |
+| [093_Chapter_093.md](093_Chapter_093.md) | Chapter 93: Subconscious Synchronization, the Countdown Reversed (潛意識同步、倒計時反轉) |
+| [094_Chapter_094.md](094_Chapter_094.md) | Chapter 94: Pollution Pattern Count and Narl's Warning (汙染秘紋總量、納爾的提醒) |
+| [095_Chapter_095.md](095_Chapter_095.md) | Chapter 95: Author on Leave Today (臨時有事請假一天) |
+| [096_Chapter_096.md](096_Chapter_096.md) | Chapter 96: A New Church, Waynes's Plan (新建教堂、韋恩斯的計劃) |
+| [097_Chapter_097.md](097_Chapter_097.md) | Chapter 97: Offering Suggestions, Joining the Patrol (提建議、加入巡邏隊) |
+| [098_Chapter_098.md](098_Chapter_098.md) | Chapter 98: Rooting Out Hidden Dangers, Shocking News (排除隱患、驚聞噩耗) |
+| [099_Chapter_099.md](099_Chapter_099.md) | Chapter 99: Doubts Everywhere, Suspicion Deepens (疑點重重、懷疑加劇) |
+| [100_Chapter_100.md](100_Chapter_100.md) | Chapter 100: The Funeral, Hostility (葬禮、敵意) |
+| [101_Chapter_101.md](101_Chapter_101.md) | Chapter 101: The Coffin's Anomaly, Seeing an Aberrant Beast Again (棺木異常、再見畸變獸) |
+| [102_Chapter_102.md](102_Chapter_102.md) | Chapter 102: Yin and Yang Give Rise to Each Other; Meredi Blocks the Way (陰陽相生、梅瑞迪攔路) |
+| [103_Chapter_103.md](103_Chapter_103.md) | Chapter 103: Details of His Death, Feigned Indifference (死亡細節、故作冷漠) |
+| [104_Chapter_104.md](104_Chapter_104.md) | Chapter 104: Drunk Jason, Exchanging Tokens (喝醉的傑森、交換信物) |
+| [105_Chapter_105.md](105_Chapter_105.md) | Chapter 105: Accelerated Enhancement, Longing for a Wastelander's Corpse (加速強化、惦記荒民屍體) |
+| [106_Chapter_106.md](106_Chapter_106.md) | Chapter 106: Observing Pollution Patterns, the Lord Is Coming (觀察秘紋、領主將至) |
+| [107_Chapter_107.md](107_Chapter_107.md) | Chapter 107: An Unusual Purification Ritual, the Nature of the Lord (另類淨化儀式、領主的本質) |
+
+| [108_Chapter_108.md](108_Chapter_108.md) | Chapter 108: The Martial Tournament, Bloodline Techniques (比武大會、血脈秘法) |
+| [109_Chapter_109.md](109_Chapter_109.md) | Chapter 109: A Father and Son's Conversation, the Secret of the Bloodline (父子對談、血脈之秘) |
+| [110_Chapter_110.md](110_Chapter_110.md) | Chapter 110: Leave Request (請假條) |
+| [111_Chapter_111.md](111_Chapter_111.md) | Chapter 111: Monte's Invitation, Entering the Garrison Camp (蒙特的邀請、進入戍衛營地) |
+| [112_Chapter_112.md](112_Chapter_112.md) | Chapter 112: Force-Control Sparring, a Strange Wizard Relic (虛力對抗、特殊的巫師遺物) |
+| [113_Chapter_113.md](113_Chapter_113.md) | Chapter 113: Scholarly Talent, Instruction by Example (學者天賦、言傳身教) |
+| [114_Chapter_114.md](114_Chapter_114.md) | Chapter 114: Escaping a Misconception, 85% Unified-Force Progress (走出誤區、85%合力進度) |
+| [115_Chapter_115.md](115_Chapter_115.md) | Chapter 115: The Strongest Apprentice, an Attribute Panel Visualization Project (最強學徒、面板視覺化專案) |
+| [116_Chapter_116.md](116_Chapter_116.md) | Chapter 116: Pattern Experiment, Basic Clairvoyance (秘紋實驗、【初級透視】) |
+| [117_Chapter_117.md](117_Chapter_117.md) | Chapter 117: Opposing Transcendent Systems, Visualization Progress (超凡對立、視覺化進展) |
+| [118_Chapter_118.md](118_Chapter_118.md) | Chapter 118: The Tournament Begins, a Broken-Sword Pact (比武開始、斷劍之約) |
+| [119_Chapter_119.md](119_Chapter_119.md) | Chapter 119: Quasi-Knight Combat, the Beginnings of a Combat Technique Program (準騎士戰鬥、戰技程式肇始) |
+| [120_Chapter_120.md](120_Chapter_120.md) | Chapter 120: Gathering Life Energy, the Birth of a New Knight (收束生命能量、新騎士誕生) |
+| [121_Chapter_121.md](121_Chapter_121.md) | Chapter 121: Keep a Low Profile, Let the Sword Speak (低調、用劍說話) |
+| [122_Chapter_122.md](122_Chapter_122.md) | Chapter 122: Tactics, a Swift Finish (手段、速戰速決) |
+| [123_Chapter_123.md](123_Chapter_123.md) | Chapter 123: One Overwhelming Win After Another, Challenging the Quasi-Knights (接連碾壓、挑戰準騎士) |
+
+| [124_Chapter_124.md](124_Chapter_124.md) | Chapter 124: Relishing the Adulation, Combat Techniques (享受崇拜、戰鬥技巧) |
+| [125_Chapter_125.md](125_Chapter_125.md) | Chapter 125: Sword Heart Clarity, Strategic Swordplay (劍心通明、奕劍術) |
+
+| [126_Chapter_126.md](126_Chapter_126.md) | Chapter 126: The Lord's Summons, Frost Body Protection (領主召見、【寒冰護體】) |
+| [127_Chapter_127.md](127_Chapter_127.md) | Chapter 127: The Inheritance Ice Crystal, Persistence and Restraint (傳承冰晶、堅持與剋制) |
+| [128_Chapter_128.md](128_Chapter_128.md) | Chapter 128: Cultivating Inside and Out, Leah's Affection (內外兼修、莉雅的情意) |
+| [129_Chapter_129.md](129_Chapter_129.md) | Chapter 129: Another Inheritance, Bloodline Modification (再次傳承、血脈改造) |
+| [130_Chapter_130.md](130_Chapter_130.md) | Chapter 130: An Advancement Path, His First Taste of Defeat (升級路線、初嘗敗場) |
+| [131_Chapter_131.md](131_Chapter_131.md) | Chapter 131: The Tournament Ends, Leah's Path (比武結束、莉雅的道路) |
+| [132_Chapter_132.md](132_Chapter_132.md) | Chapter 132: The Sword Arrives Early, Dependence and a Promise (提前送劍、依賴與承諾) |
+| [133_Chapter_133.md](133_Chapter_133.md) | Chapter 133: Trying to Refine the Sword, Conflict Between Factions (嘗試煉化、陣營衝突) |
+| [134_Chapter_134.md](134_Chapter_134.md) | Chapter 134: Making a Mountain Out of It, an Idea of a New Order (上綱上線、新秩序之念) |
+| [135_Chapter_135.md](135_Chapter_135.md) | Chapter 135: Leave Notice (請假條) |
+| [136_Chapter_136.md](136_Chapter_136.md) | Chapter 136: The Church of World Salvation Takes Action (救世會在行動) |
+| [137_Chapter_137.md](137_Chapter_137.md) | Chapter 137: The Breeding Chamber, a New Enemy (培育室、新的敵人) |
+| [138_Chapter_138.md](138_Chapter_138.md) | Chapter 138: The Battle Is Called Off, a Brief Respite (決戰取消、暫時安全) |
+| [139_Chapter_139.md](139_Chapter_139.md) | Chapter 139: Things Settle Down, Spring Is Coming (日漸安定、春天來了) |
+| [140_Chapter_140.md](140_Chapter_140.md) | Chapter 140: Unified Body Force Progress at 95% (身體合力進度95%) |
+| [141_Chapter_141.md](141_Chapter_141.md) | Chapter 141: Attribute Panel Visualization Achieved (屬性介面視覺化達成) |
+| [142_Chapter_142.md](142_Chapter_142.md) | Chapter 142: Communal Chant at the Church, a Solar Anomaly (教堂合頌、太陽異象) |
+| [143_Chapter_143.md](143_Chapter_143.md) | Chapter 143: Monte's Advice, Adapting to the Transcendent (蒙特建議、適應超凡) |
+| [144_Chapter_144.md](144_Chapter_144.md) | Chapter 144: Another Anomaly, a Divine Blessing (又見異象、神眷賜福) |
+| [145_Chapter_145.md](145_Chapter_145.md) | Chapter 145: The Body's New Parameter, Pattern Bonds (身體新引數、秘紋結合鍵) |
+| [146_Chapter_146.md](146_Chapter_146.md) | Chapter 146: A New Use for Pollution Patterns, Seeing the Eternal Ice Again (汙染秘紋新用、再見永恆之冰) |
+
+| [147_Chapter_147.md](147_Chapter_147.md) | Chapter 147: Foss's Gift, On the Eve of Advancement (福斯的贈予、進階前夕) |
+| [148_Chapter_148.md](148_Chapter_148.md) | Chapter 148: Finally Advancing, Integrating Bodily Information (終於進階、統合身體資訊) |
+| [149_Chapter_149.md](149_Chapter_149.md) | Chapter 149: Intelligent Assistance System, Considering the Road Ahead (智慧輔助系統、考慮出路) |
+
+| [150_Chapter_150.md](150_Chapter_150.md) | Chapter 150: A Contest of Strength, a Rout (較量、碾壓) |

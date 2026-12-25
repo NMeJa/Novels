@@ -34,6 +34,7 @@ Sect & Role: Ruler of Sis Territory, Kingdom of Helius; the territory's sole Hig
 Aliases & Forms of Address: 
   - Referred to as "Lord of Sis" or "the Lord" (領主) by residents and patrol soldiers
   - Addressed as "Lord Sis" / "His Lordship" (領主大人) by Pierce and "Father" (父親) by Waynes and Foss
+  - Personal name: Praegus (普雷格斯), revealed in Chapter 109
 Relationships: Father of Waynes and Foss; architect of Sis Territory's unusually progressive, citizen-participatory rule-of-law system with public statutes engraved on the Central Clock Tower. Bedridden for five years in an unlit inner chamber of Fort Sis after overdrawing his Life Energy to spearhead the defense against the sudden Aberrant Beast Invasion surge.
 Speech Style & Personality: Publicly benevolent and strict about dusk curfew enforcement and rule of law; in private, speaks from darkness in a labored, rusted-iron voice and urgently demands priority resources for youths with High-Rank Knight potential, even at the risk of appearing unfair.
 ```
@@ -430,6 +431,71 @@ Speech Style & Personality: Calm, authoritative, and diplomatic; commands real r
 ```
 
 ```yaml
+Character Name: Fidi
+Chinese Name: 菲迪
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: High-Rank Knight (高階騎士)
+Sect & Role: High-Rank Knight of the Church of World Salvation (救世教); member of Bishop Ionel's expedition
+Aliases & Forms of Address: 
+  - Called "Fidi" (菲迪) by Athanasi, Ionel, and Nasar
+Relationships: One of the three knights who returned from the failed raid on Sis Territory alongside Athanasi and Nasar.
+Speech Style & Personality: Indignant and blunt; directly accuses Nasar of deserting the battle formation and causing the raid to fail.
+```
+
+```yaml
+Character Name: Jochi
+Chinese Name: 喬奇
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Apprentice Instructor (學徒教官)
+Sect & Role: Instructor assigned to this year's Knight Apprentices in the Territory Guard (Sis Territory)
+Aliases & Forms of Address: 
+  - Referred to as "Jochi" (喬奇) by his younger brother Narl
+Relationships: Narl's older brother; Morris is said to have been lucky to receive Ron as an apprentice.
+Speech Style & Personality: Not yet seen directly.
+```
+
+```yaml
+Character Name: Narl
+Chinese Name: 納爾
+English Name (optional): 
+Sex: Unspecified
+Titles / Epithets: 
+Sect & Role: Soldier of the Territory Guard (Sis Territory)
+Aliases & Forms of Address: 
+  - Introduces himself as "Narl" (納爾) to Ron
+Relationships: Younger brother of Jochi, an apprentice instructor. Meets Ron while helping repair a road west of Town of Sis in Ch. 92.
+Speech Style & Personality: Friendly and outspoken; impressed by Ron's strength and eager to have someone to brag about once Ron becomes a Knight.
+```
+
+```yaml
+Character Name: Fedd
+Chinese Name: 費德
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Squad Captain (隊長)
+Sect & Role: Quasi-Knight of the Territory Guard (Sis Territory); supervisor of the southwestern road segment during the restoration project
+Aliases & Forms of Address: 
+  - Addressed as "Captain Fedd" (費德隊長) by Ron
+Relationships: Narl's squad captain; welcomes Ron's suggestions for the new Radiant Church and says he will pass them along to the Lord and the residents.
+Speech Style & Personality: Warm, encouraging, and eager to gather and relay practical suggestions.
+```
+
+```yaml
+Character Name: Monte
+Chinese Name: 蒙特
+English Name (optional): 
+Sex: Unspecified
+Titles / Epithets: Patrol Captain (巡邏隊隊長)
+Sect & Role: Mid-Rank Knight of the Territory Guard (Sis Territory); captain of the patrol squad assigned to Ron
+Aliases & Forms of Address: 
+  - Addressed as "Captain Monte" (蒙特隊長) by Ron
+Relationships: Leads the Formal Knight patrol squad that checks suspicious locations along Ron's route; explains the Church of World Salvation's presence and the territory's assessment of its purpose.
+Speech Style & Personality: Vigilant and disciplined; never relaxes while searching for cultists, even after repeated fruitless checks.
+```
+
+```yaml
 Character Name: Garrick
 Chinese Name: 加里克
 English Name (optional): 
@@ -446,7 +512,7 @@ Speech Style & Personality: Dependable and methodical; brings the squad's entire
 Character Name: Meredi
 Chinese Name: 梅瑞迪
 English Name (optional): 
-Sex: Unspecified
+Sex: Male (he/him)
 Titles / Epithets: 
 Sect & Role: Member of Morris's knight squad (Territory Guard, Sis Territory); Formal Knight
 Aliases & Forms of Address: 
@@ -561,7 +627,166 @@ Speech Style & Personality: Grateful, direct, and encouraging toward promising j
 
 ---
 
+```yaml
+Character Name: Nina
+Chinese Name: 妮娜
+English Name (optional): 
+Sex: Female (she/her)
+Titles / Epithets: Mrs. Nina (妮娜夫人)
+Sect & Role: Resident of Sis Territory
+Aliases & Forms of Address: 
+  - Addressed as "Mrs. Nina" (妮娜夫人) by Ron
+Relationships: Wife of Instructor Morris and mother of Jenny. Morris's widow.
+Speech Style & Personality: Grieving and subdued after Morris's death; no direct speech in Chapter 100.
+```
+
+```yaml
+Character Name: Jenny
+Chinese Name: 珍妮
+English Name (optional): 
+Sex: Female (she/her)
+Titles / Epithets: 
+Sect & Role: Morris and Nina's young daughter
+Aliases & Forms of Address: 
+  - Called "Jenny" (珍妮) in narration
+Relationships: Daughter of Instructor Morris and Nina.
+Speech Style & Personality: Dazed and silent during her father's funeral.
+```
+
+```yaml
+Character Name: Old George
+Chinese Name: 老喬治
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Uncle George (喬治大爺)
+Sect & Role: Caretaker of the storeroom at the West Clock Tower Training Ground (Sis Territory)
+Aliases & Forms of Address: 
+  - Addressed as "Uncle George" (喬治大爺) by Ron
+Relationships: Keeps watch over the training equipment and Arnold's box containing the Aberrant Beast horn.
+Speech Style & Personality: Relaxed and laconic; warns Ron to stop looking at the Aberrant Beast horn if he feels unwell.
+```
+
+```yaml
+Character Name: Sandra
+Chinese Name: 桑德拉
+English Name (optional): 
+Sex: Female (she/her)
+Titles / Epithets: Aunt Sandra (桑德拉阿姨)
+Sect & Role: Resident of Town of Sis (Kingdom of Helius)
+Aliases & Forms of Address: 
+  - Addressed as "Aunt Sandra" (桑德拉阿姨) by Mary
+Relationships: A familiar neighbor of Jason and Mary's family.
+Speech Style & Personality: Not yet seen directly.
+```
+```yaml
+Character Name: Abe
+Chinese Name: 阿貝
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Patrol Squad Member
+Sect & Role: Member of Monte's squad in the Territory Guard (Sis Territory)
+Aliases & Forms of Address: 
+  - Called "Abe" (阿貝) by Monte
+Relationships: Patrol squad member who accompanies Monte and Ron into the Garrison Camp in Chapter 111.
+Speech Style & Personality: Casual and boastful about his progress in knight training; dislikes geniuses.
+```
+```yaml
+Character Name: Chris
+Chinese Name: 克里斯
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Quasi-Knight of the Territory Guard (Sis Territory); participant in the Martial Tournament
+Aliases & Forms of Address: 
+  - Referred to as "Chris" (克里斯)
+Relationships: Approaching thirty; fears that backing down from the tournament will extinguish his resolve to advance to Formal Knight.
+Speech Style & Personality: Determined and passionate when his chance to advance is at stake.
+```
+```yaml
+Character Name: Adrian
+Chinese Name: 阿德里安
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Quasi-Knight of the Territory Guard (Sis Territory); participant in the Martial Tournament
+Aliases & Forms of Address: 
+  - Referred to as "Adrian" (阿德里安)
+Relationships: Chris's longtime acquaintance and opponent in the Martial Tournament; Foss's command helped him create the opening for Chris to advance.
+Speech Style & Personality: Ambitious and competitive, but able to offer Chris congratulations after his breakthrough.
+```
+```yaml
+Character Name: Mika
+Chinese Name: 米卡
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Knight Apprentice of the Territory Guard (Sis Territory); participant in the Martial Tournament
+Aliases & Forms of Address: 
+  - Referred to as "Mika" (米卡)
+Relationships: Challenged Ron during the Martial Tournament after repeatedly failing to catch him after training.
+Speech Style & Personality: Direct and eager to prove himself in a fight.
+```
+
+```yaml
+Character Name: Jude
+Chinese Name: 裘德
+English Name (optional): 
+Sex: Unspecified
+Titles / Epithets: 
+Sect & Role: Knight Apprentice of the Territory Guard (Sis Territory); participant in the Martial Tournament
+Aliases & Forms of Address: 
+  - Referred to as "Jude" (裘德)
+Relationships: Participated in the Domain of Chaos trial with Ron; faced him in a Martial Tournament bout.
+Speech Style & Personality: Calm and level-headed in combat; accepts defeat with good humor.
+```
+
+```yaml
+Character Name: Edmund
+Chinese Name: 埃德蒙
+English Name (optional): 
+Sex: Unspecified
+Titles / Epithets: 
+Sect & Role: Knight Apprentice of the Territory Guard (Sis Territory); participant in the Martial Tournament
+Aliases & Forms of Address: 
+  - Referred to as "Edmund" (埃德蒙)
+Relationships: Participated in the Domain of Chaos trial with Ron; faced him in a Martial Tournament match.
+Speech Style & Personality: On good terms with Ron; willing to concede when continuing a fight could affect later matches.
+```
+
+```yaml
+Character Name: Avrick
+Chinese Name: 阿弗裡克
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Quasi-Knight (準騎士)
+Sect & Role: Quasi-Knight participant in the Martial Tournament
+Aliases & Forms of Address: 
+  - Announced as Ron's next opponent after he switched to the Quasi-Knight division.
+Relationships: none known.
+Speech Style & Personality: Not yet heard speaking.
+```
+```yaml
+Character Name: The Voice in the Shadow
+Chinese Name: 陰影中的聲音
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Unidentified presence in the Forsaken ruins
+Sect & Role: Unknown; encountered by Bishop Ionel in the ruins
+Aliases & Forms of Address: 
+  - Referred to as "the voice in the shadow" (陰影中的聲音)
+Relationships: In a standoff with Bishop Ionel; knows the Church of World Salvation has little credibility in the Kingdom of Helius.
+Speech Style & Personality: Flippant and threatening; pressures Ionel to leave the ruins or become an enemy.
+```
+
 ## 2. Locations & Factions (地點與勢力)
+
+```yaml
+Location Name: Sis Territory Public Cemetery
+Location Chinese Name: 西斯領墓園
+Location English Name (optional): 
+Type: Public Cemetery / Landmark
+Notes: Public burial ground outside Fort Sis, built against the mountain. Ordinary residents of Sis Territory are buried here; the Lord's family has a separate family burial ground.
+```
 
 ```yaml
 Location Name: Kingdom of Helius
@@ -617,6 +842,30 @@ Location Chinese Name: 鐘樓西訓練場
 Location English Name (optional): 
 Type: Training Facility / Landmark
 Notes: Training ground west of the Central Clock Tower in Town of Sis where Territory Guard recruitment takes place.
+```
+
+```yaml
+Location Name: East Training Ground
+Location Chinese Name: 鎮東訓練場
+Location English Name (optional): 
+Type: Training Facility / Landmark
+Notes: Training ground in the eastern part of Town of Sis; starting point and destination of Ron's patrol route.
+```
+
+```yaml
+Location Name: Southeast Garrison
+Location Chinese Name: 東南衛所
+Location English Name (optional): 
+Type: Territory Guard Garrison / Landmark
+Notes: Garrison in the southeastern part of Town of Sis, reached on Ron's patrol route.
+```
+
+```yaml
+Location Name: Southwest Garrison
+Location Chinese Name: 西南衛所
+Location English Name (optional): 
+Type: Territory Guard Garrison / Landmark
+Notes: Garrison in the southwestern part of Town of Sis, reached on Ron's patrol route.
 ```
 
 ```yaml
@@ -779,8 +1028,31 @@ Type: Religious Organization / Cult
 Notes: Cultist knightly order mentioned alongside the Holy Spirit Cult by one of Morris's squadmates when hearing cultists were sighted south of Sis Territory.
 ```
 
+```yaml
+Location Name: Radiant Church
+Location Chinese Name: 光輝教堂
+Location English Name (optional): 
+Type: Church / Landmark
+Notes: Church planned for the eastern part of Town of Sis at the residents' request, for communal recitation of the Radiant Maxim (Ch. 96).
+```
+
 ---
 
+```yaml
+Location Name: Garrison Camp
+Location Chinese Name: 戍衛營地
+Location English Name (optional): 
+Type: Territory Guard Garrison / Knight Training Camp
+Notes: Large camp where the Territory Guard's Formal Knights are stationed and train; reached by heading north from the western road (Ch. 111).
+```
+
+```yaml
+Location Name: Transcendent Creature Breeding Chamber
+Location Chinese Name: 超凡生物培育室
+Location English Name (optional): 
+Type: Facility / Landmark
+Notes: The mostly intact central hall within the Ruins of the Forsaken, containing twelve stone platforms and surviving facilities used to breed Transcendent creatures; Ionel has bred one successful specimen here.
+```
 ## 3. Magic System, Runes & Worldbuilding Terms (超凡體系與專有名詞)
 
 ### Core Concepts & Paths
@@ -791,6 +1063,7 @@ Notes: Cultist knightly order mentioned alongside the Holy Spirit Cult by one of
 | 舊法 | the Old Ways / Old Law | Ancient, severed wizarding/transcendent paths lost after the Great Cataclysm. |
 | 新法 | the New Ways / New Law | Newly forged transcendent paths built by dissecting runes, laws, and pollution. |
 | 超凡之路 | Path of Transcendence | General term for supernatural advancement beyond mortal limits. |
+| 比武大會 | Martial Tournament | Public combat tournament announced by the Lord of Sis (Ch. 106). |
 
 ### Soul, Runes & Anomalies
 
@@ -827,12 +1100,15 @@ Notes: Cultist knightly order mentioned alongside the Holy Spirit Cult by one of
 | 正式騎士 | Formal Knight | Full-fledged knight who has condensed a Life Seed; Territory Guard members are not sent outside the territory to fight before reaching this rank. |
 | 生命種子 | Life Seed | Core condensed to advance into a Formal Knight. |
 | 生命能量 | Life Energy | Vital transcendent energy whose circulation signals exceptional talent and can be applied practically (such as instantly drying a damp bench). Jason later describes it as a hypothetical energy rather than a real physical one—more like a manifestation of transcendent power circulating inside a knight's body. |
+| 智慧輔助系統 | Intelligent Assistance System | Ron's analogy for the Life Seed: an instinct-based system that automatically coordinates Life Energy and bodily force, while remaining under the Knight's conscious control and entrusting operations to the subconscious. |
+| 準生命能量 | Quasi-Life Energy | A virtual, quantifiable state created by the reaction between the Transcendent Factor and the body; when the body has sufficient nutrients, it can quickly convert into Life Energy. |
 | 火牛肉 | Fire Beef | Special beef rich in the Transcendent Factor (the wondrous roasted beef Leah gave Ron); consumed by knights and Territory Guard recruits to build strength and cultivate Life Energy. |
 | 騎士種子 | Knight Seed | Jason's term for a youth possessing extraordinary innate aptitude to become a knight (e.g., his astonishment at watching Ron practice precision strength control). |
 | 預備隊員 | Reserve Member | Newly enlisted member of the Territory Guard with limited capability; generally assigned logistics duties (hauling arrows, fetching weapons, helping Formal Members don armor) rather than frontline combat, unless they advance to Formal Knight within six months. |
 | 正式隊員 | Formal Member | Full-fledged combat member of the Territory Guard tasked with frontline defense against Aberrant Beasts. |
 | 騎士學徒 | Knight Apprentice | Newly recruited youth training in the Territory Guard (also shortened to `學徒` / apprentice). |
 | 統領 | Commander | Commanding officer of the Territory Guard (held by Corbett). |
+| 巡邏隊 | Patrol Squad | Territory Guard patrol unit assigned to inspect suspicious locations and watch for cultists inside Sis Territory. |
 | 副統領 | Deputy Commander | Second-in-command officer of the Territory Guard (held by Popescu, Page, and Waynes). |
 | 首席教官 | Chief Instructor | Head training instructor of the Territory Guard (held by Pierce). |
 | 寒冰呼吸法 | Frost Breathing Method | Sis Territory's knight inheritance breathing technique (also shortened to `寒冰呼吸` / Frost Breathing); cannot be taught directly by ordinary knights and must be received in the Inheritance Chamber beneath Fort Sis. Rapidly drains bodily reserves if practiced without Fire-Kindling Potion and sufficient meat. |
@@ -850,13 +1126,19 @@ Notes: Cultist knightly order mentioned alongside the Holy Spirit Cult by one of
 | 秘紋 | Arcane Patterns | Ron's umbrella term for the luminous patterns on his Pure White Sphere of Light (shorthand for Mysterious Rune Patterns). |
 | 汙染秘紋 | Pollution Patterns | Arcane Patterns that flooded onto Ron's light sphere when it first transmigrated and lay exposed to the outside world; acts like contamination. |
 | 人體秘紋 | Body Patterns | Arcane Patterns representing the native 'Ron's' body and memories; accurately reflects physical state and can be manipulated in reverse to alter it. |
+| 身體穩固程度 | Body Stability | Ron's hypothesized parameter for how fully his Transcendent Patterns have joined with his Body Patterns; he suspects it may explain how well his body has adapted to transcendent power. |
+| 紋路結合鍵 | Pattern Bond | Ron's tentative term for a connection where a Transcendent Pattern joins with a Body Pattern; older and deeper bonds take more effort to undo. |
 | 超凡秘紋 | Transcendent Patterns | Arcane Patterns that appeared on Ron's light sphere while receiving the *Frost Breathing Method* inheritance; tied to the Path of Transcendence. |
+| 秩序秘紋 | Order Patterns | Arcane Pattern system associated with the Order faction, counterpoint to Pollution Patterns. |
 | 冗餘秘紋 | Redundant Patterns | Extra Arcane Patterns mixed into the *Frost Breathing Method* cluster whose exact function Ron has not yet determined. |
 | 奇冰 | Wondrous Ice | Miniature blue iceberg in Fort Sis's underground Inheritance Chamber; lets those who already know a breathing method exists and its principle comprehend it by approaching or touching it. |
 | 寒冰劍術 | Frost Swordsmanship | Sis Territory targeted training technique focused on strengthening a practitioner's physical power; requires territory permission to learn. |
 | 準騎士 | Quasi-Knight | Trainees/aspiring knights not yet formally inducted as knights who drill Battle Formations on the Territory Guard training ground. |
 | 戰陣 | Battle Formation | Tightly ordered military formation drilled by the Territory Guard; provides protection against chaos-induced mutation for non-knights and extra resistance for knights. |
+| 戰馬 | Warhorse | Powerful Territory Guard mount whose physical strength is comparable to a Knight, even though it has not mastered unified force. |
+| 騎行戰鬥的戰陣 | Mounted Battle Formation | A Battle Formation designed for fighting from horseback; the Malin Merchant Guild is expected to bring Sis Territory its first such formation and its equipment next year. |
 | 混亂之源 | Source of Chaos | Supernatural threats such as Evil Spirits and Aberrant Beasts that emit chaos capable of mutating ordinary humans on contact. |
+| 新秩序 | New Order | Ron's emerging political ideal of an order whose authority belongs to the system rather than individuals. |
 | 秩序之勢 | Aura of Order | Collective protective momentum formed through coordinated drills and strict adherence to laws and formations. |
 | 練法 | Conditioning Method | Practical training technique paired with a breathing method (e.g., *Frost Swordsmanship* paired with the *Frost Breathing Method*). |
 | 劍勢 | Sword Stance | Poised posture just before a strike launches in *Frost Swordsmanship*, when the body's tissues are fully linked and primed for motion; there are twelve stances in total (First: right arm, right leg, waist — straight thrust; Second: both arms, both legs, torso — rear backswing; Fourth: right arm, left leg, torso; Fifth: Ron's regular training stance; Ninth: already approaches Formal Knight-level unified force, though in practice the First and Second stances alone suffice to reach Formal Knight). |
@@ -864,9 +1146,13 @@ Notes: Cultist knightly order mentioned alongside the Holy Spirit Cult by one of
 | 原始煉體狀態 | Primitive Body-Refining State | The most basic body-refining state known in Sis Territory (also called `原始法門` / primitive method), triggered by overloading the whole body past its limits so Life Energy actively joins vital functions. |
 | 藏火法 | Fire-Concealing Method | Important Territory Guard technique letting an apprentice perform *Frost Breathing* up to five times in a row on a single *Fire-Kindling Potion* while suppressing Life Energy generation so it gradually recovers over roughly half a month; Ron deduces it sustains multiple identical physical states simultaneously, bounded by the potion's finite 'heat' vs. each breath's 'chill'. |
 | 運動科學 | Sports Science | Ron's systematic discipline studying the human body, the interplay between body and motion, and their governing laws—framing the entire Path of Knighthood under this umbrella. |
+| 微動感知 | Micro-Movement Perception | Ron's training mode for sensing internal force while making only very small movements, performed in the Knight state. |
+| 靜止感知 | Stillness Perception | Ron's training mode for sensing internal force while his body remains motionless, performed in the Knight state. |
+| 運動感知 | Motion Perception | Ron's training mode for sensing internal force through movement; his daytime training-ground practice avoids assuming the Knight state. |
 | 屬性欄 | Attribute Panel | HUD-like analytical framework Ron eagerly plans to develop using his Pure White Sphere of Light's perspective. |
 | 框架程式 | Framework Program | Ron's programmer metaphor for the Body Patterns acting as a foundational framework that Transcendent Patterns attach to and extend without replacing. |
 | 秘紋程式 | Pattern Program | Compiled Arcane Pattern Program (e.g., *Comprehensive Body-Refining Art*) tracked on Ron's prototype Attribute Panel. |
+| 戰技程式 | Combat Technique Program | Ron's proposed Pattern Program for compiling combat techniques, intended to support a third-person perspective and control of additional bodies (Ch. 119). |
 | 載體羅恩 | Vessel Ron | Ron's designation for his physical host body on his prototype Attribute Panel list. |
 | 學徒總教官 | Head Instructor of the Apprentices | Senior Territory Guard instructor overseeing all incoming Knight Apprentices' collective drills (held by Arnold). |
 | 軍法官 | Military Judge | Territory Guard disciplinary officer who administers punishments such as flogging for insubordination. |
@@ -889,6 +1175,7 @@ Notes: Cultist knightly order mentioned alongside the Holy Spirit Cult by one of
 | 超凡武器 | Transcendent Weapon | High-value enchanted/specialized weapon (e.g., Morris's pitch-black longsword, weighing 4–5× a standard territory-issued longsword) procured by Sis Territory at great cost. |
 | 秩序之力 | Power of Order | Collective protective force bound to a knight's adherence to oaths and promises; depleted when an individual breaks a vow, weakening the entire squad's resistance against Evil Spirits and Aberrant Beasts. |
 | 聽勁 | Listening to Force | Traditional martial arts concept referenced in the Ch. 47 title describing acute tactile sensitivity to minute shifts in an opponent's force/resistance (achieved by Ron through maintaining Sword Stance unified force). |
+| 勁力疊加之法 | Force Stacking | Ron's newly discovered application of unified bodily force: rapid changes stack force beyond a single body's unified force, multiplying its effective strength. |
 | 超凡自愈 | Transcendent Self-Healing | Extreme regenerative ability displayed by the Wastelander child outside Blackstone Outpost, capable of knitting a shredded heart and reconnecting blood vessels until completely decapitated. |
 | 原始巫術 | Primitive Witchcraft | Referenced in the Ch. 49 title for the dark magical art used by the elderly Wastelander (black mist poured into and drawn from wolf corpses). |
 | 負能量 | Negative Energy | Ron's hypothesis for the black mist drawn from wolf corpses by the elderly Wastelander. |
@@ -944,11 +1231,20 @@ Notes: Cultist knightly order mentioned alongside the Holy Spirit Cult by one of
 | 身體合力進度 | Unified Body Force Progress | Attribute Panel metric tracking Ron's progress toward unifying his body's force to become a Formal Knight (`70%` peak outside knight state; `100%` inside knight state in Ch. 73). |
 | 騎士中隊 | Knight Squadron | Mobile combat arm of Sis Territory's Territory Guard, paired with the fixed garrison Quasi-Knights (`固定駐防的準騎士`). |
 | 血脈異能 | Bloodline Ability | Supernatural ability awakened or forged at the Mid-Rank Knight stage (e.g., Waynes's sound-isolating speech, Morris's Extreme-Cold Ability); merely an amplification/byproduct of the knight's body and will. |
+| 血脈秘法 | Bloodline Technique | A ready-made method a Mid-Rank Knight can use to develop a Bloodline Ability; many are derived from the *Frost Breathing Method*. |
+| 寒冰護體 | Frost Body Protection | Bloodline Technique awarded to Ron by Lord Praegus in Ch. 126 in recognition of his talent. |
+| 寒冰吐息 | Frost Breath | Bloodline Technique mentioned by Jason as one of the territory's inherited techniques. |
+| 永恆之冰 | Eternal Ice | Ice formation in the Inheritance Chamber beneath Fort Sis; an ice crystal condensed from moisture on its surface can carry a trace of its properties. |
+| 傳承冰晶 | Inheritance Ice Crystal | Ice crystal condensed from moisture on the Eternal Ice; contact consumes it while passing on a Bloodline Technique such as *Frost Body Protection*. |
+| 古斯塔拉劍術傳承 | Gustala Swordsmanship Inheritance | Swordsmanship inheritance kept on an iron plaque, obtained by Praegus from the capital of Helius; only one or two uses remain (Ch. 126). |
 | 超凡血脈 | Transcendent Bloodline | Innate or forged transcendent lineage required to advance past Junior Knight; knights without one may forge their own after a second limit-break (`二次破限`) and pass it to descendants. |
 | 新晉騎士 | Newly Promoted Knight | Alternate designation for Junior Knight (`初級騎士`) upon condensing a Life Seed. |
 | 血繼儀式 | Bloodline Inheritance Ritual | Rumored Royal Capital ritual that transfers a Transcendent Bloodline to an ordinary person at the cost of the life of another person who possesses one. |
 | 二次破限 | Second Limit-Break | Breaking past physical/organ limits a second time; lays the foundation for a knight without an innate Transcendent Bloodline to tap into and forge their own bloodline power. |
 | 極寒異能 | Extreme-Cold Ability | Bloodline Ability derived from the *Frost Breathing Method* that coats skin in frost so cold it feels like burning fire; in Sis Territory, only Morris and Commander Corbett can push it to that level. |
+| 冰冷之觸 | Cold Touch | Morris's Bloodline Ability, derived from the *Frost Breathing Method*. |
+| 血脈改造 | Bloodline Modification | Ron's term for the targeted changes the Transcendent Factor makes to the human body when forming a bloodline. |
+| 人造超凡血脈 | Artificial Transcendent Bloodline | A Transcendent Bloodline created through a Bloodline Technique inheritance rather than inherited naturally. |
 | 王國敕令 | Royal Edict | Official decree of the Kingdom of Helius delivered by the Malin Merchant Guild, proclaiming veneration of the Lord of Radiance. Printed-looking heavy paper topped with the Kingdom of Helius crest (a griffin, blossoms, and framing vines curving like cupped hands). |
 | 光輝之主 | Lord of Radiance | True god (`正神`) newly proclaimed for veneration across the Kingdom of Helius by Royal Edict in Ch. 79. Governs light and order; titled *Incarnation of the Great Sun* (`大日的化身`). |
 | 正神 | True God | Orthodox/legitimate deity recognized by a kingdom (e.g., the Lord of Radiance), as opposed to false gods or cult deities. |
@@ -957,9 +1253,32 @@ Notes: Cultist knightly order mentioned alongside the Holy Spirit Cult by one of
 | 秩序儀式 | Order Ritual | Territory-wide ritual blanketing Sis Territory that sustains the bedridden Lord of Sis's life. Damage to the western roads and houses by the Church of World Salvation created a breach in the ritual (Ch. 81). |
 | 邪神祭司 | Evil-God Priest | Sis Territory's designation for cult priests such as Bishop Ionel of the Church of World Salvation; viewed by Morris as the single greatest remaining threat after the Ch. 82–83 raid. |
 | 學者發瘋事件 | Mad Scholar Incidents | Recurring continent-wide phenomenon in which anyone probing the unknown—even under strict precautions—can suddenly go mad; deeper investigations point to the act of research, thought, or crossing a knowledge threshold itself. |
+| 邪神法器 | Evil-God Artifact | Artifact used by cultists and associated with an evil god; Monte says one affected Morris during the encounter that killed him. |
+| 惑心異能 | Mind-Bewitching Ability | Mind-affecting ability of the Evil-God Artifact that caught Morris off guard during the fatal encounter with two High-Rank Knights. |
+| 精神合力進度 | Mental Unified Force Progress | Attribute Panel metric Ron tracks for the integration of his conscious awareness and subconscious processes; he suspects it may relate to advancing to High-Rank Knight. |
+| 血脈開化 | Bloodline Awakening | Attribute Panel metric Ron has provisionally set to 1% while he is still learning how bloodlines work. |
+| 血脈沸騰 | Bloodline Surges | Periodic flare-ups caused by the Sis Lord family's bloodline disorder. |
+| 血脈弊病 | Bloodline Disorder | A hereditary affliction in the Lord of Sis's family; Praegus takes on his children's symptoms and pain. |
+| 盛夏之戰 | Mid-Summer War | The territory's recurring summer campaign; Praegus says there will be no more after the Radiant Maxim draws the Church's attention (Ch. 109). |
+| 汙染秘紋總量 | Total Pollution Patterns | Attribute Panel metric tracking the quantity of Pollution Patterns attached to Ron's body; now meaningful because the Radiant Maxim can reduce it. |
 
 ---
 
+| 石堆 | Stone Cairn | Small mound of stones built over a grave by the deceased's relatives as their final farewell; a tradition from Gustala that became a distinctive local custom in Sis Territory. |
+| 卓越的戰士 | A Distinguished Warrior | Official posthumous appraisal on a gravestone, recognizing the deceased as a Formal Knight and acknowledging their strength and achievements. |
+| 忠誠的戰士 | A Faithful Warrior | Official posthumous appraisal generally given to a Quasi-Knight who died in service. |
+
+| 另類淨化儀式 | Unusual Purification Ritual | Ron's term for the Lord of Sis's apparent ability to remove Pollution Patterns from people and man-made objects. |
+| 虛力對抗 | Force-Control Sparring | Knight training drill that develops unified-force control; Abe says he mastered total-body unified force during this drill (Ch. 111). |
+
+| 初級透視 | Basic Clairvoyance | An ability produced by Ron's Pollution Pattern experiments; lets him see through obstacles when a continuous spatial path remains between his eyes and the target, but cannot see into a fully sealed container. |
+| 劍心通明 | Sword Heart Clarity | Ron's heightened intuitive understanding of an opponent's body and movements, formed by analyzing sensory and spatial information during combat (Ch. 125). |
+| 奕劍術 | Strategic Swordplay | A swordfighting approach that links attacks to guide an opponent's movements, maximize their exertion, and create openings (Ch. 125). |
+
+| 屬性介面視覺化 | Attribute Panel Visualization | Ron's project to project his Attribute Panel from his true-body light sphere into his host body's field of vision using the cross-dimensional transmission properties of Pollution Patterns; the initial implementation can distort, garble, or shift colors. |
+| 幻光 | Illusory Light | One of the supernatural abilities Ron developed through his early experiments with Pollution Patterns. |
+| 減輕重量 | Weight Reduction | A basic ability Ron suspects may be common to Transcendent Weapons: it reduces a weapon's weight without reducing its mass or impact inertia. |
+| 高頻震盪 | High-Frequency Vibration | Morris's Transcendent Longsword's active ability, allowing the blade to cut through hard materials with little resistance; Ron can sustain it for about two breaths with his current Life Energy. |
 ## 4. Formatting & S2T Repair Notes (排版與繁簡修正備忘)
 
 - Source `69shuba.tw` uses automated Simplified-to-Traditional conversion; verify anomalous Taiwanese vocabulary (`計程車` inside `...的士...`, `發/髮`, `幹/干`, `後/后`, `滑鼠`, `程式`, `記憶體`) against surrounding context before translating.
@@ -1052,3 +1371,102 @@ Notes: Cultist knightly order mentioned alongside the Holy Spirit Cult by one of
 - Chapter 88 repairs: `大機率` → `大概率` (automated S2T artifact, *almost certainly*); `地球上` / `地球宇宙` (3×, author slip echoing Ch. 23, 50, 52) → harmonized to `Blue Star`; `區域性` → `局部` (automated S2T conversion artifact, *localized*); `也不是隻有人體` → `也不是只有人體` (S2T artifact `隻` → `只`); `藉助` → `借助` (TW variant); `腦海中突然出了導師的這句話` → missing verb `浮現` (*surfaced abruptly in his mind*); `儘快` → `盡快` (TW variant); `汙染秘紋的在這片區域` → extra `的`; `被木梁壓在下面計程車兵` → `被木梁壓在下面的士兵` (classic `69shuba.tw` `計程車` splitting `的士` bug for *the soldier pinned beneath a wooden beam*); `廢墟里面` → `廢墟裡面` (Simplified leak); `訊號` (2×) → `信號` (automated S2T artifact, *signal*); `楞了一下` → `愣了一下` (*blinked*). Added character `Gerard` (`傑拉爾`, sex unspecified). Meredi, Charles, Sivara, and Dennis did not appear and remain unspecified.
 - Chapter 89 repairs: `儘快` → `盡快` (TW variant, *as soon as possible*); `在地球上的時候` → harmonized to `Blue Star` (author slip); `在這麼個操蛋的時間` → `世界` (IME `sj` typo echoing Ch. 28, *in a world this wretched*); `瞭解` (2×) → `了解` (TW variant); `瑪麗大嬸` (3×) → harmonized to `Aunt Mary` (`瑪麗嬸嬸`); `第一次進入訓練時` → `第一次進入訓練場時` (missing `場`, echoing Ch. 83, *the first time he had entered the training ground*). Added character `Andre` (`安德烈`, male — Jason's squad captain, confirmed by `他小隊` in raw L17). Gerard, Meredi, Charles, Sivara, and Dennis did not appear and remain unspecified.
 - Chapter 90 repairs: `走羅恩面前` → `走到羅恩面前` (missing `到`, *stepped up to Ron*); `應下了調整` → `應下了挑戰` (homophone typo, *accepted the challenge*); `地球上` / `地球` (2×, author slip echoing Ch. 23, 50, 52, 88, 89) → harmonized to `Blue Star`; `無論往那個方向` → `哪個方向` (typo, *in any direction*); `隨意新增` → `添加` (TW S2T artifact, *add extra seasonings*); `彙報` → `匯報` (TW variant, *report*); `訊息` (2×) → `消息` (automated S2T artifact, *news/word*); `是福斯少爺` → missing comma (`是，福斯少爺`); `瞭解` → `了解` (TW variant); `靠著椅背上` → `靠在椅背上` (grammar slip, *leaning back against his chair*); `紋案` → `紋樣` / *decorative motifs*; `儘快` → `盡快` (TW variant, *as soon as possible*); Qidian plea tag `【求推薦、求追讀】` stripped from heading. No new named characters, locations, factions, spells, or ranks introduced. Gerard, Meredi, Charles, Sivara, and Dennis did not appear and remain unspecified.
+- Chapter 91 repairs: `你的導致突襲失敗` → interpreted as `你的行為導致突襲失敗` (missing/garbled `行為`, *your actions caused the raid to fail*). Added character `Fidi` (`菲迪`, male; a High-Rank Knight of the Church of World Salvation; `他` in the raw text confirms he/him).
+- Chapter 92 repairs: `修剪` → `修建` (author typo, *road construction*); `通用一些列` → `通過一系列` (homophone/word-choice typo, *through a series of*); plea tag `【求推薦、求追讀】` stripped from the heading. Added characters `Jochi` (`喬奇`, male; this year's apprentice instructor) and `Narl` (`納爾`, sex unspecified; Territory Guard soldier and Jochi's younger brother).
+- Chapter 93 repairs: `上期` → `上次` (typo, *the previous time*); `更多隻是` → `更多只是` (S2T homograph artifact); `汙染秘紋衝軀體中` → interpreted as `汙染秘紋從軀體中` (homophone typo `衝` → `從`, *Pollution Patterns from his body*); plea tag removed from heading. Added Attribute Panel terms `精神合力進度` (*Mental Unified Force Progress*), `血脈開化` (*Bloodline Awakening*), and `汙染秘紋總量` (*Total Pollution Patterns*).
+- Chapter 94 repairs: `八九會在他前面進階騎士` → interpreted as `八九成會在他前面進階騎士` (missing `成`, *roughly an 80–90% chance of advancing before him*); stripped the platform plea tag from the heading. No new characters, locations, factions, spells, ranks, or recurring terms introduced.
+- Chapter 96 repairs: `卻追蹤目標是人體` → interpreted as `如果追蹤目標是人體` (garbled transition, *if the tracking target is a human*); `反應` used in the sense of reporting to Waynes, rendered as *report*. Added location `Radiant Church` (`光輝教堂`), planned for communal recitation of the Radiant Maxim.
+- Chapter 97 repairs: `在納爾的引薦下來` → interpreted as `在納爾的引薦下` (extra `來`); `知道現在` → `直到現在` (homophone typo, *only now*); `方面領民` → `方便領民` (homophone typo, *make it easier for residents*); `使箴言的效力其中` → `使箴言的效力集中` (garbled phrase, *concentrate the Maxim's power*); `最重要的事` → `最重要的是` (homophone typo, *the most important thing was*). Added character `Fedd` (`費德`, male), terms `戰馬` (*Warhorse*) and `騎行戰鬥的戰陣` (*Mounted Battle Formation*).
+- Chapter 98 repairs: `古拉塔斯` → harmonized to `Gustala` (`古斯塔拉` in the glossary; author typo in `古拉塔斯故地`). Added character `Monte` (`蒙特`, sex unspecified; Mid-Rank Knight and patrol captain), locations `East Training Ground` (`鎮東訓練場`), `Southeast Garrison` (`東南衛所`), and `Southwest Garrison` (`西南衛所`), and term `Patrol Squad` (`巡邏隊`).
+- Chapter 99 repairs: `感覺並不什麼` → interpreted as `感情並不深` (garbled phrase, *they were not particularly close*); `打發` → `打法` (author typo, *combat approach*). Added terms `邪神法器` (*Evil-God Artifact*) and `惑心異能` (*Mind-Bewitching Ability*). No new characters or sex reveals.
+- Chapter 100 repairs: `計程車兵` → `的士兵` (classic `69shuba.tw` `計程車` split artifact, *the soldier*); `古拉塔斯` → harmonized to `Gustala` (`古斯塔拉` in the glossary; author spelling variation). Added characters `Nina` (`妮娜`, female; Morris's wife) and `Jenny` (`珍妮`, female; Morris's daughter), location `Sis Territory Public Cemetery` (`西斯領墓園`), and terms `石堆` (*Stone Cairn*), `卓越的戰士` (*A Distinguished Warrior*), and `忠誠的戰士` (*A Faithful Warrior*).
+- Chapter 101 repairs: `計程車兵` → `的士兵` (classic `69shuba.tw` split artifact, *one of his companions*); `買櫝還珠` rendered as an idiom tooltip (*buying the box and returning the pearl*). Added character `Old George` (`老喬治`, male), caretaker of the West Training Ground storeroom.
+- Chapter 102 repairs: `熱寂` rendered as *heat death*, the final equilibrium in which no usable energy remains; preserved the yin-yang reference in the chapter title and added a literal-CN tooltip in the prose. No new characters, locations, factions, spells, ranks, or recurring terms introduced.
+
+- Chapter 103 repairs: interpreted the reference to the Territory Guard arriving in Meredi's account consistently with the Territory Guard as an organization; translated 戰陣 consistently as *Battle Formation*. Meredi's sex is confirmed male (他 appears repeatedly in the raw chapter). No new characters, locations, factions, spells, ranks, or recurring terms introduced.
+- Chapter 105 repairs: removed the duplicated `來` in `如果僅以維持訓練來來算` (*if counting only what was needed to maintain training*); rendered the paired `可能` in the Pollution Pattern / knightly-system relationship as a single uncertainty in natural English. Added recurring term `準生命能量` (*Quasi-Life Energy*), the virtual state that can convert into Life Energy when the body has sufficient nutrients. No new characters or sex reveals.
+
+- Chapter 106 repairs: `猶豫昨天` → `由於昨天` (homophone typo, *since yesterday*); `新引力` → `吸引力` (homophone typo, *attraction*); `善良` → interpreted as `閃亮` (author typo, *bright*, matching the light-filter comparison); `外出帶領的風險` → interpreted as `外出帶來的風險` (typo, *risks of venturing outside*). Added event term `比武大會` (*Martial Tournament*). No new named characters or sex reveals.
+- Chapter 107 repairs: 那不禁能夠 → 那不僅能夠 (corrected typo, *could not only purify*); removed extra 是 in 但就在是在這種情況下; removed duplicated 無法 and 因為. Added concept 另類淨化儀式 (*Unusual Purification Ritual*), Ron's observation of the Lord's apparent ability to remove Pollution Patterns from subjects and objects. No new characters or sex reveals.
+
+- Chapter 108 repairs: 民眾計程車氣 → interpreted as 民眾的士氣 (classic 69shuba.tw 計程車 split artifact, *residents' morale*); 有些的人才 rendered as *talented people*; removed the duplicated 比 in 個人比比武; corrected 來於自寒冰呼吸法 to 來自於寒冰呼吸法 (*derived from the Frost Breathing Method*). Added terms 血脈秘法 (*Bloodline Technique*) and 冰冷之觸 (*Cold Touch*). No new characters or sex reveals.
+- Chapter 109 repairs: `搭載桌邊` → interpreted as `搭在桌邊` (author typo, *rested his hand on the edge of the desk*); `坐椅` rendered as *chair*; `楞了一下` → `愣了一下` (homophone typo, *blinked*). Revealed the Lord of Sis's personal name, Praegus (普雷格斯); no new characters or sex reveals. Added terms `血脈沸騰` (*Bloodline Surges*), `血脈弊病` (*Bloodline Disorder*), and `盛夏之戰` (*Mid-Summer War*).
+- Chapter 110 repairs: no source repairs were needed; translated the leave notice directly. No new characters, locations, factions, spells, ranks, or recurring terms introduced.
+- Chapter 111 repairs: `羅恩他` → removed extra `他`; `穿遇到西斯領` → interpreted as `穿越到西斯領` (*since arriving in Sis Territory*); `拍馬也趕不上` / `水磨功夫` / `天大的機緣` rendered as idiom tooltips; `學徒訓莫里斯教官` translated as training under Instructor Morris. Added character Abe (`阿貝`, male), location Garrison Camp (`戍衛營地`), and term Force-Control Sparring (`虛力對抗`). Abe is confirmed male (他 appears in the raw text).
+- Chapter 112 repairs: corrected the source description of virtual and actual force; rendered slang for planted spectators with a tooltip; corrected the subject of the anxious glance and Ron moving away from Abe; rendered the final thought as first-person monologue. No new named entities; the existing Wizard Artifact entry covers the paper.
+- Chapter 113 repairs: rendered `地球上的經驗` as *Blue Star* per setting terminology; translated `不可可能預見到` as *almost impossible to foresee* (removed duplicated `可能`); added literal-CN tooltip for `身體不會說謊`; idiom `一案不二審` rendered with a tooltip. No new characters, locations, factions, spells, ranks, or recurring terms introduced.
+- Chapter 114 repairs: all author references to `地球` rendered as `Blue Star`; translated the homesickness verse and Cartesian reference with tooltips; rendered the attribute panel as a blockquote with glossary-standard metric and technique names. No new characters, locations, factions, spells, ranks, or recurring terms introduced.
+- Chapter 115 repairs: rendered gamer slang `氪` with a tooltip as investing heavily in Fire-Kindling Potion; added tooltips for the *Gundam plan*, Wastelander heart-removal trope, and gaming `bug` metaphor. Used existing Attribute Panel, Body Patterns, Transcendent Patterns, and Pattern Program terms. No new characters, locations, factions, spells, ranks, or recurring terms introduced.
+- Chapter 116 repairs: `地球上` rendered as `Blue Star`; interpreted `研究室` as `研究時` (*while doing other research*); rendered `加點強化` with a gaming-slang tooltip. Added ability `初級透視` (*Basic Clairvoyance*), which works only when space remains continuous between Ron and the target. No new named characters or sex reveals.
+- Chapter 117 repairs: `梅特隊長` harmonized to Monte (name typo); interpreted `這一起` as Ron waking/getting up; rendered `地球` as `Blue Star`; added an idiom tooltip for `十張嘴也沒法開脫` (*no amount of explaining could clear his name*). No new characters, locations, factions, spells, ranks, or recurring terms introduced.
+- Chapter 118 repairs: `梅特隊長` harmonized to Monte (name typo); `吐糟` → `吐槽` (typo, *complained*); `見證性` → `見證下` (garbled phrase, *before the eyes of the crowd*); `第一論` → `第一輪` (homophone typo, *first round*); removed the stray colon after Praegus's announcement; added a literal-CN tooltip for `自己幻想的崢嶸也算` (*even imagined former glory counts*). No new named characters, locations, factions, spells, ranks, or recurring terms introduced. No sex reveals.
+- Chapter 119 repairs: interpreted `反應了` as `反映了` (*reflected*); preserved Ron's programmer metaphor in *Combat Technique Program*. Added character Chris (`克里斯`, male; `他` in the raw text confirms he/him) and term `戰技程式` (*Combat Technique Program*).
+- Chapter 120 repairs: interpreted `天賦不加` as `天賦不佳` (*not especially talented*); rendered `難兄難弟` and `顆粒無收` with idiom tooltips. Added character Adrian (`阿德里安`, male; the raw uses `他`).
+- Chapter 121 repairs: interpreted `地球上的知見` as knowledge from Blue Star; read `以羅恩階段打聽到` as `以羅恩現階段打聽到` (*from what Ron had learned so far*); added idiom tooltips for `一差永差`, `用劍說話`, and `水到渠成`. Added character Mika (`米卡`, male; `小子` in the raw text confirms he/him).
+- Chapter 122 repairs: added tooltip notes for `風頭最盛`, `走不到一塊`, `見過血`, and `速戰速決`. No source typo repairs were needed. Added character Jude (`裘德`; sex unspecified because the raw gives no gendered pronouns).
+- Chapter 123 repairs: interpreted `後輩` as `後背` (*back*), removed extra `在` in `再在留在學徒組`, and corrected `可是` to `可以`; rendered idioms `速戰速決`, `萬無一失`, `如臨大敵`, `天人交戰`, `穿小鞋`, and `挑穿` with tooltips. Added Edmund (`埃德蒙`, sex unspecified) and Avrick (`阿弗裡克`, sex unspecified).
+
+
+
+
+- Chapter 124 repairs: removed duplicated `如果是`; interpreted `證明對戰` as `正面對戰` (*fight head-on*), `挑戰身位` as `調整身位` (*shift position*), and `不在追求` as `不再追求`; removed the repeated `方` in `方方方面` and interpreted `對力量的力量效率` as `對力量的利用效率` (*use force more efficiently*). Rendered `山呼海嘯`, `目眩神迷`, `時光的天塹`, `用劍說話`, and `以靜制動`, plus `速戰速決` with idiom tooltips. The rhetorical question is formatted as direct monologue without a nested tooltip. Avrick is confirmed male (`他` in the raw); no new terms were introduced.
+- Chapter 125 repairs: interpreted `後輩` as `後背` (*back*); interpreted `阿弗裡克的結界` as `阿弗裡克的結局` (*Avrick's outcome*) and `身體透著再也支撐不住` as his body finally giving out. Added terms `劍心通明` (*Sword Heart Clarity*) and `奕劍術` (*Strategic Swordplay*); added a tooltip for `天旋地轉`. No new characters or sex reveals.
+- Chapter 126 repairs: corrected the source's 古拉塔斯 to 古斯塔拉 (Gustala) and removed duplicated 成為成為. Added idiom tooltip for `信手拈來`; clarified that Praegus, Foss, and Waynes had each used the inheritance. No new characters or sex reveals.
+
+- Chapter 127 repairs: corrected `古拉塔斯` to `古斯塔拉` (Gustala); interpreted the crystal as ice condensed from moisture in the air on the Eternal Ice, and rendered `悸動像是過電` as an electric-like jolt. Added `永恆之冰` (*Eternal Ice*) and `傳承冰晶` (*Inheritance Ice Crystal*). No new characters or sex reveals.
+- Chapter 128 repairs: interpreted `合著吧` as `合上吧` (*close it*); corrected `在其實道路` to `在騎士道路` (*along the knightly path*). Rendered `萌新` and `啃老` with literal-CN slang tooltips. Added `寒冰吐息` (*Frost Breath*), a Bloodline Technique mentioned by Jason. No new characters or sex reveals.
+- Chapter 129 repairs: interpreted `一起【超凡因子】影響現實的案例` as another case of the Transcendent Factor affecting reality; added idiom tooltips for `柔情似水`, `喪心病狂`, `順其自然`, and `意猶未盡`, plus the `過電` comparison. Added `血脈改造` (*Bloodline Modification*) and `人造超凡血脈` (*Artificial Transcendent Bloodline*). No new characters or sex reveals.
+
+- Chapter 130 repairs: Rendered 七十二變 as a folklore transformation reference with a literal-CN tooltip; kept `輸得不冤` in direct inner monologue without a nested tooltip, as required by the monologue format; preserved Ron's hypothetical reasoning about bloodline modification and advancement. No source typo or S2T repairs were needed. No new characters, locations, factions, spells, ranks, or recurring terms introduced.
+- Chapter 131 repairs: Rendered `碾壓`, `將自己的小命寄託在別人手上`, `並肩作戰`, and `外柔內剛` with literal-CN tooltips. No source repairs, new characters, sex reveals, or recurring terms.
+- Chapter 132 repairs: interpreted `照在其中` as `罩在其中` (Mrs. Nina's cloak covered her); rendered `師娘` with a literal-CN tooltip; interpreted `不管矜持` as setting modesty aside, and `表現也沒找到哪裡去` as not faring much better. No new characters, sex reveals, or recurring terms.
+
+- Chapter 133 repairs: corrected 一次細密 to 一層細密 (a fine, scale-like layer); removed the duplicate 這這種; read 那邊普通長劍 as 那柄普通長劍; interpreted 超凡層面的代價 as a transcendent-level cost, rendered 用膝蓋想想也知道 as an obviousness idiom with a tooltip, and rendered cultivation-novel 煉化 as a tentative refinement metaphor. No new characters, sex reveals, locations, factions, or recurring terms.
+
+- Chapter 134 repairs: rendered 上綱上線 with literal-CN idiom tooltips; used established Jochi, Head Instructor Arnold, Captain Monte, Bloodfire Squad, Sword Stance, Unified Force, Territory Code, and Clairvoyance terminology. No source typo repairs or sex reveals. Added recurring concept 新秩序 (*New Order*), Ron's emerging ideal of an order whose authority belongs to the system rather than individuals.
+
+- Chapter 135 repairs: translated the author's short leave notice faithfully; no additional content inferred and no new glossary entries.
+- Chapter 136 repairs: corrected `生靈教` to `聖靈教` (Holy Spirit Cult) and `阿納塔西` to `阿塔納西` (Athanasi); rendered `炮灰`, `灰溜溜地回去`, and `諱莫如深` with literal-CN tooltips. No new characters, factions, locations, or recurring terms.
+- Chapter 137 repairs: corrected `阿納塔西` to `阿塔納西` (Athanasi), `差距到` to `察覺到` (noticed), `隨機` to `隨即`, and `還沒得伊奧內爾得意幾秒` to `還沒等伊奧內爾得意幾秒`; translated the restrained creatures and surviving breeding facility from context. Added the unidentified male voice in the shadow and the Transcendent Creature Breeding Chamber; added literal-CN tooltips for `不告而別`, `大張旗鼓`, `掐滅心裡的心思`, and `死磕`. No other sex reveals.
+- Chapter 138 repairs: rendered `拍馬也趕不上` and `一力降十會` with idiom tooltips; kept all character references and progression metrics consistent. Interpreted `不準確繼續清剿` as `不準繼續清剿` (*stop clearing out the cultists*). No new glossary entries.
+- Chapter 139 repairs: interpreted source phrase 上面還有準信 as 上面還沒準信 (no definite word yet); rendered 從他以後 as 從那以後 (from then on). Added 微動感知 (Micro-Movement Perception), 靜止感知 (Stillness Perception), and 運動感知 (Motion Perception), Ron's recurring perception-based training modes. No new characters or sex reveals.
+
+- Chapter 140 repairs: interpreted 甚至必須要以來本體視角 from context as routine pattern analysis that does not require the true body's perspective; rendered the stated 89% and 95% Attribute Panel readings using established metrics. Added 秩序秘紋 (*Order Patterns*), the pattern system Ron compares with Pollution Patterns. No new characters or sex reveals.
+- Chapter 141 repairs: corrected `方面` to `方便` (*convenient/easy to continue researching*), interpreted `慢慢的成就感` as `滿滿的成就感` (*a full sense of accomplishment*), and reconstructed `輕便的數值` as `輕便的樹枝` (*a light branch*). Rendered `跨緯度` as cross-dimensional, and added idiom/slang tooltips for `加點強化`, `小金手指`, `依依不捨`, `舉重若輕`, `一力降十會`, `愛不釋手`, and `黑科技`. Added `屬性介面視覺化` (*Attribute Panel Visualization*), `幻光` (*Illusory Light*), `減輕重量` (*Weight Reduction*), and `高頻震盪` (*High-Frequency Vibration*). No new characters or sex reveals.
+
+```yaml
+Character Name: Uncle Sam
+Chinese Name: 山姆大叔
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Uncle Sam (山姆大叔)
+Sect & Role: Resident of Town of Sis (Kingdom of Helius)
+Aliases & Forms of Address: 
+  - Called "Uncle Sam" (山姆大叔) by Ron
+Relationships: Familiar local resident whom Ron greets at the Radiant Church.
+Speech Style & Personality: Not yet established.
+```
+- Chapter 142 repairs: corrected `卓卓光輝` to `濯濯光輝` in the Radiant Maxim opening, repaired `必由原因` to `必有原因` (*there has to be a reason*), and rendered the unusual solar halo as a potentially supernatural phenomenon. Added Uncle Sam (`山姆大叔`, male; `大叔` confirms he/him).
+- Chapter 143 repairs: retained the established terms *Eternal Ice*, *Fire-Kindling Potions*, *Mid-Rank Knight*, and *Inheritance Chamber*. No source typo repairs, new glossary entries, or sex reveals.
+```yaml
+Character Name: Theodore
+Chinese Name: 西奧多
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Bishop of the Radiant Church in Sis Territory
+Sect & Role: Newly appointed Bishop of the Radiant Church in Sis Territory; resident of the eastern part of Town of Sis
+Aliases & Forms of Address: 
+  - Called "Theodore" (西奧多)
+Relationships: A devout follower of the Radiant Maxim whose family home was damaged during the cultists' invasion; received the power of the Holy Light during a communal recitation.
+Speech Style & Personality: Not yet established.
+```
+
+| 聖光之力 | Holy Light | Supernatural power granted to Theodore during a communal recitation of the Radiant Maxim; the Lord of Sis confirmed Theodore's status as one blessed by the Lord of Radiance. |
+- Chapter 144 repairs: rendered `訊息` as news/word in context; translated the morning and evening halos as anomalies only Ron could perceive; preserved the noon Holy Light event as reported by witnesses. Added Theodore (`西奧多`, male; the raw uses `他` when referring to him) and `聖光之力` (*Holy Light*).
+- Chapter 145 repairs: interpreted 更對還是仍有秘紋自行演化 as the patterns continuing to evolve on their own; rendered 削去頂上三花 as a cultivation-fiction trope with a literal-CN tooltip. Added 身體穩固程度 (Body Stability), Ron's hypothesized parameter for pattern joining, and 紋路結合鍵 (Pattern Bond), his tentative name for a connection between Transcendent and Body Patterns. No new characters or sex reveals.
+- Chapter 146 repairs: interpreted `體能生命能量` as `體內生命能量` (Life Energy inside the body), and rendered the pool water as transmitting the Eternal Ice rhythm into each recipient perception. Retained established terms Body Stability, Pattern Bond, Holy Light, and Inheritance Chamber. No new glossary entries, characters, or sex reveals.
+
+- Chapter 147 repairs: rendered 胡吃海塞 with an idiom tooltip and clarified the cultivation metaphor 逆練功法 as practicing a technique in reverse. Retained established Pattern Bond, Body Patterns, Transcendent Patterns, and Unified Body Force Progress terms. No new glossary entries or sex reveals.
+- Chapter 148 repairs: interpreted 等為這一天早就做了足夠的準備 as having prepared for this day for a long time; corrected 併 to 並 in the phrase about the true body recording the sensation; rendered 資訊大爆炸 as an information explosion. Used established Life Seed, Life Energy, Unified Body Force Progress, Pattern Program, and Transcendent Power terminology. No new glossary entries, characters, or sex reveals.
+- Chapter 149 repairs: interpreted `就比說` as `就比如說` (for example), `很想他` as `很像他` (much like it), and `完成由自身表意識掌控` as `完全由自身表意識掌控` (entirely controlled by the conscious mind); translated `牛馬人` as wage slaves with a slang tooltip, added a tooltip for the human-mecha analogy, and rendered `船到橋頭自然直` with an idiom tooltip. Added `智慧輔助系統` (*Intelligent Assistance System*), Ron's analogy for the Life Seed. No new characters or sex reveals.
+- Chapter 150 repairs: interpreted 也就說 as 也就是說 (*in other words*), 想羅恩招招手 as 向羅恩招招手 (*beckoned Ron over*), and 我就在打磨一陣 as 我再打磨一陣 (*if only I had polished it longer*). Added idiom tooltips for `遊刃有餘`, `技窮`, and `碾壓`. Added Force Stacking (勁力疊加之法), an application of unified bodily force. No new characters or sex reveals.

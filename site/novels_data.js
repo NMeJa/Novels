@@ -1,5 +1,5 @@
 window.NOVELS_LIBRARY_DATA = {
-  "generatedAt": "2026-12-25T18:39:38",
+  "generatedAt": "2026-12-25T23:32:44",
   "novels": [
     {
       "slug": "the-path-to-ascension-begins-with-the-exam",
@@ -38,10 +38,10 @@ window.NOVELS_LIBRARY_DATA = {
         "Cautious MC"
       ],
       "synopsis": "Three thousand years after a great cataclysm shattered wizarding civilization, humanity rises anew amid lingering outer threats, internal strife, and deadly supernatural pollution. Web novel writer Ron unexpectedly transmigrates as a pure white sphere of light into a frontier town of the Kingdom of Helius—where ancient paths of transcendence are severed, and dissecting the runes of pollution is the only way to forge a new path.",
-      "translatedCount": 91,
+      "translatedCount": 151,
       "totalCount": 346,
-      "totalWords": 119936,
-      "glossaryCount": 236,
+      "totalWords": 190963,
+      "glossaryCount": 306,
       "allowLegacyMigration": false,
       "initialProgress": {
         "last_read_code": "000",
