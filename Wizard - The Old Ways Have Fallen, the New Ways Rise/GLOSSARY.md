@@ -256,7 +256,7 @@ Titles / Epithets: Instructor Morris (莫里斯教官)
 Sect & Role: Instructor of the Territory Guard (Sis Territory); High-Rank Knight (secretly advanced from Mid-Rank Formal Knight during the Gnarlwood Forest battle in Ch. 64–66); dedicated instructor assigned to the Bloodfire Squad for their three-month training
 Aliases & Forms of Address: 
   - Addressed as "Instructor Morris" (莫里斯教官) by Ron and the squad
-Relationships: Assigned to drill the Bloodfire Squad (Ron, Justin, Kale, Dimi, and Pat) for three months before they formally join the Territory Guard and begin garrison duty.
+Relationships: Assigned to drill the Bloodfire Squad (Ron, Justin, Kale, Dimi, and Pat) for three months before they formally join the Territory Guard and begin garrison duty. Has a young daughter (mentioned in Ch. 83; jokes that he had hoped to matchmake her with Ron in a few years).
 Speech Style & Personality: Switches abruptly between easygoing smiles and dead-serious military discipline; blunt, practical, and willing to reward recruits who finish ahead of schedule with a trip outside Sis Territory's borders.
 ```
 
@@ -507,6 +507,58 @@ Relationships: One of the apprentice squad captains/representatives summoned to 
 Speech Style & Personality: Eager and impulsive; immediately reads and recites the Royal Edict's maxim without waiting for Ron.
 ```
 
+```yaml
+Character Name: Mata
+Chinese Name: 瑪塔
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Soldier of the Territory Guard (Sis Territory)
+Aliases & Forms of Address: 
+  - Called "Mata" (瑪塔) by fellow searchers and Jason
+Relationships: Found unconscious beneath rubble with deeply caved-in chest armor during the Ch. 87 aftermath search; rescued by Captain Bulin and evacuated toward Clock Tower Square.
+Speech Style & Personality: Unconscious throughout Ch. 87; not yet heard speaking.
+```
+
+```yaml
+Character Name: Bulin
+Chinese Name: 布林
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Captain (隊長)
+Sect & Role: Captain in the Territory Guard (Sis Territory)
+Aliases & Forms of Address: 
+  - Addressed/referred to as "Captain Bulin" (布林隊長) by fellow searchers
+Relationships: Wields a black longsword Transcendent Weapon resembling Morris's; slices open Mata's deformed breastplate during the Ch. 87 search, which leaves him nearly collapsed from exhaustion.
+Speech Style & Personality: Pragmatic and dutiful; immediately instructs others to carry Mata back carefully and asks for food to recover after wielding his Transcendent Weapon.
+```
+
+```yaml
+Character Name: Gerard
+Chinese Name: 傑拉爾
+English Name (optional): 
+Sex: Unspecified
+Titles / Epithets: 
+Sect & Role: Soldier of the Territory Guard (Sis Territory)
+Aliases & Forms of Address: 
+  - Called "Gerard" (傑拉爾) by Jason
+Relationships: Found unconscious beneath a heavy wooden beam during the Ch. 88 aftermath search by Ron using his direct sight of Pollution Patterns; alive though in worse shape than an ordinary mortal.
+Speech Style & Personality: Unconscious throughout Ch. 88; not yet heard speaking.
+```
+
+```yaml
+Character Name: Andre
+Chinese Name: 安德烈
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Captain (隊長)
+Sect & Role: Squad captain in the Territory Guard (Sis Territory); Formal Knight
+Aliases & Forms of Address: 
+  - Addressed as "Captain Andre" (安德烈隊長) by Ron
+Relationships: Jason's squad captain. Arrives during the Ch. 89 aftermath search; grateful to Ron for guiding his squad to eight surviving critically wounded soldiers and promises to request territory rewards on Ron's behalf.
+Speech Style & Personality: Grateful, direct, and encouraging toward promising juniors.
+```
+
 ---
 
 ## 2. Locations & Factions (地點與勢力)
@@ -556,7 +608,7 @@ Location Name: Territory Guard
 Location Chinese Name: 領地衛隊
 Location English Name (optional): 
 Type: Armed Force / Faction
-Notes: Armed defensive force of Sis Territory wielding transcendent power. Protects the settlement against Evil Spirits and the annual midsummer Aberrant Beast Invasion.
+Notes: Armed defensive force of Sis Territory wielding transcendent power; fields a little over two hundred Formal Knights (Ch. 83). Protects the settlement against Evil Spirits and the annual midsummer Aberrant Beast Invasion.
 ```
 
 ```yaml
@@ -676,7 +728,7 @@ Location Name: Empire of Oz
 Location Chinese Name: 奧茲帝國
 Location English Name (optional): 
 Type: Empire / Realm
-Notes: Distant empire where Bishop Ionel and Nasar enjoyed comfortable positions before setting out on the Church of World Salvation's Morning Star mission to the eastern border of the Kingdom of Helius.
+Notes: Distant empire northwest of the Kingdom of Helius (continent's strongest nation, with Helius second) where Bishop Ionel and Nasar enjoyed comfortable positions before setting out on the Church of World Salvation's Morning Star mission to the eastern border of the Kingdom of Helius.
 ```
 
 ```yaml
@@ -684,7 +736,7 @@ Location Name: Church of World Salvation
 Location Chinese Name: 救世教
 Location English Name (optional): 
 Type: Religious Organization / Cult
-Notes: Religious faction (also called `救世教會` and `救世會` in Ch. 71) worshipping the God of Redemption, divided into two internal orders/sequences—Priests (`祭司`) and Knights (`騎士`). Maintains footholds across multiple nations, enabling Ionel's expedition to travel over five thousand kilometers to Sis Territory's southern frontier. Its strict doctrine (`必彰顯救贖正道`) forbids members from disguising their identities. By Ch. 60, Ionel's remaining expedition consists of himself plus seven knights (two High-Rank Knights and five Mid-Rank Knights).
+Notes: Religious faction (also called `救世教會` and `救世會` in Ch. 71/84) worshipping the God of Redemption, divided into two internal orders/sequences—Priests (`祭司`) and Knights (`騎士`). Absolute mortal enemy of the Kingdom of Helius (no compromise; executed on sight). Maintains footholds across multiple nations, enabling Ionel's expedition to travel over five thousand kilometers to Sis Territory's southern frontier. Its strict doctrine (`必彰顯救贖正道`) forbids members from disguising their identities. By Ch. 60, Ionel's remaining expedition consists of himself plus seven knights (two High-Rank Knights and five Mid-Rank Knights).
 ```
 
 ```yaml
@@ -807,7 +859,7 @@ Notes: Cultist knightly order mentioned alongside the Holy Spirit Cult by one of
 | 混亂之源 | Source of Chaos | Supernatural threats such as Evil Spirits and Aberrant Beasts that emit chaos capable of mutating ordinary humans on contact. |
 | 秩序之勢 | Aura of Order | Collective protective momentum formed through coordinated drills and strict adherence to laws and formations. |
 | 練法 | Conditioning Method | Practical training technique paired with a breathing method (e.g., *Frost Swordsmanship* paired with the *Frost Breathing Method*). |
-| 劍勢 | Sword Stance | Poised posture just before a strike launches in *Frost Swordsmanship*, when the body's tissues are fully linked and primed for motion; there are twelve stances in total (First: right arm, right leg, waist — straight thrust; Second: both arms, both legs, torso — rear backswing; Fourth: right arm, left leg, torso). |
+| 劍勢 | Sword Stance | Poised posture just before a strike launches in *Frost Swordsmanship*, when the body's tissues are fully linked and primed for motion; there are twelve stances in total (First: right arm, right leg, waist — straight thrust; Second: both arms, both legs, torso — rear backswing; Fourth: right arm, left leg, torso; Fifth: Ron's regular training stance; Ninth: already approaches Formal Knight-level unified force, though in practice the First and Second stances alone suffice to reach Formal Knight). |
 | 騎士小隊 | Knight Squad | Small combat unit of the Territory Guard, typically five to ten knights configured around a Battle Formation. |
 | 原始煉體狀態 | Primitive Body-Refining State | The most basic body-refining state known in Sis Territory (also called `原始法門` / primitive method), triggered by overloading the whole body past its limits so Life Energy actively joins vital functions. |
 | 藏火法 | Fire-Concealing Method | Important Territory Guard technique letting an apprentice perform *Frost Breathing* up to five times in a row on a single *Fire-Kindling Potion* while suppressing Life Energy generation so it gradually recovers over roughly half a month; Ron deduces it sustains multiple identical physical states simultaneously, bounded by the potion's finite 'heat' vs. each breath's 'chill'. |
@@ -902,6 +954,9 @@ Notes: Cultist knightly order mentioned alongside the Holy Spirit Cult by one of
 | 正神 | True God | Orthodox/legitimate deity recognized by a kingdom (e.g., the Lord of Radiance), as opposed to false gods or cult deities. |
 | 神聖箴言 | Sacred Maxim | Sacred precept/words of the Lord of Radiance (also called `光輝箴言` / *Radiant Maxim*); reciting them wards off and dissolves chaos. Opens with "Resplendent radiance, guard life and shield the spirit..." (`濯濯光輝，保命護靈……`). |
 | 光輝箴言 | Radiant Maxim | Alternate name for the Sacred Maxim (`神聖箴言`) of the Lord of Radiance. Temporary effect requiring repeated chanting; collective chanting also shields bystanders from mental pressure. |
+| 秩序儀式 | Order Ritual | Territory-wide ritual blanketing Sis Territory that sustains the bedridden Lord of Sis's life. Damage to the western roads and houses by the Church of World Salvation created a breach in the ritual (Ch. 81). |
+| 邪神祭司 | Evil-God Priest | Sis Territory's designation for cult priests such as Bishop Ionel of the Church of World Salvation; viewed by Morris as the single greatest remaining threat after the Ch. 82–83 raid. |
+| 學者發瘋事件 | Mad Scholar Incidents | Recurring continent-wide phenomenon in which anyone probing the unknown—even under strict precautions—can suddenly go mad; deeper investigations point to the act of research, thought, or crossing a knowledge threshold itself. |
 
 ---
 
@@ -987,3 +1042,13 @@ Notes: Cultist knightly order mentioned alongside the Holy Spirit Cult by one of
 - Chapter 78 repairs: `黎明瞭` (2×) → `黎明了` (automated S2T artifact, *dawn broke*); `這一齣` → `這一出` (automated S2T homograph bug `出` → `齣`, *a twist like this*); `支援` → `支持` (automated S2T artifact, *backed/supported*); `做這時` → `做這事` (typo `時` → `事`, *moving at once*); `在執行` → `再執行` (homophone typo `在` → `再`, *act while relaying*); `中階騎士` → harmonized to `Mid-Rank Knight` (`中級騎士`); `侷限性` → `局限性` (TW variant, *limits*); `機率` → `概率` (automated S2T artifact, *odds*); `準備事物` → `準備食物` (typo `事` → `食`, *prepare food*); `阿納塔西` (2×, lines 99 and 101) → `阿塔納西` (*Athanasi*, recurring typo); harmonized `救世會` to `Church of World Salvation`; Qidian plea tag `【求推薦、求追讀】` stripped from heading. No new named characters, locations, factions, spells, or ranks introduced. Meredi, Laurie, Charles, and Sivara did not appear and remain unspecified.
 - Chapter 79 repairs: `明白髮生了什麼` → `明白發生了什麼` (automated S2T homograph bug `发` → `髮`, *knew what had happened*); `大聲喝到` → `大聲喝道` (homophone typo `到` → `道`, *shouted*); `安排事物` → `安排食物` (typo `事` → `食`, *arranged food*, echoing Ch. 78); `彙報` → `匯報` (TW variant, *report*); `唸誦` → `念誦` (TW variant, *recite*). Added character `Severn` (`塞汶`, male — previously unnamed castle steward in Ch. 78) and terms `王國敕令` (*Royal Edict*), `光輝之主` (*Lord of Radiance*), `正神` (*True God*), and `神聖箴言` (*Sacred Maxim*). Updated `Laurie` (`勞瑞`) to Male (`he/him`, confirmed by `但他很快就想通了...於是他立刻將這個辦法通知了出去` in raw Ch. 79 L83). Meredi, Charles, and Sivara did not appear and remain unspecified.
 - Chapter 80 repairs: `瞭解` → `了解` (TW variant); `牴觸` → `抵觸` (TW variant, *aversion*); `是有誰` → `是由誰` (homophone typo, *who decides*); `唸誦` / `唸道` / `唸完` / `唸了` / `唸叨` → `念誦` / `念道` / `念完` / `念了` / `念叨` (TW variant, *recite/mutter*); `許可權` → `權限` (Taiwan S2T artifact, *authority*); `複雜檢查` → `負責檢查` (typo `複雜` → `負責`, *responsible for checking*); `給予瞭解答` → `給予了解答` (automated S2T homograph bug `了` → `瞭`, *answered*); Qidian plea tag `【求推薦、求追讀】` stripped from heading. Added character `Dennis` (`丹尼斯`, sex unspecified) and term `光輝箴言` (*Radiant Maxim*); updated `王國敕令`, `光輝之主`, and `神聖箴言` entries. Meredi, Charles, and Sivara did not appear and remain unspecified.
+- Chapter 81 repairs: `自習檢視` → `仔細查看` (typo `自習` → `仔細` + S2T artifact `檢視` → `查看`, *carefully inspect*); `唸誦` (2×) → `念誦` (TW variant, *recite*); `附近沒有處在黑暗中的房間外` → `附近沒人、處在黑暗中的房間外` (typo `沒有` → `沒人`, *a darkened room with no one else nearby*); `過幾年就有能長出一茬` → `過幾年就能長出一茬` (extra `有`, *another crop grows back in a few years*); `道路和彷彿` → `道路和房屋` (typo `彷彿` → `房屋`, *roads and houses*, corroborated by Ch. 82's order for townsfolk to rebuild homes); `訊息` → `消息` (automated S2T artifact, *word/news*); `中階騎士` → harmonized to `Mid-Rank Knight` (`中級騎士`); `福斯領主` → `西斯領主` (verified author slip in final line for *Lord of Sis*, NOT a separate *Lord Foss*—`福斯` is his second son Young Master Foss fighting outside, also referenced in Ch. 90 `福斯的關注`); harmonized `救世會` (3×) to `Church of World Salvation`. Added term `秩序儀式` (*Order Ritual*). Meredi, Charles, Sivara, and Dennis did not appear and remain unspecified.
+- Chapter 82 repairs: `意識到到東邊` → `意識到東邊` (duplicated `到`); `訊息` (5×) → `消息` (automated S2T artifact, *news/word*); `迴盪` → `回蕩` (TW variant, *echoed*); `儘快` → `盡快` (TW variant, *as quickly as possible*); `更多隻是` → `更多只是` (S2T artifact `隻` → `只`); `瑪麗大嬸` (2×) / `瑪麗嬸嬸` → harmonized to `Aunt Mary`; `放下吧` → `放心吧` (typo, *don't worry*); `檢視` → `查看` (automated S2T artifact, *check out*); `計程車兵` (3×) → `的士兵` (classic `69shuba.tw` `計程車` splitting `的士` bug for *soldier(s)*); stray ASCII colon in `又問:`. No new named characters, locations, factions, spells, or ranks introduced. Dennis appeared with no gender cues; Meredi, Charles, and Sivara did not appear; all four remain unspecified.
+- Chapter 83 repairs: `訊息` (2×, title + body) → `消息` (automated S2T artifact, *news/word*); `沒有受傷計程車兵` → `沒有受傷的士兵` (classic `69shuba.tw` `計程車` splitting `的士` bug for *uninjured soldiers*); `只將目光聚集活著的人身上` → missing `在` (*kept his gaze fixed on the living*); `但在訓練走了一圈後` → `訓練場` (missing `場`, *after circling the training ground*); `正向找人詢問一下` → `正想找人詢問一下` (homophone typo `向` → `想`); `在及時擊殺` → `再及時擊殺` (homophone typo `在` → `再`); `就是再想` → `就是在想` (homophone typo `再` → `在`); `中階` → harmonized to `Mid-Rank Knights` (`中級騎士`); `瞭解` → `了解` (TW variant). No new named characters, locations, factions, spells, or ranks introduced; updated `Morris` (has a young daughter) and `Territory Guard` (a little over two hundred Formal Knights). Meredi, Charles, Sivara, and Dennis did not appear and remain unspecified.
+- Chapter 84 repairs: `瞭解` (2×) → `了解` (TW variant); `對地方的熟悉程度` → `對敵方的熟悉程度` (homophone typo `地方` → `敵方`, *familiarity with the enemy*); `想像` → `想象` (TW variant); `拉昇` → `拉升` (TW variant, *spiked to a peak*); `莫名啟蒙` → `莫名其妙` (typo, *inexplicably*); `資訊` → `信息` (automated S2T artifact, *information*); `聯絡起來` → `聯繫起來` (TW S2T artifact, *connect/link*); `訊息` → `消息` (automated S2T artifact, *news/information*); `對於光輝之主名號` → missing `的` (*the Lord of Radiance's name*); harmonized `救世會` (3×) to `Church of World Salvation`. Added term `邪神祭司` (*Evil-God Priest*); updated `Empire of Oz` (northwest of Helius; continent's strongest nation) and `Church of World Salvation` (absolute mortal enemy of Helius). No new named characters or locations introduced. Meredi, Charles, Sivara, and Dennis did not appear and remain unspecified.
+- Chapter 85 repairs: `資訊` (2×) → `信息` (automated S2T artifact, *information/details*); `訊息` → `消息` (automated S2T artifact, *news/word*); `那就能能夠` → `那就能夠` (duplicated `能夠`); `侷限` → `局限` (TW variant); `瞭然` → `了然` (TW variant). No new named characters, locations, factions, spells, or ranks introduced; updated `劍勢` (*Sword Stance*) entry with Fifth and Ninth Sword Stance notes. Meredi, Charles, Sivara, and Dennis did not appear and remain unspecified.
+- Chapter 86 repairs: `蹦飛` → `崩飛` (homophone typo, *stone chips flying off*); `當前，這是在滿足` → `當然，這是在滿足` (typo `當前` → `當然`, *of course*); `這話一齣` → `這話一出` (automated S2T homograph bug `出` → `齣`, *at those words*); `想像` → `想象` (TW variant); `儘量` → `盡量` (TW variant); `搞得鬼` → `搞的鬼` (typo `得` → `的`, *behind it*); `懷疑過是可能是` → `懷疑過可能是` (redundant `是`); `不僅僅研究` → `不僅僅是研究` (missing `是`); `初階騎士` / `中階騎士` (3×) → harmonized to `Junior Knight` (`初級騎士`) / `Mid-Rank Knight` (`中級騎士`). Added term `學者發瘋事件` (*Mad Scholar Incidents*). No new named characters or locations introduced (unnamed Sis Territory blacksmith referenced). Meredi, Charles, Sivara, and Dennis did not appear and remain unspecified.
+- Chapter 87 repairs: `大機率` → `大概率` (automated S2T artifact, *almost certainly*); `瑪麗大嬸` → harmonized to `Aunt Mary` (`瑪麗嬸嬸`); Simplified leak `相比于` → `相比於` (*compared to*); `喊叫聲出` → `喊叫聲處` (homophone typo `出` → `處`, *the spot where the shout came from*); `感到的時候` → `趕到的時候` (homophone typo `感` → `趕`, *by the time he arrived*); `已經為了四五個人` → `已經圍了四五個人` (homophone typo `為` → `圍`, *four or five men had already crowded around*); `被終於開啟` → `終於被打開` (word-order slip + S2T artifact `開啟` → `打開`, *was finally cut open*); `翻到的可能` → `翻倒的可能` (homophone typo `到` → `倒`, *chance of tipping over*). Added characters `Mata` (`瑪塔`, male) and `Bulin` (`布林`, male). Meredi, Charles, Sivara, and Dennis did not appear and remain unspecified.
+- Chapter 88 repairs: `大機率` → `大概率` (automated S2T artifact, *almost certainly*); `地球上` / `地球宇宙` (3×, author slip echoing Ch. 23, 50, 52) → harmonized to `Blue Star`; `區域性` → `局部` (automated S2T conversion artifact, *localized*); `也不是隻有人體` → `也不是只有人體` (S2T artifact `隻` → `只`); `藉助` → `借助` (TW variant); `腦海中突然出了導師的這句話` → missing verb `浮現` (*surfaced abruptly in his mind*); `儘快` → `盡快` (TW variant); `汙染秘紋的在這片區域` → extra `的`; `被木梁壓在下面計程車兵` → `被木梁壓在下面的士兵` (classic `69shuba.tw` `計程車` splitting `的士` bug for *the soldier pinned beneath a wooden beam*); `廢墟里面` → `廢墟裡面` (Simplified leak); `訊號` (2×) → `信號` (automated S2T artifact, *signal*); `楞了一下` → `愣了一下` (*blinked*). Added character `Gerard` (`傑拉爾`, sex unspecified). Meredi, Charles, Sivara, and Dennis did not appear and remain unspecified.
+- Chapter 89 repairs: `儘快` → `盡快` (TW variant, *as soon as possible*); `在地球上的時候` → harmonized to `Blue Star` (author slip); `在這麼個操蛋的時間` → `世界` (IME `sj` typo echoing Ch. 28, *in a world this wretched*); `瞭解` (2×) → `了解` (TW variant); `瑪麗大嬸` (3×) → harmonized to `Aunt Mary` (`瑪麗嬸嬸`); `第一次進入訓練時` → `第一次進入訓練場時` (missing `場`, echoing Ch. 83, *the first time he had entered the training ground*). Added character `Andre` (`安德烈`, male — Jason's squad captain, confirmed by `他小隊` in raw L17). Gerard, Meredi, Charles, Sivara, and Dennis did not appear and remain unspecified.
+- Chapter 90 repairs: `走羅恩面前` → `走到羅恩面前` (missing `到`, *stepped up to Ron*); `應下了調整` → `應下了挑戰` (homophone typo, *accepted the challenge*); `地球上` / `地球` (2×, author slip echoing Ch. 23, 50, 52, 88, 89) → harmonized to `Blue Star`; `無論往那個方向` → `哪個方向` (typo, *in any direction*); `隨意新增` → `添加` (TW S2T artifact, *add extra seasonings*); `彙報` → `匯報` (TW variant, *report*); `訊息` (2×) → `消息` (automated S2T artifact, *news/word*); `是福斯少爺` → missing comma (`是，福斯少爺`); `瞭解` → `了解` (TW variant); `靠著椅背上` → `靠在椅背上` (grammar slip, *leaning back against his chair*); `紋案` → `紋樣` / *decorative motifs*; `儘快` → `盡快` (TW variant, *as soon as possible*); Qidian plea tag `【求推薦、求追讀】` stripped from heading. No new named characters, locations, factions, spells, or ranks introduced. Gerard, Meredi, Charles, Sivara, and Dennis did not appear and remain unspecified.

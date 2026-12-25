@@ -83,3 +83,13 @@
 | [078_Chapter_078.md](078_Chapter_078.md) | Chapter 78: Fire and Water, and Blending In with the Dust (水火不容、和光同塵) |
 | [079_Chapter_079.md](079_Chapter_079.md) | Chapter 79: Royal Edict and the Lord of Radiance (王國敕令、光輝之主) |
 | [080_Chapter_080.md](080_Chapter_080.md) | Chapter 80: The Lord's Mystery and the Maxim's Effect (領主謎團、箴言效果) |
+| [081_Chapter_081.md](081_Chapter_081.md) | Chapter 81: Conversation in the Dark and Sealed in Ice (黑暗中的對話、冰封) |
+| [082_Chapter_082.md](082_Chapter_082.md) | Chapter 82: Danger Cleared and the Brutal Aftermath (解除危險、慘烈戰況) |
+| [083_Chapter_083.md](083_Chapter_083.md) | Chapter 83: Seeking News and an Incomplete Victory (打聽訊息、未竟全功) |
+| [084_Chapter_084.md](084_Chapter_084.md) | Chapter 84: The Evil-God Priest—Was He After Me? (邪神祭司，衝我來的？) |
+| [085_Chapter_085.md](085_Chapter_085.md) | Chapter 85: Subconscious Shackles and a Single Sentence of True Transmission (潛意識桎梏、真傳一句話) |
+| [086_Chapter_086.md](086_Chapter_086.md) | Chapter 86: The World's Malice and the Curse of Knowledge (世界的惡意、知識的詛咒) |
+| [087_Chapter_087.md](087_Chapter_087.md) | Chapter 87: Finding Jason and Searching for the Wounded (找到傑森、搜尋傷員) |
+| [088_Chapter_088.md](088_Chapter_088.md) | Chapter 88: Tracking by Arcane Patterns and Remaking Heaven and Earth (秘紋尋蹤、改天換地) |
+| [089_Chapter_089.md](089_Chapter_089.md) | Chapter 89: Rewards and Sparring (獎勵、切磋) |
+| [090_Chapter_090.md](090_Chapter_090.md) | Chapter 90: Tai Chi Pushing Hands and Foss's Attention (太極推手、福斯的關注) |
