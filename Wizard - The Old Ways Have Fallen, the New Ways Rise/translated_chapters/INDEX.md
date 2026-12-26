@@ -158,3 +158,53 @@
 | [149_Chapter_149.md](149_Chapter_149.md) | Chapter 149: Intelligent Assistance System, Considering the Road Ahead (智慧輔助系統、考慮出路) |
 
 | [150_Chapter_150.md](150_Chapter_150.md) | Chapter 150: A Contest of Strength, a Rout (較量、碾壓) |
+| [151_Chapter_151.md](151_Chapter_151.md) | Chapter 151: Strategic Swordplay, a Victory for Geometry and Mechanics (奕劍術、幾何力學的勝利) |
+| [152_Chapter_152.md](152_Chapter_152.md) | Chapter 152: Holy Light Appointment Secured, a Patrol Discovery (聖光預約成功、巡邏發現) |
+| [153_Chapter_153.md](153_Chapter_153.md) | Chapter 153: The Round Shadow, an Extreme-Cold Transcendent Creature (圓球黑影、極寒超凡生物) |
+| [154_Chapter_154.md](154_Chapter_154.md) | Chapter 154: Ron's Guess, Questioning Monte (羅恩的猜想、詢問蒙特) |
+| [155_Chapter_155.md](155_Chapter_155.md) | Chapter 155: Taken Seriously, Another Secret Art Inheritance (重視、再受秘法傳承) |
+| [156_Chapter_156.md](156_Chapter_156.md) | Chapter 156: Secret Art Enhancement, Active Skill (秘法強化、主動技能) |
+| [157_Chapter_157.md](157_Chapter_157.md) | Chapter 157: Turned Back, Finally Meeting Theodore (堵回去、終見西奧多) |
+| [158_Chapter_158.md](158_Chapter_158.md) | Chapter 158: Startling Words and the Nature of the Holy Light (語出驚人、聖光本質) |
+| [159_Chapter_159.md](159_Chapter_159.md) | Chapter 159: Theodore's Invitation and a Polite Refusal (西奧多的邀請、婉拒) |
+| [160_Chapter_160.md](160_Chapter_160.md) | Chapter 160: An Anomaly in the Inheritance Ice Crystal Box (傳承冰晶木匣異樣) |
+| [161_Chapter_161.md](161_Chapter_161.md) | Chapter 161: Blue-and-White Mist, and Thank Goodness for a Transcendent Weapon (藍白煙霧、感謝超凡武器) |
+| [162_Chapter_162.md](162_Chapter_162.md) | Chapter 162: Going Head-to-Head, Easing the Extreme Cold (硬剛、緩解極寒) |
+| [163_Chapter_163.md](163_Chapter_163.md) | Chapter 163: Scared Off, Reporting Back (嚇退、彙報) |
+| [164_Chapter_164.md](164_Chapter_164.md) | Chapter 164: An Ice-Crystal Trap, a New Understanding of Order (冰晶陷阱、秩序新認識) |
+| [165_Chapter_165.md](165_Chapter_165.md) | Chapter 165: Farewells and the Special Nature of Frost Body Protection (告別、【寒冰護體】的特殊性) |
+| [166_Chapter_166.md](166_Chapter_166.md) | Chapter 166: The Knight Order Council and a Summons from the Princess (騎士團會議、公主召見) |
+| [167_Chapter_167.md](167_Chapter_167.md) | Chapter 167: A Mortal God and a Court Audience (凡世之神、宮廷對答) |
+| [168_Chapter_168.md](168_Chapter_168.md) | Chapter 168: The Eastern Inspection Plan (東巡計劃) |
+| [169_Chapter_169.md](169_Chapter_169.md) | Chapter 169: The Gustala Remnant Organizations (古拉塔斯遺民組織) |
+| [170_Chapter_170.md](170_Chapter_170.md) | Chapter 170: Subconscious Alarm (潛意識警報) |
+| [171_Chapter_171.md](171_Chapter_171.md) | Chapter 171: The Transcendent Creature Strikes Again (再度來襲的超凡生物) |
+| [172_Chapter_172.md](172_Chapter_172.md) | Chapter 172: Frozen Solid and a Ridiculous Guess (身體被冰封、滑稽的猜測) |
+| [173_Chapter_173.md](173_Chapter_173.md) | Chapter 173: Unusual Behavior and Revival (反常、復甦) |
+| [174_Chapter_174.md](174_Chapter_174.md) | Chapter 174: Getting Close and Streaking (親近、果奔) |
+| [175_Chapter_175.md](175_Chapter_175.md) | Chapter 175: Setting It Free and an Encounter (放飛、遭遇) |
+| [176_Chapter_176.md](176_Chapter_176.md) | Chapter 176: Questioning and Seeing It Again (問詢、再見) |
+| [177_Chapter_177.md](177_Chapter_177.md) | Chapter 177: Communication and a New Bloodline (溝通、新血脈) |
+| [178_Chapter_178.md](178_Chapter_178.md) | Chapter 178: First Test of Frost Body Protection and Growing Worry (初試寒冰護體、憂心) |
+| [179_Chapter_179.md](179_Chapter_179.md) | Chapter 179: Symbiotic Mark and a Summoner (共生印記、召喚師) |
+| [180_Chapter_180.md](180_Chapter_180.md) | Chapter 180: Darkvision and the Quasi-Rigid State (黑暗視覺、類剛體狀態) |
+| [181_Chapter_181.md](181_Chapter_181.md) | Chapter 181: June Arrives, and the Caravan with It (六月到了、商隊來了) |
+| [182_Chapter_182.md](182_Chapter_182.md) | Chapter 182: The Origins of the Malin Merchant Guild (麥林商會的起源) |
+| [183_Chapter_183.md](183_Chapter_183.md) | Chapter 183: The Advancement's Effect on His True Body (進階對本體的影響) |
+| [184_Chapter_184.md](184_Chapter_184.md) | Chapter 184: Monte's Recommendation, a Win-Win for All (蒙特的推薦、多方共贏) |
+| [185_Chapter_185.md](185_Chapter_185.md) | Chapter 185: A Chance to Sit Out the War, a Legend (免於參戰的可能、傳奇) |
+| [186_Chapter_186.md](186_Chapter_186.md) | Chapter 186: Two Worlds, a Trust (兩個世界、託付) |
+| [187_Chapter_187.md](187_Chapter_187.md) | Chapter 187: The Meaning of Family, an Outsider (家人的意義、外來者) |
+| [188_Chapter_188.md](188_Chapter_188.md) | Chapter 188: The Guildmaster's Confidant, an Informal Meeting (會長親信、非正式會面) |
+| [189_Chapter_189.md](189_Chapter_189.md) | Chapter 189: On the Back Foot, Exempt from Conscription (落入下風、免除徵召) |
+| [190_Chapter_190.md](190_Chapter_190.md) | Chapter 190: A Generous Training Agreement (慷慨的培養協議) |
+| [191_Chapter_191.md](191_Chapter_191.md) | Chapter 191: High-Rank Knights See Through Everything (高階洞察一切) |
+| [192_Chapter_192.md](192_Chapter_192.md) | Chapter 192: Limits of Extrasensory Perception, Different Paths to the Same End (超感侷限、殊途同歸) |
+| [193_Chapter_193.md](193_Chapter_193.md) | Chapter 193: Sacred Contract, Protective Treasure (神聖契約、護身之寶) |
+| [194_Chapter_194.md](194_Chapter_194.md) | Chapter 194: The Same Sword, Raising a Pet (相同的劍、培養寵物) |
+| [195_Chapter_195.md](195_Chapter_195.md) | Chapter 195: Transfer Fee, Notice of a Trial (移籍費、試煉通知) |
+| [196_Chapter_196.md](196_Chapter_196.md) | Chapter 196: Unison Rings, Secret Sword Inheritance (同心指環、秘劍傳承) |
+| [197_Chapter_197.md](197_Chapter_197.md) | Chapter 197: Failed to Penetrate Armor, A Hair as a Sword (未能擊穿裝甲、髮絲為劍) |
+| [198_Chapter_198.md](198_Chapter_198.md) | Chapter 198: A Paradox in the Inheritance, a Trump Card (傳承中的矛盾之感、殺手鐧) |
+| [199_Chapter_199.md](199_Chapter_199.md) | Chapter 199: A Rechargeable Defensive Item, Reporting In (可充能防護道具、彙報) |
+| [200_Chapter_200.md](200_Chapter_200.md) | Chapter 200: An Independent Individual (獨立的個體) |

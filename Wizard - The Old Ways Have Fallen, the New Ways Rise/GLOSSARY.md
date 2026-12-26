@@ -486,7 +486,7 @@ Speech Style & Personality: Warm, encouraging, and eager to gather and relay pra
 Character Name: Monte
 Chinese Name: 蒙特
 English Name (optional): 
-Sex: Unspecified
+Sex: Male (he/him)
 Titles / Epithets: Patrol Captain (巡邏隊隊長)
 Sect & Role: Mid-Rank Knight of the Territory Guard (Sis Territory); captain of the patrol squad assigned to Ron
 Aliases & Forms of Address: 
@@ -683,11 +683,11 @@ Character Name: Abe
 Chinese Name: 阿貝
 English Name (optional): 
 Sex: Male (he/him)
-Titles / Epithets: Patrol Squad Member
-Sect & Role: Member of Monte's squad in the Territory Guard (Sis Territory)
+Titles / Epithets: Patrol Squad Member, Deputy Captain (副隊長)
+Sect & Role: Member of Monte's squad in the Territory Guard (Sis Territory); scout and deputy captain
 Aliases & Forms of Address: 
-  - Called "Abe" (阿貝) by Monte
-Relationships: Patrol squad member who accompanies Monte and Ron into the Garrison Camp in Chapter 111.
+  - Called "Abe" (阿貝) by Monte and Ron
+Relationships: Patrol squad member who accompanies Monte and Ron into the Garrison Camp in Chapter 111. Serves as the squad's deputy captain and key scout thanks to his extraordinary perception (Ch. 199).
 Speech Style & Personality: Casual and boastful about his progress in knight training; dislikes geniuses.
 ```
 ```yaml
@@ -776,6 +776,162 @@ Aliases & Forms of Address:
   - Referred to as "the voice in the shadow" (陰影中的聲音)
 Relationships: In a standoff with Bishop Ionel; knows the Church of World Salvation has little credibility in the Kingdom of Helius.
 Speech Style & Personality: Flippant and threatening; pressures Ionel to leave the ruins or become an enemy.
+```
+
+```yaml
+Character Name: Elfric
+Chinese Name: 埃爾弗裡克
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Quasi-Knight of the Territory Guard (Sis Territory); member of Ron's eastern day-shift patrol squad
+Aliases & Forms of Address: 
+  - Called "Elfric" (埃爾弗裡克) by Ron and squadmates
+Relationships: Fellow Quasi-Knight handpicked by Monte to serve in the under-25 eastern day-shift patrol squad alongside Ron and Walter.
+Speech Style & Personality: Warm, observant, and quick to offer camaraderie and help when noticing a teammate seems weighed down.
+```
+
+```yaml
+Character Name: Walter
+Chinese Name: 沃爾特
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Quasi-Knight of the Territory Guard (Sis Territory); member of Ron's eastern day-shift patrol squad
+Aliases & Forms of Address: 
+  - Called "Walter" (沃爾特) in narration
+Relationships: Fellow Quasi-Knight handpicked by Monte to serve in the under-25 eastern day-shift patrol squad alongside Ron and Elfric.
+Speech Style & Personality: Candid, supportive, and encouraging toward teammates.
+```
+
+```yaml
+Character Name: Aidan
+Chinese Name: 艾丹
+English Name (optional): 
+Sex: Unspecified
+Titles / Epithets: 
+Sect & Role: Knight of the Territory Guard (Sis Territory) riding in Monte's rescue party
+Aliases & Forms of Address: 
+  - Called "Aidan" (艾丹) by Monte
+Relationships: Serves under/alongside Patrol Captain Monte during the extraction of Ron from the wheat field east of town in Ch. 163; tasked with sending word back up that Ron was retrieved and reporting the direction the transcendent creature fled.
+Speech Style & Personality: Not yet heard speaking directly.
+```
+
+```yaml
+Character Name: Osric
+Chinese Name: 奧斯里克
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Chief Knight (首席騎士), First Senator (第一元老)
+Sect & Role: Head of the Knight Order (Senate) in the Kingdom of Helius; staunch expansionist
+Aliases & Forms of Address: 
+  - Referred to as "First Senator Osric" (第一元老奧斯里克) in narration
+Relationships: Often clashes with the royal family over lords' authority, yet consistently allies with the crown on expanding into the former lands of Gustala.
+Speech Style & Personality: Commanding, decisive, and politically astute; rallies the council with formal rhetoric even when outcomes are largely prearranged.
+```
+
+```yaml
+Character Name: Catherine
+Chinese Name: 凱瑟琳
+English Name (optional): 
+Sex: Female (she/her)
+Titles / Epithets: Princess Catherine (凱瑟琳公主), Her Highness Catherine (凱瑟琳殿下)
+Sect & Role: Princess of the Kingdom of Helius; King's representative at the Knight Order's monthly public council
+Aliases & Forms of Address: 
+  - Addressed as "Her Highness Catherine" (凱瑟琳殿下) or "Princess" (公主殿下) by Philip and palace guards
+Relationships: Daughter of King Magnus; followed by Benedict; addresses Great Knight Louis as "Uncle Louis". Extended an olive branch to Philip and the Malin Merchant Guild ahead of the eastward expansion.
+Speech Style & Personality: Poised and enigmatic; withdraws from the Knight Order council early before the spoils-division debate reaches its climax.
+```
+
+```yaml
+Character Name: Philip
+Chinese Name: 菲利普
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Guildmaster Philip (菲利普會長)
+Sect & Role: Guildmaster of the Malin Merchant Guild (麥林商會); middle-aged merchant
+Aliases & Forms of Address: 
+  - Addressed as "Guildmaster Philip" (菲利普會長) by palace guards and Princess Catherine; referred to as "Philip" (菲利普) in narration
+Relationships: Accepted Princess Catherine's olive branch after the Malin Merchant Guild secured a slight head start through its agreement with the Lord of Sis.
+Speech Style & Personality: Cautious, pragmatic, and painfully aware of his lower standing before royalty; easily awed by Princess Catherine's radiant presence, yet keeps sharp business instincts when serious terms are laid out.
+```
+
+```yaml
+Character Name: Benedict
+Chinese Name: 貝內迪克特
+English Name (optional): 
+Sex: Unspecified
+Titles / Epithets: 
+Sect & Role: Follower of Princess Catherine (Kingdom of Helius)
+Aliases & Forms of Address: 
+  - Introduces himself as "Benedict" (貝內迪克特) to Guildmaster Philip
+Relationships: Serves under Princess Catherine; meets Philip outside the great hall to confirm follow-up details.
+Speech Style & Personality: Brief and businesslike.
+```
+
+```yaml
+Character Name: Magnus
+Chinese Name: 馬格努斯
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: King Magnus (馬格努斯國王), His Majesty (陛下)
+Sect & Role: King of the Kingdom of Helius; father of Princess Catherine
+Aliases & Forms of Address: 
+  - Addressed as "Father" (父親) by Princess Catherine and "His Majesty" (陛下) by palace guards
+Relationships: Father of Princess Catherine; feels lingering guilt for steering her into a demanding royal destiny. Protected by Louis, Commander of the Royal Guard.
+Speech Style & Personality: Dignified and sharp with state affairs, yet visibly softened and indulgent—sometimes outmaneuvered—around his daughter.
+```
+
+```yaml
+Character Name: Louis
+Chinese Name: 路易
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Great Knight (大騎士), Commander of the Royal Guard (近衛統領)
+Sect & Role: Great Knight sworn to the royal family of the Kingdom of Helius; Commander of King Magnus's Royal Guard
+Aliases & Forms of Address: 
+  - Addressed as "Uncle Louis" (路易叔叔) by Princess Catherine; referred to as "Louis" (路易) in narration
+Relationships: Loyal protector of King Magnus since his humble beginnings; tasked by Magnus with escorting Princess Catherine on her eastern inspection tour.
+Speech Style & Personality: Not yet seen directly; fiercely loyal, steadfastly keeping the oath sworn before attaining Great Knight rank.
+```
+
+```yaml
+Character Name: Finn
+Chinese Name: 芬恩
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Member of the Malin Merchant Guild (麥林商會); nephew and messenger of Steward Conrad
+Aliases & Forms of Address: 
+  - Introduces himself as "Finn" (芬恩) to Ron; called "brat" (你這小子) by his uncle Conrad
+Relationships: Nephew of Steward Conrad; dispatched to invite Ron to meet Conrad at the East Training Ground in Chapter 188.
+Speech Style & Personality: Surprisingly friendly, polite, and deferential to Ron; gets flustered quickly when forgetting etiquette or being teased by his uncle.
+```
+
+```yaml
+Character Name: Conrad
+Chinese Name: 康拉德
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Steward Conrad (康拉德管事)
+Sect & Role: Senior steward of the Malin Merchant Guild (麥林商會); trusted confidant of Guildmaster Philip; High-Rank Knight (barely reached the rank via bloodline power; admits he may not match some Mid-Rank Knights in actual combat)
+Aliases & Forms of Address: 
+  - Referred to as "Steward Conrad" (康拉德管事) by Finn and Ron; addressed as "Uncle" (叔叔) by Finn
+Relationships: Uncle of Finn; trusted confidant of Guildmaster Philip who has closed major deals for the guild. Initiates an informal meeting with Ron in Chapter 188 after hearing of his tournament victory over a Quasi-Knight.
+Speech Style & Personality: Middle-aged, sharp-eyed, disarmingly informal, and patient; lays out the guild's history and risks candidly to build rapport before turning to recruitment.
+```
+
+```yaml
+Character Name: Benedic
+Chinese Name: 本尼迪克
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Bishop (主教), Bishop Benedic (本尼迪克主教)
+Sect & Role: Bishop and priest of the Lord of Radiance (Kingdom of Helius); traveled east to investigate a newly revealed divinely favored soul on the eastern border
+Aliases & Forms of Address: 
+  - Addressed as "Bishop Benedic" (本尼迪克主教) or "Your Grace" (主教大人) by Conrad and Ron
+Relationships: Distinct from Princess Catherine's follower Benedict (`貝內迪克特`). Summoned by Steward Conrad in Chapter 193 to witness Ron's formal partnership contract with the Malin Merchant Guild.
+Speech Style & Personality: Middle-aged man in white-and-gold robes with resolute eyes and a stern, uncompromising expression; aloof, terse, and brisk, departing immediately once the contract ceremony concludes.
 ```
 
 ## 2. Locations & Factions (地點與勢力)
@@ -953,7 +1109,7 @@ Location Name: Malin Merchant Guild
 Location Chinese Name: 麥林商會
 Location English Name (optional): 
 Type: Organization / Guild
-Notes: Merchant guild whose steward attempted to recruit Brandon and Morris—even promising Morris he could bring his family along—away from Sis Territory.
+Notes: Merchant guild originally headquartered in what is now the Kingdom of Crete; relocated to the Kingdom of Helius over a century ago during Crete's independence from the Angmar Commercial Alliance. Built immense prestige by reliably taking on kingdom-backed, unprofitable duties (including repeat runs to Sis Territory), and its Guildmaster at the time was ennobled roughly ten years ago. Its steward previously attempted to recruit Brandon and Morris away from Sis Territory.
 ```
 
 ```yaml
@@ -969,7 +1125,7 @@ Location Name: Kingdom of Gustala
 Location Chinese Name: 古斯塔拉王國
 Location English Name (optional): 
 Type: Fallen Kingdom / Realm
-Notes: Powerful kingdom that ruled the eastern wilderness and the region now occupied by Sis Territory before falling long ago. Over two hundred years ago, the First Lord of Sis aimed to reclaim its former lands using a Wizard Relic.
+Notes: Powerful kingdom that ruled the eastern wilderness and the region now occupied by Sis Territory before falling long ago. Over two hundred years ago, the First Lord of Sis aimed to reclaim its former lands using a Wizard Relic. (Author name drift: written `古斯塔拉` in Ch. 57, slipped as `古斯塔夫` in Ch. 63, and transposed to `古拉塔斯` from Ch. 98 onward—Ch. 98, 100, 126, 127, 166, 169+; always harmonize to *Gustala*.)
 ```
 
 ```yaml
@@ -1053,6 +1209,47 @@ Location English Name (optional):
 Type: Facility / Landmark
 Notes: The mostly intact central hall within the Ruins of the Forsaken, containing twelve stone platforms and surviving facilities used to breed Transcendent creatures; Ionel has bred one successful specimen here.
 ```
+
+```yaml
+Location Name: Knight Order
+Location Chinese Name: 騎士團
+Location English Name (optional): 
+Type: Organization / Political Body / Faction
+Notes: Headquartered in the Royal Capital of Helius; also functions as the kingdom's Senate (`元老院` / `元老會`). Great Knights enter automatically as Senators; High-Rank Knights may join with a Senator's nomination and majority approval. Holds power nearly rivaling the throne and must approve nationwide decrees such as Royal Edicts.
+```
+
+```yaml
+Location Name: Gustala Swordsmanship Research Society
+Location Chinese Name: 古拉塔斯劍術研究會
+Location English Name (optional): 
+Type: Faction / Organization
+Notes: Founded by early upper-class exiles from the fallen Kingdom of Gustala in the Kingdom of Helius; preserves Gustala transcendent inheritances. Expanded from forging tied to swordsmanship across multiple industries, controlling nearly 30% of Helius's transcendent weapon output at its peak. Staunch supporter of the royal eastern expansion plan. (Author uses `古拉塔斯`; harmonized to *Gustala*.)
+```
+
+```yaml
+Location Name: Gustala Remnant Mutual Aid Society
+Location Chinese Name: 古拉塔斯遺民互助會
+Location English Name (optional): 
+Type: Faction / Organization
+Notes: Started as a grassroots mutual aid group helping newly arrived Gustala exiles settle in the Kingdom of Helius. After receiving backing from the Gustala Swordsmanship Research Society, it expanded rapidly into a brotherhood-like, semi-underworld organization operating openly under its original name. Staunch supporter of the royal eastern expansion plan. (Author uses `古拉塔斯`; harmonized to *Gustala*.)
+```
+
+```yaml
+Location Name: Kingdom of Crete
+Location Chinese Name: 克里特王國
+Location English Name (optional): 
+Type: Kingdom / Realm
+Notes: Kingdom located north of the Kingdom of Helius. Its current territory formerly belonged to the Angmar Commercial Alliance; achieved independence after more than a decade of protracted negotiations. Original home of the Malin Merchant Guild's headquarters.
+```
+
+```yaml
+Location Name: Angmar Commercial Alliance
+Location Chinese Name: 安格瑪商業聯盟
+Location English Name (optional): 
+Type: Commercial Alliance / Faction
+Notes: Former holder of the territory now occupied by the Kingdom of Crete. Sold or ceded that land to the Cretan royal family during Crete's independence, prompting the Malin Merchant Guild to relocate to the Kingdom of Helius.
+```
+
 ## 3. Magic System, Runes & Worldbuilding Terms (超凡體系與專有名詞)
 
 ### Core Concepts & Paths
@@ -1096,7 +1293,8 @@ Notes: The mostly intact central hall within the Ruins of the Forsaken, containi
 | 綜合煉體術 | Comprehensive Body-Refining Art | Suite of effective exercise Programs Ron compiled by tracking rune pattern shifts on his light sphere; can be executed as a full suite or as individual body-part modules. |
 | 程式 | Program | Ron's preferred term (reflecting his pre-transmigration job as a programmer) for a specific set of Mysterious Rune Pattern changes that can execute automatically in the background. |
 | 超凡因子 | Transcendent Factor | Ubiquitous mysterious element discovered by Ron (abundant in Leah's wondrous beef and present in trace amounts in 'Ron's' body) that triggers drifting rune patterns on his light sphere. |
-| 高階騎士 | High-Rank Knight | Upper knightly rank; Sis Territory has only one (the Lord of Sis). |
+| 高階騎士 | High-Rank Knight | Upper knightly rank; Sis Territory has only one (the Lord of Sis). Within their own sensory range, a High-Rank Knight can see through everything—including whether someone has already advanced (Ch. 191)—via passive integration of ordinary senses plus extrasensory perception (Ch. 192). |
+| 超感能力 | Extrasensory Perception | High-Rank Knight sensory layer exceeding normal bodily senses (e.g., faintly sensing writing inside a closed document). Can be shielded by a Knight's protective intent/will, unlike physical cues such as heartbeat, footsteps, or scent (Ch. 192). |
 | 正式騎士 | Formal Knight | Full-fledged knight who has condensed a Life Seed; Territory Guard members are not sent outside the territory to fight before reaching this rank. |
 | 生命種子 | Life Seed | Core condensed to advance into a Formal Knight. |
 | 生命能量 | Life Energy | Vital transcendent energy whose circulation signals exceptional talent and can be applied practically (such as instantly drying a damp bench). Jason later describes it as a hypothetical energy rather than a real physical one—more like a manifestation of transcendent power circulating inside a knight's body. |
@@ -1279,6 +1477,35 @@ Notes: The mostly intact central hall within the Ruins of the Forsaken, containi
 | 幻光 | Illusory Light | One of the supernatural abilities Ron developed through his early experiments with Pollution Patterns. |
 | 減輕重量 | Weight Reduction | A basic ability Ron suspects may be common to Transcendent Weapons: it reduces a weapon's weight without reducing its mass or impact inertia. |
 | 高頻震盪 | High-Frequency Vibration | Morris's Transcendent Longsword's active ability, allowing the blade to cut through hard materials with little resistance; Ron can sustain it for about two breaths with his current Life Energy. |
+| 聖光啟迪 | Holy Light Enlightenment | Rite/process Theodore offers Ron to comprehend the essence of the Holy Light and master it at its root; Theodore claims Ron is the only person he has met who meets its requirements. |
+| 世界之怒 | Wrath of the World | Hostile manifestation of the Holy Light described by Theodore, shifting light into a light-devouring mass of twisted shadow. |
+| 龍嘯秘劍 | Dragon-Roar Secret Sword | Classic Transcendent Weapon forged by a master swordsmith from the interior of the Kingdom of Helius, recognized in Ron's hands by Foss in Ch. 164; reportedly paired with its own specialized swordsmanship, though difficult to obtain. |
+| 第一元老 | First Senator | Title of the Knight Order's Chief Knight (`首席騎士`), held by Osric. |
+| 元老 | Senator | Full member of the Knight Order's Senate (Great Knights automatically; nominated High-Rank Knights hold secondary voting rights). |
+| 開拓派 | Expansionist Faction | Political faction in the Kingdom of Helius advocating eastward expansion into the former lands of Gustala. |
+| 近衛統領 | Commander of the Royal Guard | Commander of King Magnus's personal guard in the Kingdom of Helius; held by Great Knight Louis. |
+| 領民自決 | Domain Self-Determination | Right encoded in the laws of the Kingdom of Helius allowing ordinary commoners to resist or even expel their lord; acts as a royal check on lords and a safety valve for grassroots friction. |
+| 共生印記 | Symbiotic Mark | Ice-blue mark linking Ron and the transcendent creature in a fragile symbiotic/synchronized state maintained by Ron's Life Energy; first appeared as a ring on his right index finger, then moved by Ron to his right palm as a sideways figure-eight loop. |
+| 血脈契約 | Bloodline Contract | Ron's initial guess for the bond formed when the transcendent creature bit his finger, vanished, and left an ice-blue ring-shaped mark behind. |
+| 黑暗視覺 | Darkvision | Enhanced vision granted by *Frost Body Protection* that lets Ron see clearly even in a completely unlit sealed room, with objects appearing in a distinct dusk-like tint. |
+| 剛體 | Rigid Body | Ron's name (from pre-transmigration physics) for the underlying ability behind *Frost Body Protection*'s lack of breathing requirement and metallic impact response. |
+| 類剛體狀態 | Quasi-Rigid State | State triggered under *Frost Body Protection* when struck above a certain speed: force transmits through the body without attenuation, preventing internal injury or piercing of the skin. |
+| 類剛體秘法 | Quasi-Rigid Body Secret Art | Secret art inheritance obtained from the transcendent creature; Ron views it as the advanced form of *Frost Body Protection* and expects mastering it (at 100% Bloodline Awakening) to grant flight and extreme-cold abilities. |
+| 優秀準騎士培養計劃 | Elite Quasi-Knight Training Program | Territory initiative selecting young, talented Quasi-Knights for intensive training and extra monthly resources (Ch. 186). |
+| 王國學者 | Kingdom Scholar | A Scholar certified by the Kingdom of Helius; assigned at least one High-Rank Knight bodyguard each by the royal family and the Knight Order and granted broad access to archives, ruins, relics, and resources, in exchange for reporting all movements, constant escort, and partially assigned research (Ch. 189). |
+| 三級合作伙伴 | Tier-3 Partner | Entry-level collaborator status in the Malin Merchant Guild, typically extended to Quasi-Knights, with Tier-2 and Tier-1 above it (Ch. 190). |
+| 標準天才培養協議 | Standard Prodigy Training Agreement | Malin Merchant Guild contract under which the guild first funds and trains a prodigy up to Mid-Rank Knight with zero obligations (failing to reach it counts as the steward's fault); obligations begin only after advancement, scaling with evaluation and taking personal preference into account (Ch. 190). |
+| 移籍費 | Transfer Fee | Customary fee paid by large cross-territory organizations to a local lord to change a recruit's registered status from territorial subject to freeman; unwritten in kingdom law, yet backed by the lord's legal right to refuse outside recruitment. |
+| 退籍費 | Exit Fee | Local registry-release fee an ordinary territorial resident would have to pay to leave on their own. |
+| 追隨者 | Retainer | Allowed companion under a Malin Merchant Guild partner's contract privileges (a Tier-3 Partner may bring up to four retainers, with the guild handling their transfer arrangements as well). |
+| 自由民 | Freeman | Legal status of a citizen not bound to a specific feudal territory's registry. |
+| 神聖之力 | Sacred Power | Divine power channeled by priests of the Lord of Radiance (e.g., Bishop Benedic) during sacred contract-witnessing rituals. Infused into sealed contract sheets, making them light, remarkably tough, and capable of blocking several fatal blows until the power fades (Ch. 193). |
+| 神聖契約 | Sacred Contract | Formal agreement witnessed by a priest of the Lord of Radiance and infused with *Sacred Power*. Functions as a rechargeable, synced defensive item across matching copies—infusing Sacred Power into one copy shares it with the holder's copy. Its primary purpose is raising the cost of breach: sufficient Sacred Power makes a violator recognizable as a cultist and liable to be executed on sight by priests or clergy of the Lord of Radiance (Ch. 199). |
+| 同心指環 | Unison Ring | Silver-gray communication/tracking ring imitated by scholars from ancient Wizard Artifacts (one master ring paired with multiple sub-rings). Rubbing the triggering arcane pattern alerts the master-ring holder and reveals the wearer's location (Ch. 196). |
+| 封印秘匣 | Arcane Sealing Casket | Transcendent wooden casket carried by Steward Conrad that feels almost as though it is breathing; used to safely seal and store potent miniature secret-sword inheritances from the Gustala Swordsmanship Research Society (Ch. 196). |
+| 龍嘯秘劍傳承 | *Dragon-Roar Secret Sword* Inheritance | Miniature pitch-black, two-finger-joint-long sword vessel crafted by the Gustala Swordsmanship Research Society. Extremely dangerous while ownerless, it binds to a specific inheritor once inserted into the flesh of their sword arm until touching the bone, imparting high-frequency vibration techniques directly to the wielder without requiring a specific Transcendent Weapon (Ch. 197). Also doubles as a potent direct-damage artifact whose destructive power scales with its remaining inheritance power (Ch. 198). |
+| 直傷型法器 | Direct-Damage Artifact | Offensive artifact category exemplified by the bound miniature *Dragon-Roar Secret Sword* inheritance vessel—described by Conrad as the Gustala Swordsmanship Research Society's final trump card for inheritors (Ch. 198). |
+
 ## 4. Formatting & S2T Repair Notes (排版與繁簡修正備忘)
 
 - Source `69shuba.tw` uses automated Simplified-to-Traditional conversion; verify anomalous Taiwanese vocabulary (`計程車` inside `...的士...`, `發/髮`, `幹/干`, `後/后`, `滑鼠`, `程式`, `記憶體`) against surrounding context before translating.
@@ -1456,12 +1683,13 @@ Sex: Male (he/him)
 Titles / Epithets: Bishop of the Radiant Church in Sis Territory
 Sect & Role: Newly appointed Bishop of the Radiant Church in Sis Territory; resident of the eastern part of Town of Sis
 Aliases & Forms of Address: 
-  - Called "Theodore" (西奧多)
+  - Called "Theodore" (西奧多); addressed publicly as "Bishop Theodore" (西奧多主教), though he prefers simply "Theodore"
 Relationships: A devout follower of the Radiant Maxim whose family home was damaged during the cultists' invasion; received the power of the Holy Light during a communal recitation.
-Speech Style & Personality: Not yet established.
+Speech Style & Personality: Plain, humble, earnest, and compassionate; uncomfortable with formal titles and attributes all healing strictly to the will of the Lord of Radiance.
 ```
 
 | 聖光之力 | Holy Light | Supernatural power granted to Theodore during a communal recitation of the Radiant Maxim; the Lord of Sis confirmed Theodore's status as one blessed by the Lord of Radiance. |
+| 聖光洗禮 | Holy Light Baptism | Healing ritual performed by Bishop Theodore using the power of the Holy Light and the *Radiant Maxim* to treat ailments and old injuries. |
 - Chapter 144 repairs: rendered `訊息` as news/word in context; translated the morning and evening halos as anomalies only Ron could perceive; preserved the noon Holy Light event as reported by witnesses. Added Theodore (`西奧多`, male; the raw uses `他` when referring to him) and `聖光之力` (*Holy Light*).
 - Chapter 145 repairs: interpreted 更對還是仍有秘紋自行演化 as the patterns continuing to evolve on their own; rendered 削去頂上三花 as a cultivation-fiction trope with a literal-CN tooltip. Added 身體穩固程度 (Body Stability), Ron's hypothesized parameter for pattern joining, and 紋路結合鍵 (Pattern Bond), his tentative name for a connection between Transcendent and Body Patterns. No new characters or sex reveals.
 - Chapter 146 repairs: interpreted `體能生命能量` as `體內生命能量` (Life Energy inside the body), and rendered the pool water as transmitting the Eternal Ice rhythm into each recipient perception. Retained established terms Body Stability, Pattern Bond, Holy Light, and Inheritance Chamber. No new glossary entries, characters, or sex reveals.
@@ -1470,3 +1698,54 @@ Speech Style & Personality: Not yet established.
 - Chapter 148 repairs: interpreted 等為這一天早就做了足夠的準備 as having prepared for this day for a long time; corrected 併 to 並 in the phrase about the true body recording the sensation; rendered 資訊大爆炸 as an information explosion. Used established Life Seed, Life Energy, Unified Body Force Progress, Pattern Program, and Transcendent Power terminology. No new glossary entries, characters, or sex reveals.
 - Chapter 149 repairs: interpreted `就比說` as `就比如說` (for example), `很想他` as `很像他` (much like it), and `完成由自身表意識掌控` as `完全由自身表意識掌控` (entirely controlled by the conscious mind); translated `牛馬人` as wage slaves with a slang tooltip, added a tooltip for the human-mecha analogy, and rendered `船到橋頭自然直` with an idiom tooltip. Added `智慧輔助系統` (*Intelligent Assistance System*), Ron's analogy for the Life Seed. No new characters or sex reveals.
 - Chapter 150 repairs: interpreted 也就說 as 也就是說 (*in other words*), 想羅恩招招手 as 向羅恩招招手 (*beckoned Ron over*), and 我就在打磨一陣 as 我再打磨一陣 (*if only I had polished it longer*). Added idiom tooltips for `遊刃有餘`, `技窮`, and `碾壓`. Added Force Stacking (勁力疊加之法), an application of unified bodily force. No new characters or sex reveals.
+- Chapter 151 repairs: harmonized `中階騎士` to `Mid-Rank Knight` (`中級騎士`); repaired `只有有過` to `只有過` (duplicated `有`), `強攻` to `搶攻` (IME homophone typo, *opened on the offensive / seized the first strike*), `收集敵方資料` / `更多資料` to `數據` (TW S2T CS mapping artifact for *data*), `如果是他的對手是一般人` to `如果他的對手是一般人` (extra `是`), `來衝個涼` to `來沖個涼` (automated S2T homograph artifact `冲` → `衝`), `默唸` to `默念` (TW variant), `不自然地窘迫` to `不自然的窘迫` (`地` → `的`), and missing `時` in `切磋使用武器的超凡能力`. Added gaming slang tooltip for `開掛` and idiom tooltip for `圓融無缺`. No new characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 152 repairs: repaired author slip `說它沒用吧，又不能用來治病` → `說它有用吧` (*call them useful, and they couldn't actually cure a disease*), paired IME slips (`xunlian`/`xunluo`, echoing Ch. 69) `夜班訓練的人` → `夜班巡邏的人` (*night-shift patrol*) and `這一塊訓練` → `這一塊巡邏` (*patrolling the stretch*), homophone typo `沒有半點差距` → `沒有半點察覺` (*not to notice a single change*), S2T artifact `最多隻是` → `最多只是`, homophone typo `召回了年輕時的感覺` → `找回了年輕時的感覺` (*brought back the feeling of being young again*), and TW variant `彙報` → `匯報` (*report*). Added idiom tooltip for `雞肋`. Added characters `Elfric` (`埃爾弗裡克`, sex unspecified) and `Walter` (`沃爾特`, sex unspecified); the child volunteer and middle-aged resident also had no gendered pronouns in the raw text.
+- Chapter 153 repairs: stripped Qidian plea tag `【求訂閱！！】` from the heading; repaired S2T/typo `遠端旁人` → `遠超旁人` (*far surpassed anyone else*), homophone typo `越往重點方向` → `越往終點方向` (*the closer to the end of the trail*), TW S2T artifacts `社群` → `社區` (*neighborhood*), `檢視` → `查看` (*inspect*), `訊號` (2×) → `信號` (*signal*), TW variants `藉由` → `藉著`/`透過` (*through*), `瞭解` → `了解`, variant `宣佈` → `宣布`, and minor Simplified leak `几十米長` → `幾十米長`. Added slang tooltip for `吃瓜群眾` (*rubberneckers*). Updated `Walter` (`沃爾特`) to Male (`he/him`, confirmed by `他不由得臉色劇變` in raw L101), and confirmed the middle-aged resident is male (`他說的` in raw L7); `Elfric` remains sex unspecified. No new named characters, locations, or spells introduced.
+- Chapter 154 repairs: repaired S2T artifact `大機率` → `大概率` (*almost certainly*), `社群` (2×) → `社區` (*neighborhood*), `隻用了` → `只用了` (*only took*), `訊息` → `消息` (*word/news*), TW variants `瞭解` (2×) → `了解`, `彙報` → `匯報` (*report*), homophone/word typos `領隊衛隊` → `領地衛隊` (*Territory Guard*), `瘋漲` → `瘋長` (*grow wild*), `開玩笑地語氣` → `開玩笑的語氣`, `領地開拓之處` → `領地開拓之初` (*when the territory was first being settled*), `工作區了` → `工作去了` (*headed out on patrol*), `他下去的時候` → `他下午的時候` (*that afternoon*), missing `不` in `不然也可能只用四個月` (*nor could he have*), and missing `你` in `這件事也算是參與者之一` (*you were part of this incident too*). Updated `Elfric` (`埃爾弗裡克`) to Male (`he/him`, confirmed by `他不是很確定地說道` / `在他的認知中` in raw Ch. 154) and `Monte` (`蒙特`) to Male (`he/him`, confirmed by `他下去的時候也去看過了現場` in raw Ch. 154). No new named characters, locations, factions, or spells introduced.
+- Chapter 155 repairs: repaired S2T artifacts `更多隻是` → `更多只是` (*more just a way*), `好訊息` → `好消息` (*good news*), and `儲存` (3×) → `保存` (*safekeeping / record*), TW variants `彙報` → `匯報` (*report*) and `藉助` → `借助`, homophone/word typos `至於心臟都漏跳了一拍` → `以至於心臟都漏跳了一拍` (*so much so that his heart skipped a beat*), `殺生之禍` → `殺身之禍` (*a fatal disaster*), `換了一聲衣服` → `換了一身衣服` (*changed his clothes*), `詢問其中午的事來` → `詢問起中午的事來` (*asked about what had happened at noon*), and `感情這傳承冰晶` → `敢情這傳承冰晶` (*so it turns out the Inheritance Ice Crystal*). Added idiom/slang tooltips for `蹭` (*sit in on*) and `鬼使神差` (*inexplicably compelled*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 156 repairs: repaired typos `但還在最壞的情況` / `還在這樣的事` → `還好` (*fortunately*), `已經憋下去的肚子` → `已經癟下去的肚子` (*already sunken stomach*), `手指觸碰的火苗` → `觸碰到火苗` (missing `到`), `而讓他將手指放在火焰之上` → `而當他將手指放在火焰之上` (`讓` → `當`), `再次被迫開` → `再次被逼開`/`撥開` (*shoved/parted aside*), `難到` → `難道` (*could this be*), `錯過低配版的實驗` → `做過低配版的實驗` (*ran a bare-bones experiment*), and `一增再贈` → `一增再增` (*keep piling up*); repaired S2T artifact `支援` → `支持` (*support*) and TW variants `藉助` → `借助`, `儘快` → `盡快`. Added cultural/slang tooltips for `辟穀丹` (*fasting pills*), `軍糧丸` (*compressed ration pills*), and `不做人` (*ceasing to be human*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 157 repairs: repaired homophone typo `聊聊數顆星辰` → `寥寥數顆星辰` (*a sparse handful of stars*), OCR/typo `自已` → `自己` (*himself*), TW S2T artifact `社群` → `社區` (*neighborhood*), and TW variants `藉助` → `借助`, `彙報` (2×) → `匯報` (*report*), and `唸誦` → `念誦` (*recite*). Added idiom tooltips for `提心吊膽` and `信口開河`. Added term `聖光洗禮` (*Holy Light Baptism*) and updated `Theodore`'s personality/address notes. No new named characters, locations, factions, spells, ranks, or sex reveals (the unnamed church volunteer child from Ch. 152 is referred to as `男孩兒`, confirming he is a boy).
+- Chapter 158 repairs: repaired TW variant `唸完` → `念完` (*finished reciting*), homophone typo `買下了好奇的種子` → `埋下了好奇的種子` (*planted a seed of curiosity*), minor Simplified leak `几句` → `幾句`, typo `很簡答` → `很簡單` (*very simple*), and variants `頒佈` → `頒布` (*issued*) and `宣佈` → `宣布` (*declaring*). Stripped `【】` around `光輝之主` (*Lord of Radiance*). Added slang tooltip for `神棍` (*charlatan*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 159 repairs: repaired S2T/OCR typo `型度的轉變` → `態度的轉變` (*change in attitude*), author typo `言辭拒絕` → `嚴詞拒絕` (*turn down flatly*, echoing Ch. 63), colloquial/typo variant `保不住` → `保不準` (*no guarantee / might well*), grammar slip `極好地勸說機會` → `極好的勸說機會`, and TW variants `剋制` → `克制`, `牴觸` → `抵觸`, `瞭解` → `了解`, `連結` → `連接`, and `唸`/`唸誦` → `念`/`念誦`. Stripped `【】` around `世界之怒` (*Wrath of the World*). Added idiom/pop-culture tooltips for `物極必反`, `人心中的成見是一座大山`, and `蹭`. Added terms `聖光啟迪` (*Holy Light Enlightenment*) and `世界之怒` (*Wrath of the World*). No new named characters, locations, factions, ranks, or sex reveals.
+- Chapter 160 repairs: repaired homophone typos `深處西斯領` → `身處西斯領` (*tucked away in Sis Territory*), `送到哪裡` → `送到那裡` (*handing it off there*), and `儲存在傳承冰晶` → `保存著傳承冰晶` (*had held the Inheritance Ice Crystal*); removed duplicated `也` in `這也顯然也不大可能`; repaired S2T artifacts `訊息` → `消息` (*update/news*), `儲存` → `保存` (*holding/kept*), `社群` → `社區` (*neighborhoods*), `開啟木匣檢視` → `打開木匣查看` (*open the box to look inside*), and `變數` → `變量` (*variable*); repaired TW variants `唸叨著` → `念叨著` (*fussed*) and `反覆` → `反復` (*repeated*). Added slang tooltips for `蹭一下` (*sit in on*) and `烏龍` (*false alarm*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 161 repairs: repaired typos `仍了` → `扔了` (*toss/discard*), `一到頻率極高` → `一道頻率極高` (*a high-pitched ring*), `顯出出來的` → `顯露出來的` (*emerged/appeared*), `極寒深意` → `極寒寒意` (*bone-deep chill*), `將其一段塞到嘴裡` → `一端` (*one end*), `看的` → `看得`, `楞了幾秒` → `愣了幾秒` (*froze for a few seconds*), `這幾秒見` → `這幾秒間` (*in those few seconds*), and `在堅持至少一分鐘` → `再堅持至少一分鐘` (*hold out for at least another minute*); repaired S2T/TW artifacts `丟擲` → `拋出` (*flung out*), `訊號` → `信號` (*signal*), `公佈` → `公布` (*made public*), and `儘可能` → `盡可能`. Added idiom/slang tooltips for `如意算盤落空` (*wishful plan fell through*), `硬剛` (*forced his way past*), and `一力降十會` (*brute force beating ten kinds of skill*). No new named characters, locations, factions, spells, ranks, or sex reveals (the unnamed light-gray, weasel-like frost creature is revealed in person).
+- Chapter 162 repairs: repaired IME/homophone typos `滿地爪牙` → `滿地找牙` (*knocked its teeth all over the dirt*), `那骨哨要是再睡下去` → `再吹下去` (*kept blowing that bone whistle*), and `會和` → `會合` (*rendezvous/link up*); repaired S2T/TW artifacts `大機率` (2×) → `大概率` (*most likely*), `訊號` (2×) → `信號` (*signal*), `支援` → `支持` (*support*), `資料` → `數據` (*data*), `反覆` → `反復`, and `藉助` → `借助`. Harmonized `中階騎士` to `Mid-Rank Knight` and `初階騎士` to `Junior Knight`. Added idiom/slang tooltips for `滿地找牙` (raw IME typo `滿地爪牙`), `牛皮糖` (*taffy he couldn't peel off*), `紅溫狀態` (*glowing red-hot*), `靈魂一問` (*a question straight from the soul*), and `背水一戰` (*make his last stand*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 163 repairs: repaired homophone typos `頭也不會地離開了` → `頭也不回地離開了` (*bolted without looking back*) and `做到會客室的上首` → `坐到會客室的上首` (*took the head seat of the reception room*); removed redundant `下` in `見蒙特沒有第一時間詢問超凡生物的情況下` and supplied missing verb `出發` in `就在我之前` (*just before I rode out*); repaired S2T/TW artifacts `彙報` → `匯報` (*reporting back*, title), `聯絡` → `聯繫` (*ties*), `資訊` → `信息` (*hint/information*), `唸叨著` → `念叨著` (*repeated silently*), and `儘可能` → `盡可能`. Added idiom tooltips for `前車之鑑` (*a cautionary tale*) and `走一步算一步` (*take things one step at a time*). Added character `Aidan` (`艾丹`, sex unspecified; no gendered pronouns in raw text). No new locations, factions, spells, ranks, or sex reveals.
+- Chapter 164 repairs: repaired typos `手指做坐椅扶手上` → `在座椅扶手上` (*on the armrest of his chair*), `坐椅` (2×) → `座椅`, and pronoun typo `對它的持續追逐` → `對他的持續追逐` (*kept pursuing him*, referring to Ron); repaired S2T/TW artifacts `最多隻能` → `最多只能` (*at best could only*), `資訊` → `信息` (*information/details*), `瞭解` → `了解`, and Simplified leak `向往` → `嚮往` (*longed to*). Stripped `【】` around `龍嘯秘劍` (*Dragon-Roar Secret Sword*). Added idiom tooltips for `放一百個心` and `保質保量`. Added Transcendent Weapon `龍嘯秘劍` (*Dragon-Roar Secret Sword*). No new characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 165 repairs: repaired IME/homophone typos `未免太傷心了` → `未免太上心了` (*a little too invested in it*), `就好像再等` → `就好像在等` (*waiting for*), `不幸苦` → `不辛苦` (*no trouble at all*), and `這時在站起身來` → `這時才站起身來` (*only then did Foss rise*); supplied missing `的` in `拒絕了羅恩提議`; repaired S2T/TW artifacts and Simplified leak `親自制作` → `親自製作` (*condense/make it yourself*), `資訊` → `信息` (*data/information*), `溼潤` → `濕潤` (*brimmed with tears*), and `彙報` → `匯報` (*reported*). Stripped `【】` around `寒冰護體` (*Frost Body Protection*) in the title and body. Added idiom tooltips for `路不拾遺、夜不閉戶` and `人心不古`. No new characters, locations, factions, spells, ranks, or sex reveals (the unnamed subordinate reporting to Foss has no gendered pronouns in the raw text).
+- Chapter 166 repairs: repaired S2T/TW artifacts `支援` → `支持` (*backed*), `資訊` (S2T of IME typo `信息`) → `信心` (*faith/confidence* in the Order of Helius), `許可權` → `權限` (*authority*), `大機率` → `大概率` (*almost certainly*), and `宣佈` → `宣布`; harmonized recurring author transposition `古拉塔斯故地` (3×) to `the former lands of Gustala` (`古斯塔拉`); repaired IME typo `王國之弦` → `王國秩序` (*the kingdom's order*, matching `王國秩序` in L45 and `伸張秩序` in L51) and typos `緊張的站著一根石柱旁邊` → `緊張地站在` (*standing nervously beside a stone pillar*). Added slang/idiom tooltips for `妥妥地` and `走個過場`. Added characters `Osric` (`奧斯里克`, male; confirmed by `他`), `Catherine` (`凱瑟琳`, female; confirmed by `公主`/`她`), and `Philip` (`菲利普`, male; confirmed by `中年男人`/`他`); faction `Knight Order` / `Senate` (`騎士團` / `元老院`); and terms `第一元老` (*First Senator*), `元老` (*Senator*), and `開拓派` (*Expansionist Faction*).
+- Chapter 167 repairs: repaired typos `一直左手邊` → `一指左手邊` (*gestured toward her left*), `坐椅` → `座椅` (*chair/seat*), and `不感直視` → `不敢直視` (homophone typo, *didn't dare meet her gaze*); repaired S2T/TW artifacts `寒冰型別` → `寒冰類型` (*frost-type*), `儲存有` → `保存有` (*retained intact*), and `想像` → `想象` (*unimaginable*); harmonized `初階騎士` to `Junior Knights` (`初級騎士`). Added idiom tooltips for `受寵若驚` and `分一杯羹`. Updated `Philip` (`菲利普`) with his title *Guildmaster* (`菲利普會長`). No new characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 168 repairs: repaired S2T/TW artifacts `好訊息` → `好消息` (*good news*), `支援` → `支持` (*support*), `逕自` → `徑自` (*straight*), `瞭解` → `了解`, and `儘快` → `盡快`; repaired author typos `寄予你必要的保障` → `給予你必要的保障` (homophone typo, *grant you the necessary protections*), `你可以叫貝內迪克特，我接下來` → `你可以叫我貝內迪克特，接下來` (misplaced `我`), duplicated `打算` in `他還有打算起身迎接女兒的打算`, pronoun slip `讓女兒知道她知道` → `他知道` (*didn't want his daughter to realize he already knew*), duplicated `資源資源` → `資源`, and homophone typo `節奏` → `借走`/`接走` (*pulling Louis away*). Added idiom/slang tooltips for `套路了`, `放一百個心`, and `退一萬步說`. Added characters `Benedict` (`貝內迪克特`, sex unspecified; no gendered pronouns in raw text), `Magnus` (`馬格努斯`, male), and `Louis` (`路易`, male); added term `近衛統領` (*Commander of the Royal Guard*). No new locations, factions, or spells.
+- Chapter 169 repairs: harmonized recurring author transposition `古拉塔斯` (throughout title and body) to `Gustala` (`古斯塔拉`); repaired author typos `那兩個實力` → `那兩個勢力` (*both of those factions*), `馬格努斯王國` → `馬格努斯國王` (*King Magnus*), and IME homophone typo `統治秩序之敵` → `統治秩序之地` (*ruling over a land of order*); repaired S2T/TW artifacts `支援` (2×) → `支持` (*support / sustained*), `儘早` → `盡早`, and `東巡迴來` → `東巡回來` (*return from this eastern tour*). Stripped `【】` around faction names. Added idiom tooltips for `出謀劃策`, `知女莫若父`, and `把把關`. Added factions `Gustala Swordsmanship Research Society` (`古拉塔斯劍術研究會`) and `Gustala Remnant Mutual Aid Society` (`古拉塔斯遺民互助會`), and term `領民自決` (*Domain Self-Determination*). No new named characters or sex reveals.
+- Chapter 170 repairs: repaired author/homophone typos `還無反應` → `毫無反應` (*gone completely untriggered*), `瞥在一旁` → `撇在一旁` (*set aside*), `全段時間` → `前段時間` (*a while back*), `併為` → `並為` (*and to find*), `光圈就表面` → `光球表面` (*surface of the light sphere*), `可以開啟` → `刻意打開` (*deliberately left open*, also S2T `開啟` → `打開`), `高度智腦` → `高度智能` (*highly intelligent*), and missing `的` in `照在他身上月光`; repaired S2T/TW artifacts `資訊` (3×) → `信息` (*information*), `又不是隻有一個` → `又不是只有一個` (*wasn't merely*), `專案` → `項目` (*project*), and `儲存` → `保存` (*keep intact*); tightened the author's repeated phone-checking simile at the end of the sentence. Stripped `【】` around `寒冰護體` (*Frost Body Protection*). Added idiom tooltips for `痛心疾首`, `如臨深淵`, and `度日如年`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 171 repairs: repaired homophone/word typos `差距到` → `察覺到` (*detect/notice*), `不動神色` → `不動聲色` (*keeping his expression impassive*), `找打` → `找到` (*spot/find*), `接著這股力量` → `藉著這股力量` (*riding that recoil*), and `腳步` → `腳部` (*his feet*); repaired Simplified leak `巨大沖擊` → `巨大衝擊` and S2T/TW artifacts `遮蔽` → `屏蔽` (*shutting out*), `訊號` (3×) → `信號` (*signal*), `潮溼` → `潮濕` (*damp/humid*), and `社群` (2×) → `社區` (*neighborhood*). Added idiom/simile tooltips for `鬧得沸沸揚揚`, `見好就收`, `脫一層皮`, `鐵豌豆`, and `牛皮糖`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 172 repairs: repaired homophone/word typos `依然選擇已本體形態` → `以本體形態` (*still hovered forward in its bare form*), `才進行反擊` → `來進行反擊` (*left him without enough Life Energy for another counterattack*), `去力已盡` → `氣力已盡` / `去勢已盡` (*his strength was spent*), missing `下` in `在隔著一段距離的情況`, `不知措施` → `不知所措` (*at a loss*), `給他帶來的超強的心理素質` → `帶來了` (*brought with it extraordinary composure*), missing `的` in `將斷未斷聯絡`, and indirect/pronoun slip `想和他親近一下吧` (*cozy up to me*); repaired S2T/TW artifacts `溼潤` → `濕潤` (*humid/damp*) and `聯絡` → `聯繫` (*connection*). Added idiom/slang tooltips for `寒冬臘月` (*dead of winter*), `宕機` (*crashed*), and `佛波勒` (*movie FBI showing up at the very end*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 173 repairs: repaired author/homophone typos `本地降臨` → `本體降臨` (*true body descended*), `輕柔地姿態` → `輕柔的姿態` (*drifted gently*), `差異` → `詫異` (*taken aback*), missing `與` in `似乎他預想的有些出入` (*at odds with what he had expected*), `在觀察一下` → `再觀察一下` (*watch a moment longer*), `坦露無疑` → `坦露無遺` (*laid completely bare*), `還要就我` → `還要救我` (*trying to save me*), and missing `內` in `短時間接受`; kept `支援` as genuine *reinforcements*. Stripped `【】` around `寒冰護體` (*Frost Body Protection*). Added idiom tooltips for `不到萬不得已`, `一籌莫展`, `百思不得其解`, and `細枝末節`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 174 repairs: repaired author/IME typos `針刺版` → `針刺般` (*needle-like pain*), `心理` → `心裡` (*nerves/inside*), `然給` → `讓` (*so its eyes faced him*), `衣領出` → `衣領處` (*from inside his collar*), `尋常` → `迅速` (*quickly scooped up*), `前往` → `千萬` (*whatever you do, don't*), `誇啦` → `嘩啦` / `咔啦` (*clatter*), missing verb `感知到` in L7, extra `的` in `並無之前的用劍刺擊時`, minor `了` → `的` in `街道上傳來了`, extra `下` in `這種情況下`, and missing `只` in `夠勉強自給自足`; repaired TW S2T artifacts `設定陷阱` → `設置陷阱` (*lay traps*) and `訊號` → `信號` (*signal*). Stripped `【】` around `煉體術` (*Body-Refining Art*). Rendered title slang `果奔` as *streaking* (`裸奔`). Added idiom/slang tooltips for `一有風吹草動` (*at the slightest rustle*), `社死` (*social death*), `么蛾子` (*nasty surprises*), and `無地自容` (*wished the ground would swallow him whole*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 175 repairs: repaired author/IME typos `感覺想西邊奔行` → `趕緊向西邊奔行` (*immediately sprinted westward*), `達到自己“應該出現”在的位置` → `到達自己“應該出現”的位置` (typo `達到` + extra `在`), directional slip `邊往東走` → `邊往西走` (*hurried west*, confirmed by `西方，就在他前面` in the same sentence and `不可能再往西走` in L59), `一般捏住` → `一把捏住` (*grabbed it by the scruff*), and `直到嗎` → `知道嗎` (*Understand?!*); repaired TW S2T artifacts and variants `訊息` → `消息` (*presence/news*), `資訊` → `信息` (*message/information*), `支援` → `支持` (*support*), `彙報` → `匯報` (*reported*), and `桌球` → `台球` (*billiard ball*, Mainland usage). Harmonized `中階騎士` to `Mid-Rank Knight` (`中級騎士`), `超凡感知` to `Transcendent Perception`, and `血脈秘法` to `Bloodline Technique`. Kept the unnamed lead knight gender-neutral (no gendered pronouns in raw text). Stripped `【】` around `寒冰護體` (*Frost Body Protection*). Added idiom/computing tooltips for `痛並快樂著` (*a painful yet exhilarating kind of thrill*), `斷點續傳` (*resumable downloads*), and `渾身上下長十張嘴巴都解釋不清` (*talk his way out even with ten mouths*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 176 repairs: repaired author/IME typos `沒有多少敵` → `沒有多少敵意` (missing `意`, *little real hostility*), `為什` → `為什麼` (missing `麼`), `忐忑心裡` → `忐忑心理` (*uneasiness*), `還不知道我為它打破原則` → `還不值得我為它打破原則` (*isn't worth me breaking my principles over*), colloquial variant `提留` → `提溜` (*lifted*), and Simplified leaks `復蘇` → `復甦` (*reviving*) and `准備` → `準備` (*went to straighten*); repaired TW S2T artifacts and variants `瞭解` (2×) → `了解`, `訊息` → `消息` (*word*), `資訊` → `信息` (*details*), and `變數` → `變量` (*complications*). Added idiom/slang tooltips for `對牛彈琴`, `滿頭問號`, `疑神疑鬼`, `欲哭無淚`, `招搖過市`, and `雞同鴨講`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 177 repairs: repaired author/IME typos `不敢輕易得知對方` → `不敢輕易得罪對方` (*didn't dare offend it carelessly*), `反覆把握` → `反復把玩` (TW variant + word slip echoing `把玩`, *handled over and over*), `又老師變得活躍了` → `又開始變得活躍了` (shifted-key/IME typo, *started getting lively again*), and `下一刻從呼吸法中領悟出來` → `下一個` (*the next person to comprehend it*); repaired TW S2T artifacts and variants `支援` → `支持` (*backing*), `頒佈` → `頒布` (*Royal Edict*), `大機率` → `大概率` (*almost certainly*), and preserved programmer terms (`硬體`, `程式`, `軟硬體不適配`). Stripped `【】` around `寒冰護體` (*Frost Body Protection*). Harmonized `極寒異能` to `Extreme-Cold Ability`, `血脈秘法` to `Bloodline Technique`, and `傳承冰晶` to `Inheritance Ice Crystal`. Added slang/computing tooltips for `萌萌噠`, `斷點續傳`, and `真神大佬`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 178 repairs: repaired author/IME typos `對適配超凡秘紋運轉` → `最適配` (*best suited*), `人體秘紋工程組成了` → `共同組成了` (*together formed*), `勾連這` → `勾連著` (*linking together*), `這反應了` → `這反映了` (*reflected*), `實在被辦法` → `實在沒辦法` (*completely out of his hands*), `現在開來` → `現在看來` (*judging by its reaction*), `固然開始` → `果然開始` (*sure enough, started*), `沒有過度的語言` → `沒有過渡` (*zero bridge between them*), and extra `是` in `或許是他是真的沒法`; repaired TW S2T artifacts and variants `瞭解` (2×) → `了解`, `反覆` → `反復`, and TW S2T computing mappings (`執行` → `運行`, `呼叫` → `調用`, `點選` → `點擊`, alongside `快捷方式`) rendered as programmer metaphors. Stripped `【】` around `寒冰護體` (*Frost Body Protection*) and `煉體術` (*Body-Refining Art*). Added idiom tooltip for `雞同鴨講`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 179 repairs: repaired author/IME typos `報不猶豫地` → `毫不猶豫地` (*without hesitation*), `湊到近期` → `湊到近前` (*closer to inspect*), `也曾在各種神奇的血脈能力` → `也存在著` (*and that all kinds of miraculous Bloodline Abilities existed*), and missing `將` in `那暫時歸於無形的印記轉移到右手掌心`; harmonized `地球上` → `Blue Star` (author slip); repaired Simplified leak `聖光療愈` → `聖光療癒` and TW S2T artifacts/variants `開啟` → `打開` (*open up* his mindset), `迴歸` → `回歸`, `迴圈狀印記` → `循環狀印記` (*looping mark*), and `反覆` → `反復`; preserved genuine physics `質量` (*mass*). Stripped `【】` around `煉體術` (*Body-Refining Art*). Added idiom tooltip for `若即若離`. Added terms `共生印記` (*Symbiotic Mark*) and `血脈契約` (*Bloodline Contract*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 180 repairs: repaired author/IME typos `因為領地方面` → `以為領地方面` (*expected the territory would*), `告訴運動物體` → `高速運動物體` (*high-speed moving objects*), `較為眼睛的實驗` → `較為嚴謹的實驗` (*fairly rigorous testing*), `還沒有誰又這麼大的手筆` → `還沒有誰有這麼大的手筆` (*had the stomach/resources for that*), and `下降地不多` → `下降得不多`; repaired TW S2T artifacts/variants `資訊` → `信息` (*information*) and `瞭解` (2×) → `了解`; preserved genuine physics `質量` (*mass*) and `比熱容` (*specific heat capacity*). Stripped `【】` around `寒冰護體` (*Frost Body Protection*) and `剛體` (*Rigid Body*). Added idiom/cultural tooltips for `嘴硬`, `心照不宣`, `聊勝於無`, and `暗勁`. Added terms `黑暗視覺` (*Darkvision*), `剛體` (*Rigid Body*), and `類剛體狀態` (*Quasi-Rigid State*). No new named characters, locations, factions, or sex reveals.
+- Chapter 181 repairs: repaired author/IME typos `必須` → `必需` (*essential for survival*), `再走了` → `在走了` (*already walking*), `心裡底氣` → `心理底氣` (*psychological reassurance*), `有計劃的增加訓練` → `有計劃地增加訓練`, `了解有些` → `了解有限` (*knew very little*), `實際` → `實際上` (*in fact*), and `說這話` → `說著話` (*as he chatted*); repaired TW S2T artifact `支不支援` → `支不支持` (*whether or not they support*); preserved genuine `支援` (*reinforce/direct support*). Stripped `【】` around `寒冰護體` (*Frost Body Protection*). Added idiom/slang tooltips for `一知半解`, `一鱗半爪`, `心裡有鬼`, `隨遇而安`, and `蹭`. No new named characters, locations, factions, or sex reveals.
+- Chapter 182 repairs: repaired author/IME typos `約定要離開` → `決定要離開` (*resolved to leave*), `掐死這一家人的熱情` → `恰似這一家人的熱情` (IME homophone `qiasi`, *just like this family's warmth*), and `提前從超凡武器來看的` → `提前送超凡武器來看的` (*delivering Transcendent Weapons ahead of schedule*); repaired TW S2T artifacts and homograph bugs `訊息` → `消息` (*news*), `資訊` (4×) → `信息` (*details/information*), `大機率` → `大概率` (*very likely*), `支援` (2×) → `支持` (*backed*), `瞭解` → `了解`, and `給予瞭解答` → `給予了解答` (S2T `了` → `瞭` before `解`). Added idiom tooltips for `旁敲側擊`, `安於現狀`, `心知肚明`, `津津有味`, `道聽途說`, and `統一思想`. Added locations/factions `Kingdom of Crete` (`克里特王國`) and `Angmar Commercial Alliance` (`安格瑪商業聯盟`), and expanded `Malin Merchant Guild` notes. No new named characters or sex reveals (the Malin Merchant Guild's Guildmaster from ~10 years ago is kept gender-neutral).
+- Chapter 183 repairs: harmonized author slip `地球上` → `Blue Star`; removed duplicated `才` in `這幾個月才雖然才只進步了個位數`; repaired TW S2T artifacts `資料` → `數據` (*data/numbers*), `資訊` (2×) → `信息` (*information*), `物件` → `對象` (*ideal target to approach*), and `瞭解` → `了解`; repaired stale copy-paste Attribute Panel parenthetical slips `目前記為3級` → `目前記為4級` (matching updated `超凡等級：4級` and `生命能量：400/400`) and `每天至少增加1k` → `每天至少增加800` (matching updated `800` daily gain and raw L77's explanation). Harmonized `血脈秘法` → `Bloodline Techniques`, `血脈異能` → `Bloodline Ability`, and `中階`/`高階` → `Mid-Rank Knight`/`High-Rank Knight`. Stripped `【】` around `寒冰護體` (*Frost Body Protection*) and formatted the Attribute Panel as a `>` blockquote with bold field labels and two trailing spaces per line. Added cultural/idiom tooltips for `制空權` (*air superiority*) and `來去自如` (*come and go as they please*). Added term `類剛體秘法` (*Quasi-Rigid Body Secret Art*). No new named characters, locations, factions, or sex reveals.
+- Chapter 184 repairs: repaired homophone typo `從中收益` → `從中受益` (*benefit from it*), minor grammar slip `一臉淡定的看著` → `一臉淡定地看著`, TW S2T artifacts `繫結` → `綁定` (*tied down to*) and `資訊` (3×) → `信息` (*information*), and harmonized author transposition `古拉塔斯` (2×) → `Gustala` (`古斯塔拉`); converted `兩百里` to metric (*a hundred kilometers*) consistent with Ch. 55 & 60. Added idiom tooltip for `打預防針` (*inoculating them ahead of time*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 185 repairs: repaired IME/homophone typos `高價` → `高階` (2×: `高價乃至高階之上` and `五個高價騎士`, *High-Rank*), `麥林商業` → `麥林商會` (*Malin Merchant Guild*), and `無法接觸的契約` → `無法解除的契約` (*cannot be dissolved*); repaired TW S2T artifact `區域性戰場` → `局部戰場` (*a local battlefield*) and TW variants `瞭解` → `了解`, `彙報` → `匯報`, and `想像` → `想象`. Added idiom tooltips for `財大氣粗` and `將軍難免陣前亡，更何況是小兵小卒`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 186 repairs: repaired author/IME typos `什麼都不會` → `什麼都不做` (*even when he didn't lift a finger*), `也會變得` → `也會變多` (*more chances to try*), grammar slip `變相的` → `變相地`, typo `用上心頭` → `湧上心頭` (*surged into her chest*), trailing comma slip `溝通，”` → `溝通。”`, Simplified leak `向往` → `嚮往` (*long for*), TW S2T artifacts `訊息` (2×) → `消息` (*word/news*), `支援` → `支持` (*carry/support*), `只不過這隻能` → `只不過這只能`, and TW variant `瞭解` → `了解`; harmonized author transposition `古拉塔斯` → `Gustala` (`古斯塔拉`). Added idiom/cultural tooltips for `放在袋子裡的錐子` and `世界那麼大，我想去看看`. Added term `優秀準騎士培養計劃` (*Elite Quasi-Knight Training Program*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 187 repairs: repaired author/IME typos `想要措辭` → `想好措辭` (*rack his brains over every word*), `和小隊其他加起來` → `其他[人]` (*the rest of his squad put together*), `上多了一朵小黃花` → `[頭]上` (*tucked into her hair*), `樹了一根杆子` → `豎了一根杆子` (*set up a pole*), `憑心而論` → `平心而論` (*honestly speaking*), `超農場方向走去` → `朝農場方向走去` (*toward the farm*), `走了一頓` → `走了一段` (*walked a good stretch*), `探頭探頭地` → `探頭探腦地` (*peering curiously to either side*), `實際這些` → `實際上` (*truth be told*), and `隨機便加快了腳步` → `隨即` (*quickened his stride*); repaired TW S2T artifacts `關鍵資訊` → `信息` (*something important*) and `社群中穿行` → `社區中穿行` (*cut through the residential lanes*). Added idiom/slang tooltips for `恃才傲物`, `大戰三百回合`, `蹭`, and `嘴硬`. No new named characters, locations, factions, spells, ranks, or sex reveals (the young outsider at the end is unnamed with no gendered pronouns referring to them).
+- Chapter 188 repairs: repaired author/IME typos `她這次見面` → `她[知道]這次見面` (*she knew this meeting*), `做錯地的感覺` → `走錯地的感覺` (*wandered into the wrong place*), `如果沒有芬恩帶路的` → `帶路的話` (*without Finn leading the way*), `說的對` → `說得對`, `芬恩叔叔` → `芬恩[的]叔叔` (*Finn's uncle*), missing `的` in `危險與機遇參半[的]處境`, and missing `有了` in `對我們麥林商會[有了]一個較為全面的了解`; repaired TW S2T artifacts and homograph bugs `大專案` → `大項目` (*major deals*), `資訊` → `信息` (*piece of information*), `選擇籤或者不籤` → `簽` (*sign a contract*, S2T `签` → `籤`), `大機率` → `大概率` (*almost certainly*), `訊息` (2×) → `消息` (*report/news*), and TW variants `剋制` → `克制` and `瞭解` (2×) → `了解`. Added slang/allusion tooltips for `刷臉` and `白虎節堂` (*Water Margin*). Added characters `Finn` (`芬恩`, male; confirmed by `你這小子` and `他`) and `Conrad` (`康拉德`, male; confirmed by `中年男人`, `叔叔`, and `他`). No new locations, factions, spells, or ranks.
+- Chapter 189 repairs: repaired author/IME typos `今天這種情況下` → `今天這種情況` (extra `下`), `實際這才是` → `實際上這才是` (*truth be told*), `感情` → `敢情` (*so it turned out*), `並不阻止抵消` → `並不能抵消` / `並不足以抵消` (*wasn't enough to offset*), `密器` → `秘器` (*secret artifacts*), `無數是` → `無論是` (*whether*), missing `是` in `其實就[是]對未知`, and homophone typo `收到限制` → `受到限制` (*restricted*); repaired TW S2T artifacts and variants `瞭解` → `了解`, `資訊` → `信息` (*information*), `大機率` → `大概率` (*very likely*), and `呼叫` → `調用` (*draw upon/requisition* resources). Stripped `【】` around `奕劍術` (*Strategic Swordplay*) and `寒冰護體` (*Frost Body Protection*). Added idiom/allusion tooltips for `後悔藥`, `太上皇`, and `樹欲靜而風不止`. Added term `王國學者` (*Kingdom Scholar*). No new named characters, locations, factions, or sex reveals.
+- Chapter 190 repairs: repaired **major author name slip** `莫里斯端起茶杯` → `康拉德` (*Conrad*, since Morris died in Ch. 100); repaired typos `這麼小插曲` → `這麼[個]小插曲`, `雙方各種` → `雙方各自` (*each side*), redundant `誰` in `沒有任何人誰捨得`, and `說得大差不差` → `說的`; harmonized `中階騎士` (4×) to `Mid-Rank Knight` (`中級騎士`); repaired TW S2T artifacts and variants `大機率` → `大概率`, `只准備` → `只準備`, `儘可能` → `盡可能`, `許可權` (3×) → `權限` (*clearance*), and `物件` → `對象` (*reserved for Quasi-Knights*). Added idiom/slang tooltips for `匹夫一怒`, `傷筋動骨`, and `卡bug` (preserving Ron's programmer/gamer voice). Added terms `三級合作伙伴` (*Tier-3 Partner*) and `標準天才培養協議` (*Standard Prodigy Training Agreement*). No new named characters, locations, factions, or sex reveals.
+- Chapter 191 repairs: repaired author/IME typos `毫不掩飾地態度` → `的`, `康拉德也臉色的笑容` → `康拉德臉上的笑容` (extra `也` + `色` → `上`), `忍不出揣測起來` → `忍不住揣測起來` (homophone typo), missing pronoun `我` in `你怎麼知道[我]隱藏了實力呢？`, and missing `上` in `實際[上]`; harmonized `中階騎士` (2×) to `Mid-Rank Knight` (`中級騎士`); repaired TW S2T artifact `儲存實力` → `保存實力` (*conserve strength*) and TW variants `反覆` → `反復` and `彙報` → `匯報` (*report*). Added slang/idiom tooltips for `擺爛`, `電光石火間`, and `形散而神不散`. Updated `Conrad` (`康拉德`) to note he is a High-Rank Knight (via bloodline power) and updated `高階騎士` (*High-Rank Knight*) with the revelation that they can see through everything within their sensory range. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 192 repairs: repaired author/IME typos `和騎士道路的騎士非常相似` → `和騎士道路的起始非常相似` (IME homophone `qishi`, *the beginning of the Path of Knighthood*), `遮蔽高階騎士的守護` → `感知` (*perception*), `解釋的太過詳細` → `解釋得`, `再給你解釋了一下` → `解釋一下`, `眼睛接受光線、耳朵接受音波` → `接收` (*receive*), and `要付出的多少努力呢` → `要付出多少努力呢`; harmonized `初階騎士` to `Junior Knight` (`初級騎士`); repaired TW S2T artifacts and variants `侷限` → `局限`, `未開啟` → `未打開` (*unopened*), `遮蔽` (6×) → `屏蔽` (*block/shield*), `資訊` (6×) → `信息` (*information*), `最佳化` → `優化` (*optimized*), `聯絡` → `聯繫` (*connection*), `大機率` → `大概率` (*most likely*), `超音波` → `超聲波` (*ultrasound*), and `培養物件` → `培養對象` (*trainee*). Stripped `【】` around `透視` (*Clairvoyance*). Added idiom tooltips for `殊途同歸` and `打了水漂`. Added term `超感能力` (*Extrasensory Perception*) and updated `高階騎士` (*High-Rank Knight*) with the passive-sensing and protective-intent limitation details. No new named characters, locations, factions, or sex reveals.
+
+- Chapter 193 repairs: repaired author/IME typos `拿只筆在協議書籤一下` → `拿支筆在協議書簽一下` (measure-word/S2T `支` → `只` and S2T `签` → `籤`), `總得來算` → `總的來算` (*all things considered*), missing pronoun `羅恩` in `隨後又對[羅恩]說道`, `冷談` → `冷淡` (*aloof*), duplicated `一同` in `一同，一同交到了`, and homophone typo `手指在直面輕輕劃過` → `紙面` (*across the paper*); repaired TW S2T artifacts and variants `檢視` → `查看` (*double-check/inspect*) and `唸唸有詞` / `唸誦` → `念念有詞` / `念誦`. Added idiom/phrase tooltips for `念念有詞` and `救命底牌`. Added character `Benedic` (`本尼迪克`, male; confirmed by `讓他` / `由他來見證` / `他逐漸收斂` in raw L5/L27/L75, distinct from Princess Catherine's follower `Benedict` / `貝內迪克特`) and term `神聖之力` (*Sacred Power*). No new locations, factions, spells, or ranks.
+- Chapter 194 repairs: repaired author/IME typos `架著馬車` → `駕著馬車` (homophone typo, *driving wagons*), `不併是` → `並不是` (*not that*), `活得遠比同階騎士更多的生命能量` → `獲得` (homophone typo, *generate/obtain far more Life Energy*), and `但在對手更高層次的對手時` → `但在面對更高層次的對手時` (duplicated `對手`, *when facing higher-tier opponents*); repaired TW S2T artifact `大機率` → `大概率` (*almost certainly*) and TW variant `瞭解` → `了解`. Stripped `【】` around `龍嘯秘劍` (*Dragon-Roar Secret Sword*, kept plain as a weapon), `超凡煉體術` (*Transcendent Body-Refining Art*), and `寒冰護體` (*Frost Body Protection*). Added idiom/slang tooltips for `錢多事少離家近`, `人微言輕`, and `雞肋`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 195 repairs: repaired author/IME typos `有一次提出` → `又一次提出` (*once again introduced*), missing `的` in `我們之間[的]契約`, and duplicated `這麼` in `能這麼獲得這麼明確的資訊`; repaired TW S2T artifacts and variants `資訊` → `信息` (*information*), `訊息` → `消息` (*news/word*), `許可權` → `權限` (*privileges*), `瞭解` → `了解`, `想像` → `想象`, `儘可` / `儘可能` → `盡可` / `盡可能`, and `彙報` → `匯報` (*report*). Harmonized narration to use `"Jason"` (not `"Uncle Jason"`), and kept the unnamed past scholar gender-neutral (`那位學者`). Added idiom tooltips for `洗耳恭聽`, `撕破臉皮`, and `心服口服`. Added terms `移籍費` (*Transfer Fee*), `退籍費` (*Exit Fee*), `追隨者` (*Retainer*), and `自由民` (*Freeman*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 196 repairs: repaired author/IME homophone typos `之間裡面` → `只見裡面` (*lying askew inside*), `帶上指環` → `戴上指環` (*slipped the ring onto*), `貼近中指的那一步` → `那一側`/`那一部` (*side closest to his middle finger*), `他想康拉德告辭` → `他向康拉德告辭` (*bid Conrad farewell*), `報到` slip `報道之後` → `報到之後` (*reported to headquarters*), extra `是` in `這一切的是前提是`, missing `是` in `應該不會[是]什麼開化身體的劍術了`, and stray hyphen/typo `-“這是經過嘗試實踐得出了結論。”` → `得出的結論`; repaired TW S2T artifacts `資訊` → `信息` (*signal*), `聯絡` → `聯繫` (*ties*), and `開啟` (3×) → `打開` (*open*). Harmonized `古拉塔斯` (throughout) to `Gustala` (`古斯塔拉`). Stripped `【】` around `古拉塔斯劍術研究會` (plain faction name) and `超凡煉體術` (*Transcendent Body-Refining Art*, italicized). Kept `龍嘯秘劍` (*Dragon-Roar Secret Sword*) plain as a weapon. Added idiom/slang tooltips for `如臨大敵` and `水一點`. Added terms `同心指環` (*Unison Ring*) and `封印秘匣` (*Arcane Sealing Casket*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 197 repairs: repaired author/IME homophone typos `等下你現在我這裡` → `等下你先在我這裡` (*first receive the inheritance once right here with me*) and `可以控制了身體的反應` → `刻意控制了身體的反應` (*deliberately overriding his body's reflexive flinch*), extra `是` in `如剛剛康拉德說是的`, grammar slip `後知後覺的想到` → `後知後覺地想到`, and duplicated `開始` in `開始跟隨著那小劍的頻率開始持續震盪了`; repaired TW S2T artifacts `繫結` → `綁定` (*bind*) and `產生聯絡` → `產生聯繫` (*bond/link with you*). Harmonized `古拉塔斯` (3×) to `Gustala` (`古斯塔拉`). Added tooltips for the chapter-title *World of Tanks* meme `未能擊穿裝甲` and idioms `無地自容` and `無堅不摧`. Added term `龍嘯秘劍傳承` (*Dragon-Roar Secret Sword* Inheritance). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 198 repairs: repaired author/IME typos `並沒與` → `並沒有` (*did not*), `困惑地目光` → `困惑的目光`, `全身上投入` → `全身心投入` (*threw himself wholeheartedly*), missing `能量` in `有部分生命[能量]突然憑空消失`, missing `能` in `至少還[能]回收一點材料嘛` (*at least salvage a bit of material*), and `讓他帶你取出` → `讓他帶你出去` (*have him escort you out*); repaired TW S2T artifacts and variants `流轉迴圈` → `流轉循環` (*circulation cycle*), `支援` → `支持` (*supporting*), `儘可能` → `盡可能`, `彙報` → `匯報` (*report*), `訊息` → `消息` (*news*), and `公佈` → `公布` (*announced*). Harmonized `古拉塔斯` → `Gustala` (`古斯塔拉`). Added idiom tooltips for `幾次三番`, `生生不息`, `雲裡霧裡`, and `受寵若驚`. Added term `直傷型法器` (*Direct-Damage Artifact*) and updated `龍嘯秘劍傳承` (*Dragon-Roar Secret Sword* Inheritance) with its dual-use trump-card note. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 199 repairs: repaired author typo `還未無法接受` → `還無法接受` (extra `未`, *couldn't accept yet*), missing `程度` in `高到一定[程度]後` (*pushed too high*), homophone typo `於契約本身並不匹配` → `與契約本身並不匹配` (*out of proportion with the agreement itself*), and TW variants `彙報` → `匯報` (*reporting in* in heading and body). Harmonized `古拉塔斯` → `Gustala` (`古斯塔拉`). Added idiom/slang tooltips for `在商言商`, `敗人品`, `提了個醒`, and `七嘴八舌`. Updated `Abe` (`阿貝`) with his deputy captain title, scouting role, and extraordinary perception. Added term `神聖契約` (*Sacred Contract*) noting its synced rechargeability and breach-penalty purpose. No new named characters, locations, factions, spells, or sex reveals (Aidan has no gendered pronouns in the raw text).
+- Chapter 200 repairs: repaired author/IME typos `羅恩點點` → `羅恩點點頭` (missing `頭`, *Ron nodded*), `放下吧` → `放心吧` (homophone typo, *rest assured*), `交出莉雅的名字` → `叫出莉雅的名字` (homophone typo, *called out Leah's name*), missing `我` in `在我離開前告訴就行` (*just tell me before I leave*), and minor grammar slips `熱情的` → `熱情地` and `來的這麼快` → `來得這麼快`; repaired TW S2T artifacts and variants `支援` → `支持` (*supported*), `幹預` → `干預` (*interfere in*, homograph bug), `聯絡` → `聯繫` (*in contact with*), and `彙報` (4×) → `匯報` (*report*). Added idiom/slang tooltips for `好聚好散` and `蹭`. Harmonized narration to use `"Jason"` (not `"Uncle Jason"`). No new named characters, locations, factions, spells, ranks, or sex reveals.
