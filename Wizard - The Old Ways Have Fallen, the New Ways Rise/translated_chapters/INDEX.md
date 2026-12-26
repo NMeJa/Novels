@@ -208,3 +208,13 @@
 | [198_Chapter_198.md](198_Chapter_198.md) | Chapter 198: A Paradox in the Inheritance, a Trump Card (傳承中的矛盾之感、殺手鐧) |
 | [199_Chapter_199.md](199_Chapter_199.md) | Chapter 199: A Rechargeable Defensive Item, Reporting In (可充能防護道具、彙報) |
 | [200_Chapter_200.md](200_Chapter_200.md) | Chapter 200: An Independent Individual (獨立的個體) |
+| [201_Chapter_201.md](201_Chapter_201.md) | Chapter 201: Flying into a Rage, an Updated Code (勃然大怒、法典更新) |
+| [202_Chapter_202.md](202_Chapter_202.md) | Chapter 202: A Curse of Fate, a Change in Attitude (命運的詛咒、態度變化) |
+| [203_Chapter_203.md](203_Chapter_203.md) | Chapter 203: An Aura of Divinity, Upending His Worldview (神性氣息、顛覆認知) |
+| [204_Chapter_204.md](204_Chapter_204.md) | Chapter 204: Angmar's Inevitable End (安格瑪的必然結局) |
+| [205_Chapter_205.md](205_Chapter_205.md) | Chapter 205: The Helplessness of the Wise and Prophecies of Old (智者的無奈、前代預言) |
+| [206_Chapter_206.md](206_Chapter_206.md) | Chapter 206: The Tide of the Times and a Confrontation (大勢所趨、質問) |
+| [207_Chapter_207.md](207_Chapter_207.md) | Chapter 207: The Trial Is Set, Venturing Out Once More (定下試煉、再次外出) |
+| [208_Chapter_208.md](208_Chapter_208.md) | Chapter 208: Two Clean Victories—He Is Not Fighting Alone (兩戰皆勝、不是一個人在戰鬥) |
+| [209_Chapter_209.md](209_Chapter_209.md) | Chapter 209: Three Major Wilderness Threats and Troublesome Evil Spirits (野外三大威脅、難搞的邪靈) |
+| [210_Chapter_210.md](210_Chapter_210.md) | Chapter 210: Mutated Plants and Beacons (變異植物、信標) |
