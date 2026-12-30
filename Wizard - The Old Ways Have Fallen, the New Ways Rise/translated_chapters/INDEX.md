@@ -258,3 +258,33 @@
 | [248_Chapter_248.md](248_Chapter_248.md) | Chapter 248: Foss's Plan (福斯的計劃) |
 | [249_Chapter_249.md](249_Chapter_249.md) | Chapter 249: A Swift Kill and Stalling for Time (快速擊殺、拖延) |
 | [250_Chapter_250.md](250_Chapter_250.md) | Chapter 250: Four More, and a Strategic Redeployment (又來四頭、戰略轉進) |
+| [251_Chapter_251.md](251_Chapter_251.md) | Chapter 251: Frost Rays, and Four Squads Unite (寒冰射線、四隊會合) |
+| [252_Chapter_252.md](252_Chapter_252.md) | Chapter 252: Doppler Velocimetry (多普勒測速) |
+| [253_Chapter_253.md](253_Chapter_253.md) | Chapter 253: Different Circumstances (不同際遇) |
+| [254_Chapter_254.md](254_Chapter_254.md) | Chapter 254: Knight Sven (斯汶騎士) |
+| [255_Chapter_255.md](255_Chapter_255.md) | Chapter 255: The Silent Enemy (靜默的敵人) |
+| [256_Chapter_256.md](256_Chapter_256.md) | Chapter 256: Sharpening the Spear Before Battle (臨陣磨槍，不快也光) |
+| [257_Chapter_257.md](257_Chapter_257.md) | Chapter 257: Exchanging Potions, a New Addition (兌換藥劑、新品加入) |
+| [258_Chapter_258.md](258_Chapter_258.md) | Chapter 258: Speculations on Transcendent Armor (超凡防具的猜測) |
+| [259_Chapter_259.md](259_Chapter_259.md) | Chapter 259: Free of Charge and Resumable Inheritance (免費、斷點續傳) |
+| [260_Chapter_260.md](260_Chapter_260.md) | Chapter 260: Recalibrating the Life Seed and Supplies (生命種子重調、補給) |
+| [261_Chapter_261.md](261_Chapter_261.md) | Chapter 261: Power of the Divine Domain, Reaching the Ruins (神域之力、抵達遺蹟) |
+| [262_Chapter_262.md](262_Chapter_262.md) | Chapter 262: The Limits of Ground Speed, Splitting the Battlefield (陸地速度極限、分化戰場) |
+| [263_Chapter_263.md](263_Chapter_263.md) | Chapter 263: A Suicide Mission and the White Wolf Metamorphosed Beast (送死任務、白狼蛻變獸) |
+| [264_Chapter_264.md](264_Chapter_264.md) | Chapter 264: Force-Field Ability (力場能力) |
+| [265_Chapter_265.md](265_Chapter_265.md) | Chapter 265: Wiped Out in One Strike (一擊團滅) |
+| [266_Chapter_266.md](266_Chapter_266.md) | Chapter 266: Going All In and Regrets (下血本、後悔) |
+| [267_Chapter_267.md](267_Chapter_267.md) | Chapter 267: More Casualties and Oleg (再次減員、奧列格) |
+| [268_Chapter_268.md](268_Chapter_268.md) | Chapter 268: The Holy Light Will Not Reject You (聖光不會拒絕你) |
+| [269_Chapter_269.md](269_Chapter_269.md) | Chapter 269: Holy Light Enlightenment and the Only Salvation (聖光啟迪、唯一救贖) |
+| [270_Chapter_270.md](270_Chapter_270.md) | Chapter 270: From Passerby to Owner, and the Shift of Destiny (過客變主人、天命轉移) |
+| [271_Chapter_271.md](271_Chapter_271.md) | Chapter 271: Future Plans and a Prototype Bestowal (未來計劃、授記雛形) |
+| [272_Chapter_272.md](272_Chapter_272.md) | Chapter 272: A Tool for Spreading the Path (傳道利器) |
+| [273_Chapter_273.md](273_Chapter_273.md) | Chapter 273: Brotherhood of the Holy Light (聖光兄弟會) |
+| [274_Chapter_274.md](274_Chapter_274.md) | Chapter 274: A Streak of Idealism and a God's Gaze (理想主義底色、神的注視) |
+| [275_Chapter_275.md](275_Chapter_275.md) | Chapter 275: The Holy Light's Guidance and a Discovery in the Mist (聖光的指引、迷霧中的發現) |
+| [276_Chapter_276.md](276_Chapter_276.md) | Chapter 276: Negative-Pressure Vortices and Unfamiliar Soldiers (負壓漩渦、陌生士兵) |
+| [277_Chapter_277.md](277_Chapter_277.md) | Chapter 277: Stealing Heaven's Secrets and the Enemy's Identity (盜天機、敵人身份) |
+| [278_Chapter_278.md](278_Chapter_278.md) | Chapter 278: Infinite Resurrection (無限復活) |
+| [279_Chapter_279.md](279_Chapter_279.md) | Chapter 279: Holy Light Corrosion (聖光腐蝕) |
+| [280_Chapter_280.md](280_Chapter_280.md) | Chapter 280: Beyond the Program, Wearing Away the Essence (程式之外、消磨本質) |
