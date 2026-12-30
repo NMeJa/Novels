@@ -218,3 +218,43 @@
 | [208_Chapter_208.md](208_Chapter_208.md) | Chapter 208: Two Clean Victories—He Is Not Fighting Alone (兩戰皆勝、不是一個人在戰鬥) |
 | [209_Chapter_209.md](209_Chapter_209.md) | Chapter 209: Three Major Wilderness Threats and Troublesome Evil Spirits (野外三大威脅、難搞的邪靈) |
 | [210_Chapter_210.md](210_Chapter_210.md) | Chapter 210: Mutated Plants and Beacons (變異植物、信標) |
+| [211_Chapter_211.md](211_Chapter_211.md) | Chapter 211: An Object of Order and a Mysterious Withered Vine (秩序之屬、神秘枯藤) |
+| [212_Chapter_212.md](212_Chapter_212.md) | Chapter 212: The Essence of a Source of Chaos (混亂之源的本質) |
+| [213_Chapter_213.md](213_Chapter_213.md) | Chapter 213: The Might of the Power of Order (秩序之力的強大) |
+| [214_Chapter_214.md](214_Chapter_214.md) | Chapter 214: Crimson Mist Hills and the Dreaming Forest (紅霞丘陵、迷夢森林) |
+| [215_Chapter_215.md](215_Chapter_215.md) | Chapter 215: The Broken Beacon and the Dreaming Anomaly (殘破信標、迷夢異變) |
+| [216_Chapter_216.md](216_Chapter_216.md) | Chapter 216: A Hundred-Meter Blade and Trapped in a Strange Domain (百米長刀、陷入異域) |
+| [217_Chapter_217.md](217_Chapter_217.md) | Chapter 217: Accumulated Order and Searching for the Interface (秩序積累、尋找介面) |
+| [218_Chapter_218.md](218_Chapter_218.md) | Chapter 218: Alchemical Kindling and Heading for the Core (鍊金火種、前往核心) |
+| [219_Chapter_219.md](219_Chapter_219.md) | Chapter 219: Wastelander Warriors and First Clash (荒民戰士、初交手) |
+| [220_Chapter_220.md](220_Chapter_220.md) | Chapter 220: Primitive Transcendent Weapon and Wounds (原始超凡武器、受傷) |
+| [221_Chapter_221.md](221_Chapter_221.md) | Chapter 221: A Casualty, and Ron Joins the Fight (減員、羅恩加入戰鬥) |
+| [222_Chapter_222.md](222_Chapter_222.md) | Chapter 222: Pressing the Advantage, Isolated Without Aid (擴大戰果、孤立無援) |
+| [223_Chapter_223.md](223_Chapter_223.md) | Chapter 223: The Kill and the Barrier (斬殺、屏障) |
+| [224_Chapter_224.md](224_Chapter_224.md) | Chapter 224: Smoke Armor, Relentless (煙氣鎧甲、不依不饒) |
+| [225_Chapter_225.md](225_Chapter_225.md) | Chapter 225: A Probe, a Gamble (試探、冒險) |
+| [226_Chapter_226.md](226_Chapter_226.md) | Chapter 226: Splitting Up, Aberrant Beasts (分開、畸變獸) |
+| [227_Chapter_227.md](227_Chapter_227.md) | Chapter 227: Ominous Connections, Reuniting (不好的聯想、會合) |
+| [228_Chapter_228.md](228_Chapter_228.md) | Chapter 228: Outburst of Valor, a Gamble (勇毅爆發、賭) |
+| [229_Chapter_229.md](229_Chapter_229.md) | Chapter 229: Approaching the Altar, Blind to Friend and Foe (接近祭壇、敵我不分) |
+| [230_Chapter_230.md](230_Chapter_230.md) | Chapter 230: Slaying the Elder, Destroying the Altar (斬殺長老、破壞祭壇) |
+| [231_Chapter_231.md](231_Chapter_231.md) | Chapter 231: Mind as One, Breaking Open Space (意念合一、破開空間) |
+| [232_Chapter_232.md](232_Chapter_232.md) | Chapter 232: Leaving the Domain of Chaos (離開混亂之域) |
+| [233_Chapter_233.md](233_Chapter_233.md) | Chapter 233: Questioning at the Clock Tower (鐘樓問詢) |
+| [234_Chapter_234.md](234_Chapter_234.md) | Chapter 234: Moving the Operation Up (行動提前) |
+| [235_Chapter_235.md](235_Chapter_235.md) | Chapter 235: Spatial Structure (空間構造) |
+| [236_Chapter_236.md](236_Chapter_236.md) | Chapter 236: Arcane Pattern Experiment (秘紋實驗) |
+| [237_Chapter_237.md](237_Chapter_237.md) | Chapter 237: A New Sensory Dimension (新感知維度) |
+| [238_Chapter_238.md](238_Chapter_238.md) | Chapter 238: Conflict (衝突) |
+| [239_Chapter_239.md](239_Chapter_239.md) | Chapter 239: Thoughts of Leaving (去意) |
+| [240_Chapter_240.md](240_Chapter_240.md) | Chapter 240: Mustering and Patrol (集結、巡邏) |
+| [241_Chapter_241.md](241_Chapter_241.md) | Chapter 241: The Call of Order, and Breaking Through (秩序的呼喚、貫通) |
+| [242_Chapter_242.md](242_Chapter_242.md) | Chapter 242: Aberrant Beast Attack and Aberrant Overgrowth (畸變獸來襲、畸變增生) |
+| [243_Chapter_243.md](243_Chapter_243.md) | Chapter 243: Combat Form and an Ominous Guess (戰鬥形態、不好的猜測) |
+| [244_Chapter_244.md](244_Chapter_244.md) | Chapter 244: Relentless Assault and Shifting Bones (持續猛攻、骨骼移動) |
+| [245_Chapter_245.md](245_Chapter_245.md) | Chapter 245: The Kill and the Report (擊殺、匯報) |
+| [246_Chapter_246.md](246_Chapter_246.md) | Chapter 246: Dual Training (雙重訓練) |
+| [247_Chapter_247.md](247_Chapter_247.md) | Chapter 247: Night Raid by a Formidable Enemy (強敵夜襲) |
+| [248_Chapter_248.md](248_Chapter_248.md) | Chapter 248: Foss's Plan (福斯的計劃) |
+| [249_Chapter_249.md](249_Chapter_249.md) | Chapter 249: A Swift Kill and Stalling for Time (快速擊殺、拖延) |
+| [250_Chapter_250.md](250_Chapter_250.md) | Chapter 250: Four More, and a Strategic Redeployment (又來四頭、戰略轉進) |

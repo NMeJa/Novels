@@ -810,11 +810,11 @@ Chinese Name: 艾丹
 English Name (optional): 
 Sex: Unspecified
 Titles / Epithets: 
-Sect & Role: Knight of the Territory Guard (Sis Territory) riding in Monte's rescue party
+Sect & Role: Knight of the Territory Guard (Sis Territory); member of Monte's squad
 Aliases & Forms of Address: 
   - Called "Aidan" (艾丹) by Monte
-Relationships: Serves under/alongside Patrol Captain Monte during the extraction of Ron from the wheat field east of town in Ch. 163; tasked with sending word back up that Ron was retrieved and reporting the direction the transcendent creature fled.
-Speech Style & Personality: Not yet heard speaking directly.
+Relationships: Serves under Patrol Captain Monte; rode in the rescue party extracting Ron from the wheat field east of town in Ch. 163 and accompanies the squad into the Domain of Chaos in Ch. 219.
+Speech Style & Personality: Briefly speaks in surprise upon spotting light ahead in the Domain of Chaos (Ch. 219).
 ```
 
 ```yaml
@@ -940,11 +940,141 @@ Chinese Name: 伊戈爾
 English Name (optional): 
 Sex: Male (he/him)
 Titles / Epithets: 
-Sect & Role: Formal Knight of the Territory Guard (Sis Territory); primary attacker in Monte's squad
+Sect & Role: Mid-Rank Knight of the Territory Guard (Sis Territory); primary attacker in Monte's squad
 Aliases & Forms of Address: 
   - Called "Igor" (伊戈爾) by Monte and in narration
 Relationships: Serves in Monte's squad alongside Abe and Ron as the squad's other primary attacker besides Monte. Stronger than Jason in direct combat.
 Speech Style & Personality: Boisterous, rough-edged, and eager for a challenge; relishes the chance to spar with rising prodigies and keeps his fighting spirit high even in defeat.
+```
+
+```yaml
+Character Name: Kevin
+Chinese Name: 凱文
+English Name (optional): 
+Sex: Unspecified
+Titles / Epithets: 
+Sect & Role: Member of Monte's squad in the Territory Guard (Sis Territory) — deceased
+Aliases & Forms of Address: 
+  - Called "Kevin" (凱文) by Monte and in narration
+Relationships: Served in Monte's squad during the expedition into the Domain of Chaos inside the Dreaming Forest. Killed by the Wastelander warrior's greataxe in Chapter 221.
+Speech Style & Personality: Not heard speaking directly; cleaved in two before reacting to the berserk Wastelander warrior's reckless strike.
+```
+
+```yaml
+Character Name: Dadanai
+Chinese Name: 達達奈
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Wastelander Warrior guarding the altar inside the Dreaming Forest's Domain of Chaos
+Aliases & Forms of Address: 
+  - Called "Dadanai" (達達奈) in narration
+Relationships: Surviving Wastelander Warrior who stood by as his comrade was killed in Ch. 223; receives the Wastelander Elder's Smoke Armor in Ch. 224.
+Speech Style & Personality: Blunt, scornful, and battle-savvy. Dislikes relying on comrades, yet understands human Battle Formations well enough to ignore flankers and hunt the commander directly.
+```
+
+```yaml
+Character Name: Bran
+Chinese Name: 布蘭
+English Name (optional): 
+Sex: Unspecified
+Titles / Epithets: 
+Sect & Role: Member of Monte's squad in the Territory Guard (Sis Territory) — deceased
+Aliases & Forms of Address: 
+  - Called "Bran" (布蘭) by Monte and in narration
+Relationships: Served in Monte's squad during the expedition into the Domain of Chaos inside the Dreaming Forest. Killed by the Wastelander Warrior Dadanai in Chapter 227 while Ron was circling behind the altar.
+Speech Style & Personality: Not heard speaking directly; died suddenly without awareness or pain.
+```
+
+```yaml
+Character Name: Kanar
+Chinese Name: 迦納爾
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: 
+Sect & Role: Wastelander Warrior guarding the altar inside the Dreaming Forest's Domain of Chaos — deceased
+Aliases & Forms of Address: 
+  - Called "Kanar" (迦納爾) in narration (Ch. 228)
+Relationships: Fellow Wastelander Warrior alongside Dadanai; killed by Monte's squad in Chapter 223, after which his corpse was drained by the Wastelander Elder to forge Smoke Armor.
+Speech Style & Personality: Not named until after death in Chapter 228; Dadanai recalls his death cautiously during combat.
+```
+
+```yaml
+Character Name: Gianhamonos
+Chinese Name: 吉安哈摩諾斯
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Wastelander Elder (荒民長老)
+Sect & Role: Wastelander Elder overseeing blood-seeping altar rituals inside the Dreaming Forest's Domain of Chaos — deceased
+Aliases & Forms of Address: 
+  - Called out as "Gianhamonos" (吉安哈摩諾斯) by Dadanai (Ch. 229)
+Relationships: Elder presiding over the altar guarded by Dadanai and Kanar; forged Smoke Armor from Kanar's corpse (Ch. 224) and maintains the speed-dampening protective domain around the altar. Slain by Ron in Chapter 230.
+Speech Style & Personality: Not yet heard speaking directly; relies on his speed-dampening protective domain, which slows movement, sound, and air indiscriminately.
+```
+
+```yaml
+Character Name: Bing Dwen Dwen
+Chinese Name: 冰墩墩
+English Name (optional): 
+Sex: Unspecified
+Titles / Epithets: 
+Sect & Role: Extreme-cold transcendent creature contracted to Ron (symbiotic bond)
+Aliases & Forms of Address: 
+  - Named "Bing Dwen Dwen" (冰墩墩) by Ron after the 2022 Beijing Winter Olympics panda mascot (Ch. 237)
+Relationships: Bound to Ron via a Symbiotic Mark; assists Ron's Bloodline Awakening and cultivation of *Frost Body Protection* overnight in exchange for Life Energy.
+Speech Style & Personality: Resembles a fluffy flying guinea pig outside its extreme-cold state; playful, squeaky, and fond of whistling and tumbling across Ron's palm for extra Life Energy.
+```
+
+```yaml
+Character Name: Gal
+Chinese Name: 加爾
+English Name (optional): 
+Sex: Unspecified
+Titles / Epithets: 
+Sect & Role: Member of Monte's squad in the Territory Guard (Sis Territory)
+Aliases & Forms of Address: 
+  - Introduced as "Gal" (加爾) by Monte (Ch. 237)
+Relationships: Newly assigned replacement in Monte's squad alongside Ned following the squad's casualties in the Dreaming Forest. Senior to Ron in years of service.
+Speech Style & Personality: Polite and noticeably deferential upon learning Ron already advanced and joined Monte's squad ahead of them (Ch. 238).
+```
+
+```yaml
+Character Name: Ned
+Chinese Name: 耐德
+English Name (optional): 
+Sex: Unspecified
+Titles / Epithets: 
+Sect & Role: Member of Monte's squad in the Territory Guard (Sis Territory)
+Aliases & Forms of Address: 
+  - Introduced as "Ned" (耐德) by Monte (Ch. 237)
+Relationships: Newly assigned replacement in Monte's squad alongside Gal following the squad's casualties in the Dreaming Forest. Senior to Ron in years of service.
+Speech Style & Personality: Polite and noticeably deferential upon learning Ron already advanced and joined Monte's squad ahead of them (Ch. 238).
+```
+
+```yaml
+Character Name: Elder Tam
+Chinese Name: 塔姆長老
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Wastelander Elder (荒民長老)
+Sect & Role: Wastelander Elder collaborating uneasily with Bishop Ionel at the ruined hall south of Gnarlwood Forest
+Aliases & Forms of Address: 
+  - Addressed as "Elder Tam" (塔姆長老) by Bishop Ionel (Ch. 238)
+Relationships: Leads seven or eight Wastelanders (alongside another unnamed elder) tasked with shaping a Divine Domain for Bishop Ionel. Wields an iron staff hung with an infant's skull.
+Speech Style & Personality: Volatile, blustering, and quick to demand compensation when his tribesmen are killed; noticeably curbs his arrogance upon seeing Ionel's two giant wolves.
+```
+
+```yaml
+Character Name: Eugene
+Chinese Name: 尤金
+English Name (optional): 
+Sex: Male (he/him)
+Titles / Epithets: Captain (隊長)
+Sect & Role: Squad captain in the Territory Guard (Sis Territory); leads Eugene's squad (`尤金小隊`)
+Aliases & Forms of Address: 
+  - Called "Eugene" (尤金) by Monte (Ch. 246)
+Relationships: Takes over night-watch duty from dusk until the early hours at the Third Column's temporary camp in the Ruins Forest when Monte's squad rotates off patrol (Ch. 246). Fights alongside Monte's squad during the night raid in Ch. 248 (sex confirmed as Male via `他`).
+Speech Style & Personality: Pragmatic and vigilant; would rather face two Aberrant Beasts head-on than let an unseen enemy profit from the shadows (Ch. 248).
 ```
 
 ## 2. Locations & Factions (地點與勢力)
@@ -1263,6 +1393,38 @@ Type: Commercial Alliance / Faction
 Notes: Former holder of the territory now occupied by the Kingdom of Crete. Sold or ceded that land to the Cretan royal family during Crete's independence, prompting the Malin Merchant Guild to relocate to the Kingdom of Helius.
 ```
 
+```yaml
+Location Name: Crimson Mist Hills
+Location Chinese Name: 紅霞丘陵
+Location English Name (optional): 
+Type: Region / Landmark
+Notes: Hilly terrain east of Sis Territory. Relatively safe outside clear mornings, but at dawn on sunny days rising mist scatters a dreamlike crimson glow across the sky—lethal miasma formed by a Source of Chaos merging with ancient local vapors (Ch. 214).
+```
+
+```yaml
+Location Name: Dreaming Forest
+Location Chinese Name: 迷夢森林
+Location English Name (optional): 
+Type: Forest / Hazardous Region
+Notes: Dangerous forest lying south of the Crimson Mist Hills (southeast of Sis Territory), capable of luring travelers deep inside at any hour until they vanish without a trace. Suspected of harboring a Domain of Chaos or an unusual Source of Chaos at its core; Sis Territory rings its perimeter with Beacons to monitor it and slow its expansion via the Power of Order (Ch. 214).
+```
+
+```yaml
+Location Name: Evil Spirit Mine
+Location Chinese Name: 邪靈礦坑
+Location English Name (optional): 
+Type: Mine / Hazardous Region
+Notes: Charted hazardous zone northwest of Sis Territory constantly haunted by Evil Spirits. None of the Evil Spirits there possess intelligence, so they dare not approach Sis Territory—otherwise it might pose the greatest threat of all surrounding hazardous zones (Ch. 215).
+```
+
+```yaml
+Location Name: Ruins Forest
+Location Chinese Name: 遺蹟森林
+Location English Name (optional): 
+Type: Forest / Hazardous Region
+Notes: Ordinary woodland lying between the southern edge of Gnarlwood Forest and the wizard ruins. Unlike Gnarlwood Forest's gnarled, net-woven branches, it poses little physical obstacle to knights or ordinary travelers, making ambush possible from any direction. Sis Territory establishes a temporary forward camp at its northern edge (Ch. 241).
+```
+
 ## 3. Magic System, Runes & Worldbuilding Terms (超凡體系與專有名詞)
 
 ### Core Concepts & Paths
@@ -1522,9 +1684,22 @@ Notes: Former holder of the territory now occupied by the Kingdom of Crete. Sold
 | 血脈詛咒 | Bloodline Curse | Hereditary backlash afflicting the Lord of Sis's bloodline; grants transcendent power early at the cost of progressive physical torment and shortened lifespan unless the bearer advances to Great Knight (Ch. 202). |
 | 秩序陣營 | Order Faction | Collective camp of human nations and orderly civilizations standing in opposition to the Chaos Faction (Ch. 205). |
 | 信標任務 | Beacon Mission | Enduring daily mission for Formal Knights of the Territory Guard: carrying specially made beacons to designated sites outside Sis Territory (at least sixteen on Ron's first outing) to extend territorial order slightly outward and lay groundwork for future expansion (Ch. 209). |
-| 信標 | Beacon | Specially crafted marker placed beyond a territory's borders to slightly extend territorial order ahead of road construction and formal expansion (Ch. 209). Takes the form of a finely crafted, half-arm-long iron miniature of a clock tower (Ch. 210). |
+| 信標 | Beacon | Specially crafted marker placed beyond a territory's borders to slightly extend territorial order ahead of road construction and formal expansion (Ch. 209). Takes the form of a finely crafted, half-arm-long iron miniature of a clock tower (Ch. 210). Originally used Kingdom Gold Coins before switching to refined-iron landmark models to cut costs; lasts roughly half a month without territorial order support, or over a year for the beacons closest to the territory (Ch. 211). |
+| 秩序之物 | Object of Order | Term for any object imbued with the Power of Order and processed by civilization (such as Kingdom Gold Coins or iron miniature models of the Central Clock Tower) that qualifies to serve as a Beacon (Ch. 211). |
 | 巡視清理任務 | Patrol-and-Clearing Mission | Ongoing mission category pushing Formal Knights' patrol zone outside territorial borders, adding the duty of clearing out anything in the surrounding wilds that might threaten Sis Territory (Ch. 209). |
 | 超凡異獸 | Transcendent Aberrant Beast | Rare, innately intelligent transcendent beasts encountered in the wilderness (one of the three major wilderness threats alongside Wastelanders); common during Sis Territory's early settlement, now sometimes unseen for decades (Ch. 209). |
+| 秩序之光 | Light of Order | Concentrated light formed by Transcendent Patterns on a Transcendent Weapon; capable of clashing with and breaking down the chaotic essence of a Source of Chaos at the arcane-pattern level, though doing so accelerates wear on the weapon (Ch. 212). |
+| 龍嘯之力 | Dragon-Roar Force | Transcendent vibrational force unleashed by a Dragon-Roar Secret Sword; virtually unstoppable against physical matter such as withered-vine Sources of Chaos (Ch. 213). |
+| 鍊金火種 | Alchemical Kindling | Specialized fire-starter composed of tiny pellets slightly smaller than grains of rice stored in a potion vial; ignites via sharp percussion (e.g., striking with the flat of a blade) to light processed torches inside a Domain of Chaos (Ch. 218). |
+| 荒民戰士 | Wastelander Warrior | True Wastelander combatant tempered in blood and fire (distinct from puppet-warriors force-grown with evil sorcery). Possesses matted brown hair, beast-like transcendent instincts, immense strength exceeding a Mid-Rank Knight's, and skin impervious to ordinary weapons (Ch. 219). |
+| 荒民長老 | Wastelander Elder | Elder of the Wastelanders who oversees blood-seeping altar rituals inside a Domain of Chaos, guarded by Wastelander Warriors (Ch. 219). Sex: Male (`he/him`, confirmed by `他` in Ch. 224). Named Gianhamonos (`吉安哈摩諾斯`) in Ch. 229. |
+| 原始超凡武器 | Primitive Transcendent Weapon | Crude weapon hewn from natural transcendent materials (e.g., the Wastelander warrior's greataxe). Matches civilized Transcendent Weapons in material durability without possessing their active transcendent abilities (Ch. 220). |
+| 煙氣鎧甲 | Smoke Armor | Protective black-smoke armor forged by the Wastelander Elder's secret art in Ch. 224 after draining a fallen Wastelander warrior's corpse to dry bones; its wisps merge with the surrounding darkness and pull back together after being struck by a Transcendent Weapon. |
+| 勇毅爆發 | Outburst of Valor | Short-lived surge technique used by Wastelander Warriors (e.g., Dadanai in Ch. 228) driven by Pollution Patterns rather than an ordered protective spell. Grants a burst of speed and force for roughly a single decisive wave, then erodes the user and leaves them weakened. |
+| 意念合一 | Unity of Mind and Will | Mid-Rank Knight training focus and key threshold for advancing to High-Rank Knight (Ch. 231). Pairing focused intent with sufficient Power of Order and clear memory of the outside world enables tearing open and exiting a Domain of Chaos. |
+| 神域 | Divine Domain | Term used by Bishop Ionel and Elder Tam's Wastelanders for the domain the Wastelanders were tasked with shaping under Ionel's plan before launching their attack (Ch. 238). |
+| 迷霧世界 | Mist World | Term for a true, permanent Domain of Chaos such as the one at the core of the Dreaming Forest, contrasted with temporary domains created by drawing on its power with evil sorcery (Ch. 248). |
+| 秩序之陣 | Formation of Order | Defensive military formation of more than ten Quasi-Knights; unsuitable for fighting a single enemy directly, yet provides the strongest Order protection and prevents morale collapse outside territorial borders (Ch. 248). |
 
 ## 4. Formatting & S2T Repair Notes (排版與繁簡修正備忘)
 
@@ -1779,3 +1954,43 @@ Speech Style & Personality: Plain, humble, earnest, and compassionate; uncomfort
 - Chapter 208 repairs: repaired author/IME typos `楞了一樣` → `愣了一下` (*froze for a beat*), `展示來一下` → `展示了一下` (*briefly traced out*), Simplified leak `巨大沖擊` → `衝擊` (*heavy impact*), `憑心而論` → `平心而論` (*honestly speaking*), homophone typo `兩個傑森練手` → `聯手` (*two Jasons teaming up*), missing `上` in `實際[上]`, and TW variants `藉由` and `瞭解` → `了解`; preserved Ron's programmer term `程式` (`Pattern Program`). Harmonized narration to use `"Jason"` (not `"Uncle Jason"`). Stripped `【】` around `寒冰護體` (*Frost Body Protection*, italicized). Added idiom/slang/catchphrase tooltips for `看熱鬧不嫌事大`, `躍躍欲試`, `趕盡殺絕`, `攻敵必救`, `點到為止`, `開掛`, `輸得並不冤`, and `不是一個人在戰鬥` (famous Chinese sports-commentary catchphrase echoed in the title and final line). Added character `Igor` (`伊戈爾`, male; confirmed by repeated `他` in raw text). No new locations, factions, spells, or ranks.
 - Chapter 209 repairs: repaired author/IME homophone typos `贏得那麼痛苦` → `贏得那麼痛快` (*win that easily/cleanly*), `這會兒這忙著` → `這會兒正忙著` (*was busy*), grammar slip `浮誇的尬笑兩聲` → `浮誇地尬笑兩聲`, `怎麼過了的了` → `怎麼過的了` (extra `了`), `還差詳細瞭解過` → `還詳細了解過` (extra `差`), and `定居一定形成的部落` → `定居一地形成的部落` (homophone typo echoing `定居一地` in the prior line); repaired TW variants `瞭解` (2×) → `了解`, `彙報` (2×) → `匯報` (*report*), `儘可能` → `盡可能`, and `牴觸` → `抵觸`; harmonized `超凡異獸` / `異獸` as *Transcendent Aberrant Beasts* and `荒野之民` as *Wastelanders*. Kept Monte's unnamed squadmates gender-neutral (no gendered pronouns in raw text). Added idiom/colloquial tooltips for `苦瓜臉` (*long, miserable face*) and `不夠人家打的`. Added terms `信標任務` (*Beacon Mission*), `信標` (*Beacon*), `巡視清理任務` (*Patrol-and-Clearing Mission*), and `超凡異獸` (*Transcendent Aberrant Beast*). No new named characters, locations, factions, spells, ranks, or sex reveals.
 - Chapter 210 repairs: repaired author/IME homophone typos `領導衛隊` → `領地衛隊` (*Territory Guard*), `並有領地衛隊不同成員共同完成` → `並由` (*shared among different members of the Territory Guard*), `最後再叫你一個技巧` → `教你` (*teach you one last trick*), and `超遠感官作用` → `超越感官作用` (*beyond ordinary senses*); repaired TW S2T artifacts and variants `大機率` → `大概率` (*most likely*), `型別` → `類型` (*types*), `想像` → `想象` (*imagine*), and `藉助` → `借助` (*using*). Added idiom tooltips for `九死一生` (*brush with near-certain death*) and `春秋大夢` (*pipe dream*). Updated `信標` (*Beacon*) with its miniature iron clock-tower appearance. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 211 repairs: repaired author/IME typos `一開始的用什麼` → `一開始用什麼` (extra `的`), `花點實在打造一下` → `花點時間打造一下` (*spend a bit of time forging them*), `從未有哪一個` → `從未有哪一刻` (*never in a single moment*), measure-word slip `那個大樹` → `那棵大樹` (*that massive tree*), and Simplified leak `准備` → `準備`; repaired TW S2T artifacts and variants `支援` (2×) → `支持` (*support* from the territory's order), `座標` → `坐標` (*coordinates*), and `資訊` → `信息` (*sensory input/information*). Added idiom tooltips for `天賦異稟` and `望而卻步`. Added term `秩序之物` (*Object of Order*) and expanded `信標` (*Beacon*) with its origin and lifespan details. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 212 repairs: repaired TW S2T/computing artifacts `剪下力` → `剪切力` (*shear force*), `不可導函式` → `不可導函數` (*nowhere-differentiable function*), and TW variant `瞭解` (5×) → `了解`; repaired author/IME typos `嘗試嘗試著` (duplicated `嘗試`), `很順利的切斷` → `很順利地切斷` (`的` → `地`), `向那枯藤戰去` → `斬去` (*slashed toward*), `下一件` → `下一劍` (*next stroke*), `反應` → `反映` (*reflected*), `深處` (2×) → `身處` (*immersed in*), `毫無規律可以` → `毫無規律可言` (*no discernible pattern*), `打不算` → `算不上` (*nowhere close to*), `其加本質` → `其更加本質` (*deeper, more fundamental*), `實際` → `實際上`, and `用了次` → `用了一次`; harmonized author slip `地球上的` → `Blue Star`. Added idiom tooltip for `兩眼摸黑`. Added term `秩序之光` (*Light of Order*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 213 repairs: repaired author concept slips `徹底消滅秩序之源` → `混亂之源` (*Source of Chaos*) and `誕生新的秩序之源` → `混亂之源` (*a new Source of Chaos*); repaired author/IME typos `又相當一部分` → `有相當一部分` (*a considerable share*), `最三個信標` → `第三個信標` (*the third Beacon*), Simplified leak `准備` → `準備`, and TW S2T artifact `機率` → `概率` (*chance*); harmonized author slip `地球上的` → `Blue Star` and `古拉塔斯劍術研究會` → `Gustala Swordsmanship Research Society`. Added idiom/colloquial tooltips for `拿喬`, `不成氣候`, and `扳回一場`. Added term `龍嘯之力` (*Dragon-Roar Force*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 214 repairs: repaired author/IME homophone typos `在安放十三枚` → `再安放` (*thirteen more*), `沒有什麼意義` → `異議` (*no objection*), `防範起擴張` → `防範其擴張` (*guard against its expansion*), `類似的特效` → `特性` (*similar trait*), and `排出大量探索者` → `派出` (*send out a large wave of explorers*); repaired extra `的` in `不一定的是畸變`, minor `的` → `地` in `很好的回答了`, and duplicated intensifier `並不十分非常滿意` (*wasn't entirely satisfied*); repaired TW S2T artifacts and variants `座標` → `坐標` (*coordinates*), `儘量` → `盡量`, `物件` → `對象` (*assimilated subject*), `剷除` → `鏟除` (*wipe out*), and `洩露` → `泄露` (*leaking*). Stripped `【】` around `秩序-混亂` (*order-chaos structure*). Added idiom tooltip for `十死無生`. Added locations `Crimson Mist Hills` (`紅霞丘陵`) and `Dreaming Forest` (`迷夢森林`). No new named characters, factions, spells, ranks, or sex reveals.
+- Chapter 215 repairs: repaired author/IME typos `全少了` → `全燒了` (*burned it to the ground*), `清剿野外學識` → `請教` (*learning wilderness lore*), name typo `阿本` → `阿貝` (*Abe*), and location typo `迷茫森林` → `迷夢森林` (*Dreaming Forest*); repaired TW S2T artifact `大機率` → `大概率` (*most likely*) and TW variant `瞭解` → `了解`. Added idiom/colloquial tooltips for `措手不及`, `凡事就怕認真`, and `順手宰了`. Added location `Evil Spirit Mine` (`邪靈礦坑`). No new named characters, factions, spells, ranks, or sex reveals.
+- Chapter 216 repairs: repaired author/IME typos `地平線一下` → `地平線以下` (*below the horizon*), `沒必要再做多餘的時` → `沒必要再做多餘的事` (*no point wasting time on anything extra*), duplicated `損` in `損損毀信標` (*wrecked Beacon*), `原型` → `原形` (*original shape/beyond recognition*), `懸臂` → `旋臂` (*spiral arm* extending from the whirlpool), `依然發出了警報` → `已然發出了警報` (*Abe had already raised the alarm*), and Simplified leak `准備` → `準備` (*about to*); repaired TW S2T homograph/variants `週圍` → `周圍` (*nearby*) and `彙報` → `匯報` (*report*). Added cultural/meme/idiom tooltips for `君子不立危牆之下` (*Mencius*), `四十米的大刀` (*forty-meter blade* internet meme), and `十死無生`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 217 repairs: repaired author/IME typos `用上心頭` → `湧上心頭` (*surged up in his chest*), `蒙特甚至混亂之域的這些特性` → `深知` (*knew all too well*), `不顧怎麼說` → `不管怎麼說` (*either way*), and missing pronoun `他` in `或許[他]不敢在這樣的環境下抽離意識` (*he might not dare withdraw his consciousness*); repaired TW S2T artifacts and variants `大機率` (5×) → `大概率` (*almost certainly / very likely*), `剋制` → `克制`, `儘可能` → `盡可能`, and `瞭解` (2×) → `了解`. Preserved `介面` (*interface*, S2T of `接口`/`界面`) as Ron's explicit programmer metaphor (stripped `【】`). Added idiom tooltips for `責無旁貸`, `自求多福`, and `不了了之`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 218 repairs: repaired author/IME homophone typos `反應在混亂之域當中` → `反映` (*reflected inside the Domain of Chaos*), `也不用的要求` → `也有不同的要求` (*different requirements*), `措成的細繩` → `搓成的細繩` (*twine twisted from grass stems*), `還將瓶子放回皮兜` → `便將` (*tucked the vial back into the pouch*), `阿貝所的方向` → `阿貝所指的方向` (missing `指`, *where Abe's pointing*), `依然找不出` → `已然找不出` (*no longer remained*), and grammar slip `多的可怕` → `多得可怕` (*terrifying*); repaired TW S2T artifacts and homograph bugs `釋出命令` → `發布/下達命令` (*issue an order*), `指明瞭` → `指明了` (*pointed toward*), and `汙染秘紋迴圈` → `循環` (*looping circuit of Pollution Patterns*). Preserved `通訊協議` (*'communication protocol'*) and *control interface* as Ron's programmer metaphors. Added term `鍊金火種` (*Alchemical Kindling*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 219 repairs: repaired author/IME typos `混亂之地` (2×, lines 3–5) → `混亂之域` (*Domain of Chaos*), missing `在` in `出現[在]迷夢森林深處`, grammar slip `疑惑地目光` → `疑惑的目光`, `但從力量的角度看` → `單從力量的角度看` (*in sheer physical strength alone*), `本就沉著的心` → `沉重的心` (*already heavy heart*), extra `的` in `發揮的空間的`, `絲毫不看小覷對方` → `絲毫不敢小覷對方` (*didn't dare underestimate him*), and `必須` → `必需` (*strict necessity*); repaired TW S2T artifacts and homograph bugs `一齣` (author typo `一出` → S2T `一齣`) → `一處` (*an altar*) and `資訊` → `信息` (*information/detail*). Added idiom tooltip for `給情人抓癢一樣` (*tickling a lover*). Added terms `荒民戰士` (*Wastelander Warrior*) and `荒民長老` (*Wastelander Elder*). Updated `Aidan` (`艾丹`, sex still unspecified) to note squad membership and brief speech; kept the unnamed Wastelander Elder gender-neutral; no new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 220 repairs: repaired author/IME homophone typos `有一次閃避過後` → `又一次閃避過後` (*after dodging yet another blow*), `伸出混亂之域` → `身處混亂之域` (*inside a Domain of Chaos*), `不需要多少什麼` → `不需要多說什麼` (*no further words were needed*), `沒有任何彷彿的左胸` → `沒有任何防護的左胸` (*unguarded left chest*), `更多劍枝落到傷口` → `更多劍刃落到傷口` (*more sword edges*), measure-word typo `僅憑一隻巨斧` → `一柄/一把巨斧` (*with only one greataxe*), grammar slips `一味的` (2×) → `一味地`, and redundant `在` in `給在對方胸口上來一下`. Added idiom tooltip for `水潑不進` (*impenetrable barrier*). Added term `原始超凡武器` (*Primitive Transcendent Weapon*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 221 repairs: repaired author/IME homophone typos `這是` → `這時` (*by then*), duplicated `當然`, `隨機` → `隨即` (*immediately*), `直至` (2×) → `直指` (*straight for*), `一起` → `一切` (*this whole brutal struggle*), missing `與` in `或許是[與]特殊的本體狀態有關`, missing period after `叫了一聲`, and `偷冷一擊` → *blindside strike*; repaired TW S2T artifacts and homograph/variant bugs `闢至左腹` → `劈至左腹` (*cleaved*), `儲存` → `保存` (*carrying/storing*), `儘快` → `盡快` (*fast*), `資料` → `數據` (*data*), `引數` → `參數` (*parameters*), and `揹` → `背` (*his back*); harmonized author slip `地球` → `Blue Star` and `中階騎士` → `Mid-Rank Knights`. Added cultural/slang tooltips for `魔道` (*unorthodox dark arts*) and `老六` (*sneaky bastard lying in wait*). Added character `Kevin` (`凱文`, sex unspecified; killed in Ch. 221) and updated `Igor` (`伊戈爾`) as a Mid-Rank Knight. No new locations, factions, spells, ranks, or sex reveals.
+- Chapter 222 repairs: repaired author/IME homophone typos `荒民戰勝` → `荒民戰士` (*Wastelander warrior*), `所產的力量虛弱` → `所產生的力量虛弱` (missing `生`), `降對方` → `將對方` (*finish him*), duplicated/garbled `結局就能就要悲催了` → *their ending would be grim indeed*, `但以純粹的身體力量來看` → `單以純粹的身體力量來看` (echoing Ch. 219's `但從` → `單從`, *in sheer physical strength*), extra `下` in `眼下這種情況下`, missing verb in `所情緒` (*raw emotion laced through the cry*), `逃亡祭壇方向` → `逃往祭壇方向` (*flee toward the altar*), and `本就一件破爛不堪的胸口` → `本就已經破爛不堪的胸口` (*already-shredded chest*); repaired TW S2T artifacts and variants `侷促` → `局促`, `分佈` → `分布`, `視窗` → `窗口` (*window* of opportunity), `訊號` → `信號` (*signal*), and `溼潤` → `濕潤` (*slick*); harmonized `中階騎士` → `Mid-Rank Knights`. Added idiom/term tooltips for `最下乘`, `可一不可二`, and `觸他黴頭`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 223 repairs: repaired author/IME typos `毫無防護[的]脖頸` (missing `的`), half-width punctuation in `“投矛!”`, `只這種程度的攻擊` → `只是這種程度的攻擊` (*an attack that weak*), homophone typo `用身體當下這記攻擊` → `擋下` (*take/block the blow*), homophone typo `裝在了某種屏障之上` → `撞` (*striking a barrier*), and homophone typo `前途一邊光明` → `一片` (*a bright future ahead*); repaired TW S2T artifacts and variants `大機率` (3×) → `大概率` (*very likely*) and `臺階` → `台階` (*steps*). Stripped `【】` around `寒冰護體` (*Frost Body Protection*, italicized). Added slang/reference tooltips for `爆種`, `仇恨` (*aggro*), and `AT力場` (*'AT Field'*). Kept the unnamed Wastelander Elder gender-neutral; no new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 224 repairs: repaired author/IME homophone typos `外援不斷向外擴散` → `外緣` (*outer edge*), `掛在羅恩臉上` → `刮` (*scraped/stung across Ron's face*), `啟動重複之前戰術` → `企圖` (*trying to replay that tactic*), and `接著斧勢` → `藉著斧勢` (*rode the axe's momentum*); repaired missing `有` in `他又[有]什麼可怕的呢` (*what was there to be afraid of?*) and missing `人` in `其他[人]也只能`; repaired TW S2T artifacts and variants `臺階` → `台階` (*steps*) and `大機率` → `大概率` (*almost always*); harmonized `中階騎士` → `Mid-Rank Knights`. Added idiom tooltips for `暫避鋒芒` and `左支右絀`. Added character `Dadanai` (`達達奈`, male; confirmed by repeated `他` in raw text) and term `煙氣鎧甲` (*Smoke Armor*). Sex reveal: updated `荒民長老` (*Wastelander Elder*) to Male (`he/him`, confirmed by `不見他有任何起身的動作` in raw Ch. 224). No new locations, factions, spells, or ranks.
+- Chapter 225 repairs: repaired author/IME homophone typos `一快小石子` → `一塊小石子` (*a small pebble*), `一旦脫離戰爭` → `一旦脫離戰陣` (*once he stepped outside the Battle Formation*), `一把撤出一個護符` → `一把扯出` (*yanked out a talisman*), and `這是這戰術` → `只是這戰術` (*only, to Ron, the plan...*); repaired Simplified leak `划著` → `劃著` (*arcing*); repaired TW S2T variants `丟擲` → `扔出/拋出` (*tossed*), `迴歸` → `回歸` (*back into*), and `儘快` → `盡快` (*as fast as you can*); harmonized `中階騎士` → `Mid-Rank Knight`. Added idiom/slang tooltips for `犯渾`, `長話短說`, and `莽出去`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 226 repairs: repaired author/IME typos `大地也只能看到眼前的一點異色` → `大抵` (*at best / probably could only see*), missing `上` in `實際[上]並不會有多麼危險` and `其身[上]蔓延出的`, and grammar slips `更準確的說` → `更準確地說` and stray `下` in `盡力讓自己不去想蒙特那邊的情況下`; repaired TW S2T artifacts and variants `大機率` (2×) → `大概率` (*almost certainly / strong chance*), `想像` → `想象`, `藉助` → `借助`, `悽慘` → `淒慘`, `執行` → `運行` (*execute/run*, preserved in Ron's programmer voice), `儲存` → `保存` (*store*), `連結` → `連接` (*linked*), `迴圈` → `循環` (*internal loops*), `彙報` → `匯報` (*report*), and `叢集` → `集群` (*clusters*). Stripped `【】` around `寒冰護體` (*Frost Body Protection*, italicized). Added phrase/idiom tooltips for `窺見到了敵人的底細` and `活蹦亂跳`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 227 repairs: repaired author/IME typos `從未有出現過` → `從未出現過` (extra `有`), `一味的逃跑` → `一味地逃跑`, `有一次險之又險地避開` → `又一次險之又險地避開` (*another lethal swing*), `也不定能堅持多久呢` → `也不一定能堅持多久呢` (missing `一`), and pronoun slip `更需要他` → `更需要它` (*it*, referring to the talisman); repaired Simplified leak `准備` → `準備` and TW S2T artifacts and variants `藉助` (2×) → `借助`, `聯絡` (3×) → `聯繫` (*connection/ties*), `儘快` → `盡快`, `叢集` → `集群` (*clusters*), `訊號` → `信號` (*signal*), and `想像` → `想象`. Added idiom tooltips for `驚鴻一瞥`, `牛鬼蛇神`, and `好事多磨`. Added character `Bran` (`布蘭`, sex unspecified; killed in Ch. 227). No new locations, factions, spells, ranks, or sex reveals.
+- Chapter 228 repairs: repaired author/IME typos `臨時前` → `臨死前` (*just before dying*), `壓上一切` → `押上一切` (*stake everything*), `肯定不得到` → `肯定得不到` (*still wouldn't get*), `想著敵人最多的方向` → `向著敵人最多的方向` (*toward the thickest cluster of enemies*), `又怎麼可能不會其餘隊員的安危多幾份警惕` → `不對...多幾分` (*not watch...*), `甚至可能是致命` → missing `傷` (*fatal wound*), `接著側向的一點反作用裡` → `藉著...反作用力` (*rode the sideways recoil*), and TW S2T artifacts and variants `揹負` → `背負`, `大機率` → `大概率` (*almost certainly*), `儲存` → `保存` (*protect/preserve*), `劃不划算` → `划不划算` (*worth it*), `支援` → `支持` (*support/sustain*), and `儘可能` → `盡可能`. Added idiom/term tooltips for `有一個算一個`, `陽謀`, and `一鍋端`. Added character `Kanar` (`迦納爾`, male — confirmed by `壯漢` in Ch. 219 and `他` in Ch. 223; deceased Wastelander Warrior killed in Ch. 223) and term `勇毅爆發` (*Outburst of Valor*). No new locations, factions, spells, ranks, or sex reveals.
+- Chapter 229 repairs: repaired author/IME typos `超祭壇方向` → `朝祭壇方向` (*toward the altar*), `最後一擊殺招` → `最後一記殺招` (*one last trump card*), `不顧一切的衝回來` → `不顧一切地衝回來`, `非常用力的吸氣` → `非常用力地吸氣`, `將至臨界點以下` → `降至臨界點以下` (*dropped below the threshold*), missing negation in `從一開始就[不]應該放任他們殺死之前那個荒民戰士` (*shouldn't have let them kill that first Wastelander warrior*), and Simplified leak `对方几乎` → `對方幾乎`; repaired TW S2T artifacts and variants `訊息` → `消息` (*good news*), `遠端武器` (2×) → `遠程武器` (*ranged weapons*), `物件` → `對象` (*target/vessel*), `臺階` (4×) → `台階` (*steps*), `不分型別` → `不分類型` (*didn't discriminate by type*), and `即時` → `實時` (*real-time*). Added idiom tooltips for `攻敵必救`, `瞻前顧後`, `刀山火海`, and `得不償失`. Added character `Gianhamonos` (`吉安哈摩諾斯`, male — Wastelander Elder `荒民長老` confirmed male by `他` in Ch. 224) and cross-referenced him in the `荒民長老` term entry. No new locations, factions, spells, ranks, or sex reveals.
+- Chapter 230 repairs: repaired author/IME homophone typos `否則證明對上的話` → `否則正面對上的話` (*in a head-on clash*), `依然激發` → `已然激發` (*already engaged/activated*), `碗裝凹坑` → `碗狀凹坑` (*bowl-shaped hollow*), `羅恩也並非發現` → `羅恩也並未發現` (*didn't notice*), missing `上` in `實際[上]大多數情況下`, duplicated `這` in `這這麼離奇的現象`, and missing verb in `高頻震盪的劍尖[切割/切開]對方骨骼的聲音` (*the high-frequency vibrating tip slicing clean through bone*); repaired TW S2T variants `臺階` → `台階` (*steps*) and `即時` → `實時/即時` (*on the fly*). Added idiom tooltips for `活蹦亂跳` and `浮出水面`. Kept `Dragon-Roar Secret Sword` plain as a weapon and italicized `*Smoke Armor*` as a spell. Updated `Gianhamonos` (`吉安哈摩諾斯`) to deceased after Ron slew him in Ch. 230. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 231 repairs: repaired author/IME typos `自由有多痛苦` → `自由有多痛快` (*how exhilarating freedom felt*, echoing Ch. 209's `痛苦`/`痛快` slip), `收刮戰利品` → `搜刮戰利品` (*looting the spoils*), `主動破開空間立刻` → `主動破開空間離開` (*leaving proactively*), `但去前提是` → `但其前提是` (*the catch/prerequisite*), extra `了` in `用身體合力的凝聚了來引導`, missing `的` in `仍未完全停下[的]儀式`, and missing `上` in `實際[上]`; repaired TW S2T artifacts and homograph/variant bugs `機率` → `概率` (*odds*), `訓練專案` → `訓練項目` (*training curriculum*), `出現瞭` → `出現了` (*rippled*), `彙報` → `匯報` (*reported*), and `暗歎` → `暗嘆`. Harmonized `中階騎士` → `Mid-Rank Knight`. Added idiom/slang tooltips for `不作二想` and `腦殼疼`. Added term `意念合一` (*Unity of Mind and Will*). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 232 repairs: repaired author/IME typos `就想在進階騎士之前` → `就像在進階騎士之前` (*just as*), `侵到近前` → `欺到近前` (*closing the distance*), `破空空間` → `破開空間` (*tear open space*), `一種隊員` → `一眾隊員` (*the rest of the squad*), `混亂之前前` → `混亂之域前` (*before falling into the Domain of Chaos*), `吹響口中` → `吹響口哨` (*blew a sharp whistle*), `長命不滅` → `長明不滅` (*near-eternal*), `在麻煩` → `再麻煩` (*extra hassle later*), `這支隊友` → `這支隊伍` (*this squad*), `對別個內情` → `對背後內情/對別的內情` (*underlying details*), missing `方` in `不等對[方]詢問`, and location name slip `迷茫森林` → `迷夢森林` (*Dreaming Forest*); repaired TW S2T artifacts and variants `臺階` → `台階` (*steps*), `彙報` (2×) → `匯報` (*report*), `訊號` → `信號` (*signal*), `迴歸` → `回歸` (*return*), `訊息` → `消息` (*news*), and `侷限性` → `局限性` (*limitation*). Harmonized `中階騎士` → `Mid-Rank Knight`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 233 repairs: repaired author/IME typos `那天就是` → `那他就是` (*then he would be*), `荒民之民` → `荒野之民` (*Wastelanders*), `會和` → `會合` (*rejoin*), and missing `上` in `實際[上]卻又不能這麼說`; harmonized `荒原之民` → `Wastelanders` and `中階騎士` → `Mid-Rank Knights`; repaired TW S2T artifacts and variants `許可權` → `權限` (*authority*), `大機率` → `大概率` (*almost certainly*), `彙報` (4×) → `匯報` (*report*), `瞭解` → `了解`, `儘量` → `盡量`, `支援` → `支持` (*backing*), and `資訊` → `信息`. Added idiom/colloquial tooltips for `非親非故`, `節外生枝`, `拍拍屁股走人`, and `穿小鞋`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 234 repairs: repaired author/IME homophone typos `僅全力配合` → `盡全力配合` (*cooperate with everything we have*), `而現在要在派出` → `而現在要再派出` (*commit even more manpower*), extra `的` in `準備的應對畸變獸`, and missing `上` in `實際[上]`; repaired TW S2T variants `瞭解` (2×) → `了解` and `剋制` → `克制`; harmonized `古拉塔斯` → `Gustala`, `荒野之民` → `Wastelanders`, and `中階騎士` → `Mid-Rank Knight`. Added idiom tooltip for `支離破碎`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 235 repairs: repaired author/IME typos `很有中不安的情緒` → `很有一種不安的情緒` (*a real unease*), `隨機加快了腳步` → `隨即加快了腳步` (*quickened his pace*), and `未藏劍而煩惱` → `為藏劍而煩惱` (*fret over how to hide his sword*). Added colloquial/trope tooltips for `大大咧咧`, `死精死精的`, and `隨身空間`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 236 repairs: repaired author/IME typos `地球人普通人` → harmonized to `Blue Star` (*ordinary people back on Blue Star*, duplicated `人`), missing `上` in `而他實際[上]也並不需要`, `組成特定的秩序結果` → `組成特定的秩序結構` (*orderly structures*), duplicated `就是` in `其次就是就是`, `這方面羅恩決定` → `這方面羅恩覺得` (IME homophone typo, *Ron reckoned*), `一片一片的推動` → `一片一片地推動` (`的` → `地`), and `被羅恩可以挑選出來的` → `被羅恩刻意挑選出來的` (*deliberately chosen*); repaired TW S2T artifacts and homograph/variant bugs `併產生` → `並產生` (*and produce*), `實驗平臺` → `實驗平台` (*experimental platform*), `執行軌道` → `運行軌道` (*operating orbits*), and `叢集` → `集群` (*cluster*). Added idiom/slang/trope tooltips for `雷打不動`, `蹭`, `隨身空間`, and `若即若離`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 237 repairs: repaired author/IME typos `莫名奇妙` → `莫名其妙` (*inexplicably*), stray extra `給` in `給被他命名為“冰墩墩”的超凡生物`, `催口哨` → `吹口哨` (homophone typo, *whistling*), and `地球上的科技` → harmonized to `Blue Star`; repaired Simplified leak `准備` → `準備` and TW S2T artifacts/variants `區域性` → `局部` (*locally*), `丟擲` → `拋出/扔出` (*flung out*), `資訊` (2×) → `信息` (*information/details*), and `隻給` → `只給` (*only handed over*); harmonized `荒野之民` → `Wastelanders`, `中階騎士` → `Mid-Rank Knight`, and `高階騎士` → `High-Rank Knight`. Harmonized narration to use `"Jason"` (not `"Uncle Jason"`). Stripped `【】` around `寒冰護體` (*Frost Body Protection*, italicized). Added cultural/slang/trope tooltips for `冰墩墩` (*Bing Dwen Dwen*), `擼得飛起`, `大電燈泡`, and `偉力歸於自身`. Added entries for `Bing Dwen Dwen` (`冰墩墩`, sex unspecified), `Gal` (`加爾`, sex unspecified), and `Ned` (`耐德`, sex unspecified). No new locations, factions, spells, ranks, or sex reveals.
+- Chapter 238 repairs: repaired author/IME typos `內部驚還殘存著` → `內部竟還殘存著` (*surprisingly, still held*), `荒民之民` → `荒野之民` (*Wastelanders*, matching Ch. 233), `鐵仗` → `鐵杖` (*iron staff*), and transposed name slip `阿納塔西` (2×) → `阿塔納西` (*Athanasi*); repaired TW S2T artifacts/variants `儲存較為完好的建築` → `保存較為完好的建築` (*intact/well-preserved buildings*, automated `保存` → IT `儲存` collision), `儘可能` → `盡可能` (*as calmly as he could*), `聯絡` (2×) → `聯繫` (*contact/reach out to*), `即時出手` → `即刻出手` (*strike immediately*), and `剋制` → `克制` (*curb/restrain*). Converted `不到5里路` to metric (*less than two and a half kilometers*) consistent with Ch. 55, 60, and 184. Harmonized `救世會` → `Church of World Salvation`, `中階騎士` → `Mid-Rank Knight`, and `高階騎士` → `High-Rank Knight`. Added idiom tooltips for `令行禁止` and `喪家之犬`. Added character `Elder Tam` (`塔姆長老`, male — confirmed by `老者` and `他`) and term `神域` (*Divine Domain*); updated `Gal` and `Ned` notes (both remain `Unspecified`). No new locations, factions, spells, ranks, or sex reveals for existing characters.
+- Chapter 239 repairs: repaired author/IME typos `那隻商隊` → `那支商隊` (measure word slip `隻` → `支`), `目標直至東邊的神罰之地` → `目標直指東邊的神罰之地` (*aimed straight at the Land of Divine Punishment to the east*), `擅自動手打算大人的計劃` → `擅自動手打亂大人的計劃` (*wrecking/disrupting your plans*), and transposed name slip `阿納塔西` (2×) → `阿塔納西` (*Athanasi*); repaired TW S2T artifacts/variants `瞭解` → `了解` and `訊息` (2×) → `消息` (*news/word*). Harmonized `救世會` → `Church of World Salvation`, `荒民` / `荒野之民` → `Wastelanders`, `東境大開拓` → `Great Eastern Expansion`, and `高階騎士` → `High-Rank Knight`. No new characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 240 repairs: repaired author/IME typos `報道` (2×) → `報到` (*check in / report in*), `既有可能` → `即有可能` (*could easily / might well*), and `合理進度` → `合力進度` (*unified-force progress*); repaired TW S2T artifacts/variants `更多隻是` → `更多只是` (*mostly just*), `即時` → `實時` (*in real time*), and `支援` (2×) → `支持` (*backing/support* and *hold out/last*). Added idiom tooltips for `火熱朝天` (variant of `熱火朝天`) and `形似西瓜皮`. Kept `Gal` (`加爾`) gender-neutral (sex still `Unspecified`). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 241 repairs: repaired author/IME typos `不再是想過去` → `不再是像過去` (*no longer like before*), `事先指定` → `事先制定` (*enacted in advance*), missing `是` in `也就[是]說` (*in other words*), `大張旗鼓的進攻` / `堅定的執行` (`的` → `地`), missing `只` in `羅恩也[只]能用一句` (*could only*), and `還要在往南` → `還要再往南` (*further south*); repaired TW S2T artifacts/variants `迴圈` → `循環` (*cycle*) and `儘可能` → `盡可能` (*as many as possible*). Added idiom/colloquial tooltips for `兩眼摸黑`, `不教而誅`, `走一步是一步`, `大張旗鼓`, and `一潭死水`. Added location `Ruins Forest` (`遺蹟森林`). No new named characters, factions, spells, ranks, or sex reveals.
+- Chapter 242 repairs: repaired author/IME typo `神經不由得崩到了極限` → `神經不由得繃到了極限` (*nerves stretched to the breaking point*); repaired TW S2T artifacts/variants `視窗期` → `窗口期` (*window of opportunity*) and `聯絡` → `聯繫` (*contact*). Kept `後續支援` (*reinforcements/support*) and `毛髮` (*fur*) as genuine matches. Harmonized `中階騎士` → `Mid-Rank Knight` and `騎士小隊` → `Knight Squad`. Added idiom tooltips for `一馬當先` and `電光石火間`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 243 repairs: repaired author/IME typos `更被說` (2×) → `更別說` (*let alone*), `過一邊` → `過一遍` (*run through once*), `還未收到致命傷害` → `還未受到致命傷害` (*suffered no fatal injury*), missing `的` in `以羅恩等人[的]實力`, missing `過` and extra `的` in `凝聚超[過]全身80%的力量才能`, `即便` → `既然` (*since*), and `便對` → `面對` (*face*); repaired TW S2T artifacts/variants `即時調整` → `實時調整` (*in real time*), `瞭解過` → `了解過`, and `彙報` → `匯報` (*report*). Preserved `永動機` (*perpetual motion machine*) as Ron's modern physics reference. Added idiom tooltip for `七零八落`. Kept `Gal` (`加爾`) and `Ned` (`耐德`) gender-neutral (`Unspecified`). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 244 repairs: repaired author/IME typos `超凡武器的的意義` (duplicated `的`), `接著衝勢一劃` → `藉著衝勢一劃` (*riding his momentum*), `對此事的人類騎士` → `對此時的人類騎士` (*to the human knights right now*), missing `可以` in `騎士完全[可以]憑藉戰陣跨階而戰`, and `也即` → `也就是` (*meaning*); repaired Simplified leak `自愈` → `自癒` and TW S2T variants `儘快` → `盡快`, `儘可能` → `盡可能`, `讚歎` → `讚嘆`, and `令人驚歎` → `令人驚嘆`. Harmonized `初階騎士` / `中階騎士` → `Junior Knights` / `Mid-Rank Knights`. Converted `一尺半` to metric (*roughly half a meter*). Preserved `bug` as a modern gaming/programmer loanword. Added idiom tooltips for `心如止水` and `面目全非`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 245 repairs: repaired author/IME homophone typo `完全沒有半點暴露` → `完全沒有半點保留` (*didn't hold back a single ounce*) and punctuation slip `準備撤離伊戈爾，把劍拿回來` → `準備撤離。伊戈爾，把劍拿回來`; repaired TW S2T artifacts and variants `彙報` (3×, title & body) → `匯報` (*report*), `持續執行到現在` → `持續運行到現在` (*operating/running*), `儲存` (2×) → `保存` (*stored/kept*), `想像` → `想象`, and `儘快` → `盡快`. Converted `一斤`/`十斤` to metric (*half a kilogram* / *five kilograms*). Preserved modern metaphor `按下暫停鍵` (*hit the pause button*). Stripped `【】` around `*Frost Body Protection*`, `*Body-Refining Art*`, and `*Fire-Concealing Method*` (italicized) and plain `Pattern Program` / `Dragon-Roar Secret Sword`. Added idiom tooltip for `不共戴天`. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 246 repairs: repaired author/IME typos `在和他們換班` → `再和他們換班` (`在` → `再`, *swap shifts*), stray extra `與` in `快速轉化與為生命能量` → `快速轉化為生命能量` (*convert into Life Energy*), missing `的` in `連很多正式騎士都沒有[的]血脈秘法都有了`, and `回復` → `恢復` (*recovered*); repaired TW S2T artifacts and variants `迴圈` → `循環` (*circulation*), `訊號` (2×) → `信號` (*signal*), and `聯絡` → `聯繫` (*coordinate/contact*). Stripped `【】` around `*Frost Body Protection*` and italicized `*Fire-Kindling Potion*`, `*Fire-Concealing Method*`, and `*Frost Breathing*`. Formatted the decoded bone-whistle alert as a blockquote. Added colloquial/slang tooltips for `稀裡糊塗的在夢裡就死了` and `真·新人`. Added character `Eugene` (`尤金`, sex `Unspecified`) to Section 1. No new locations, factions, spells, ranks, or sex reveals.
+- Chapter 247 repairs: repaired author/IME typos `之後也沒在堅持什麼` → `之後也沒再堅持什麼` (`在` → `再`, *didn't press the matter any further*), `感官收到壓制` → `感官受到壓制` (*senses suppressed*), and `只有時不時想起的骨哨聲` → `只有時不時響起的骨哨聲` (*rising from time to time*); repaired TW S2T artifacts and variants `訊息` (2×) → `消息` (*news*), `訊號` (3×) → `信號` (*signal*), `予以支援` → `予以支持` (*back that choice*; preserved genuine `支援` for *reinforcements*), `大機率` → `大概率` (*almost certainly*), and `逕自` → `徑自`. Harmonized `救世會` → `Church of World Salvation`. Added idiom/slang tooltips for `視死如歸`, `三言兩語`, `明牌`, and `不謀而合`. Kept `Eugene` gender-neutral (`Unspecified`); confirmed Eugene's squad's unnamed liaison as male (`he/him`, via `他立刻吹響骨哨` in raw line 83). No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 248 repairs: repaired author/IME typo `持續不斷地製作者火把` → `持續不斷地製作著火把` (*making torches*); repaired TW S2T artifacts and variants `訊息` (2×) → `消息` (*word/news*) and `驚歎` → `驚嘆` (*marveling*); preserved genuine `支援` (*reinforce/support*). Harmonized `中階騎士` → `Mid-Rank Knight` and `騎士小隊` → `Knight Squad`. Added idiom tooltips for `沒有半點折扣`, `一合必敗`, and `一觸即潰`. Confirmed `Eugene` (`尤金`) as Male (`he/him`, via `他帶著自己的隊員在一旁掠陣`) and updated his Section 1 entry. Added terms `迷霧世界` (*Mist World*) and `秩序之陣` (*Formation of Order*) to Section 3. No new named characters, locations, or factions.
+- Chapter 249 repairs: repaired TW S2T artifacts and variants `儘快` → `盡快` (*as fast as you can*), `機率` → `概率` (*chance*), and `大機率` → `大概率` (*very unlikely* in context). Stripped `【】` around `*Body-Refining Art*` and italicized `*Frost Breathing*`. Added idiom/slang tooltips for `以戰養戰` and `放水`. Kept Eugene's unnamed messenger and the hidden intruder gender-neutral. No new named characters, locations, factions, spells, ranks, or sex reveals.
+- Chapter 250 repairs: repaired author/IME typos `只掛著少血爛肉` → `只掛著少許爛肉` (*only sparse shreds of rotting flesh clinging to the bone*), `或許是為觸及到對方體內的淨肉` → `或許是未觸及到對方體內的淨肉` (*perhaps because they hadn't touched the Purified Meat inside*), `消耗的少得多` → `消耗得少得多` (`的` → `得`), and `下降地不多` → `下降得不多` (`地` → `得`); repaired TW S2T artifacts and variants `訊息` → `消息` (*news*), `想像` → `想象`, `聯絡` → `聯繫` (*check in with / contact*), and `儘快` → `盡快` (*as fast as we can*). Stripped `【】` around `*Body-Refining Art*` and `*Frost Body Protection*` (italicized); kept `Pattern Program` plain Title Case. Harmonized `Ruins Forest` (`遺蹟森林`), `Gnarlwood Forest` (`虯木森林`), and `Knight Squads` (`騎士小隊`). Added idiom/euphemism tooltips for `放水`, `呈一個西瓜皮的形狀`, and `轉移` (noting the title's playful `戰略轉進`). No new named characters, locations, factions, spells, ranks, or sex reveals.
