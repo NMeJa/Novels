@@ -288,3 +288,23 @@
 | [278_Chapter_278.md](278_Chapter_278.md) | Chapter 278: Infinite Resurrection (無限復活) |
 | [279_Chapter_279.md](279_Chapter_279.md) | Chapter 279: Holy Light Corrosion (聖光腐蝕) |
 | [280_Chapter_280.md](280_Chapter_280.md) | Chapter 280: Beyond the Program, Wearing Away the Essence (程式之外、消磨本質) |
+| [281_Chapter_281.md](281_Chapter_281.md) | Chapter 281: The Holy Light Erupts, and a Third Enemy (聖光勃發、第三個敵人) |
+| [282_Chapter_282.md](282_Chapter_282.md) | Chapter 282: The World War Between Holy Light and Mist (聖光與迷霧的世界大戰) |
+| [283_Chapter_283.md](283_Chapter_283.md) | Chapter 283: A Puzzling Order, and Reuniting at Camp (令人費解的命令、營地會合) |
+| [284_Chapter_284.md](284_Chapter_284.md) | Chapter 284: Learning to Heal, and the Transcendent Layer of the Human Body (學習療愈、人體超凡層面) |
+| [285_Chapter_285.md](285_Chapter_285.md) | Chapter 285: The Meaning of the Life Seed, and Holy Heal (生命種子的意義、聖療術) |
+| [286_Chapter_286.md](286_Chapter_286.md) | Chapter 286: Consecrate Weapon (聖化武器) |
+| [287_Chapter_287.md](287_Chapter_287.md) | Chapter 287: Could the Holy Light Really Be This Inconvenient? (聖光豈是如此不便之物) |
+| [288_Chapter_288.md](288_Chapter_288.md) | Chapter 288: Refining the Divine Art (改進神術) |
+| [289_Chapter_289.md](289_Chapter_289.md) | Chapter 289: Lucas's Perception Flaw (盧卡斯的感知缺陷) |
+| [290_Chapter_290.md](290_Chapter_290.md) | Chapter 290: Permission Restrictions (許可權限制) |
+| [291_Chapter_291.md](291_Chapter_291.md) | Chapter 291: Goodwill and Persuasion (示好、說服) |
+| [292_Chapter_292.md](292_Chapter_292.md) | Chapter 292: A Picture of Righteousness (大義凜然) |
+| [293_Chapter_293.md](293_Chapter_293.md) | Chapter 293: Hold Out Fourteen More Hours (再堅持十四小時) |
+| [294_Chapter_294.md](294_Chapter_294.md) | Chapter 294: Taking a Risk and Holy Light Perception (冒險、聖光感知) |
+| [295_Chapter_295.md](295_Chapter_295.md) | Chapter 295: A Holy Light Mage? (聖光法師？) |
+| [296_Chapter_296.md](296_Chapter_296.md) | Chapter 296: A New Divine Art — Holy Light Blessing (新神術·聖光祝福) |
+| [297_Chapter_297.md](297_Chapter_297.md) | Chapter 297: A Mass-Blessing Field (群體加持場域) |
+| [298_Chapter_298.md](298_Chapter_298.md) | Chapter 298: The Meaning of Sacred Seals and a Final Flare of Life (聖印的意義、迴光返照) |
+| [299_Chapter_299.md](299_Chapter_299.md) | Chapter 299: Making Up for It with Quantity, Not Even Pretending Anymore (數量來湊、演都不演了) |
+| [300_Chapter_300.md](300_Chapter_300.md) | Chapter 300: A High-Rank Knight Gravely Wounded, Two Sides of Life (高階重傷、生命兩面) |
