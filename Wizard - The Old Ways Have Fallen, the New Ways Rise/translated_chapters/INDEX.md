@@ -308,3 +308,23 @@
 | [298_Chapter_298.md](298_Chapter_298.md) | Chapter 298: The Meaning of Sacred Seals and a Final Flare of Life (聖印的意義、迴光返照) |
 | [299_Chapter_299.md](299_Chapter_299.md) | Chapter 299: Making Up for It with Quantity, Not Even Pretending Anymore (數量來湊、演都不演了) |
 | [300_Chapter_300.md](300_Chapter_300.md) | Chapter 300: A High-Rank Knight Gravely Wounded, Two Sides of Life (高階重傷、生命兩面) |
+| [301_Chapter_301.md](301_Chapter_301.md) | Chapter 301: The Great Knight Threshold, Stabilizing the Wounds (大騎士門檻、穩住傷勢) |
+| [302_Chapter_302.md](302_Chapter_302.md) | Chapter 302: The Aberrant Beasts Return, High-Rank Power (畸變獸又來、高階之力) |
+| [303_Chapter_303.md](303_Chapter_303.md) | Chapter 303: Will – Courage, Comprehending the Secret Sword (【意志-勇氣】、領悟秘劍) |
+| [304_Chapter_304.md](304_Chapter_304.md) | Chapter 304: Restraining His Fighting Spirit, Declaring His Presence (克制戰意、宣示存在) |
+| [305_Chapter_305.md](305_Chapter_305.md) | Chapter 305: The Possibility of Reaching High-Rank in a Short Time (短時間成就高階的可能) |
+| [306_Chapter_306.md](306_Chapter_306.md) | Chapter 306: No Sign of the Cult, a World-Ending Crisis (未見邪蹤、滅世危機) |
+| [307_Chapter_307.md](307_Chapter_307.md) | Chapter 307: Weighing the Merit, a Stark Contrast (立功考慮、對比明顯) |
+| [308_Chapter_308.md](308_Chapter_308.md) | Chapter 308: I Am 'Ron,' Yet 'Ron' Is Not Me (我是“羅恩”、“羅恩”非我) |
+| [309_Chapter_309.md](309_Chapter_309.md) | Chapter 309: Perpetual Recovery and Perfect Multithreading (永動恢復、完美多執行緒) |
+| [310_Chapter_310.md](310_Chapter_310.md) | Chapter 310: Accelerated Advancement and Combat Power Comparison (進階提速、戰力對比) |
+| [311_Chapter_311.md](311_Chapter_311.md) | Chapter 311: A Flicker of Awe, and Sharing in the Glory (一絲敬畏、與有榮焉) |
+| [312_Chapter_312.md](312_Chapter_312.md) | Chapter 312: Discussing Countermeasures, and an Unusual Approach (商議對策、反常做法) |
+| [313_Chapter_313.md](313_Chapter_313.md) | Chapter 313: Betraying the People, and a Professional Opinion (背叛人民、專業意見) |
+| [314_Chapter_314.md](314_Chapter_314.md) | Chapter 314: Discovering Traces of an Evil Spell (發現邪惡法術痕跡) |
+| [315_Chapter_315.md](315_Chapter_315.md) | Chapter 315: A Panel Turned Dead Weight, and a Prime Suspect (面板變雞肋、懷疑對象) |
+| [316_Chapter_316.md](316_Chapter_316.md) | Chapter 316: Close-Range Observation (抵近觀察) |
+| [317_Chapter_317.md](317_Chapter_317.md) | Chapter 317: Confirmed Tainted (確定有染) |
+| [318_Chapter_318.md](318_Chapter_318.md) | Chapter 318: An Unorthodox Composure Plan (邪道鎮定方案) |
+| [319_Chapter_319.md](319_Chapter_319.md) | Chapter 319: Body-Control Modes (軀體操控模式) |
+| [320_Chapter_320.md](320_Chapter_320.md) | Chapter 320: Accepting His Nonhuman Nature (接受非人本質) |

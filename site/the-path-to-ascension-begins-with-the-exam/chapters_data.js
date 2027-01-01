@@ -10732,7 +10732,7 @@ window.READER_DATA = {
   "initialProgress": {
     "last_read_code": "000",
     "last_read_title": "Synopsis & Introduction",
-    "last_read_at": "2027-01-01T01:43:24",
+    "last_read_at": "2027-01-01T11:47:22",
     "read_chapters": [],
     "scroll_positions": {},
     "settings": {
