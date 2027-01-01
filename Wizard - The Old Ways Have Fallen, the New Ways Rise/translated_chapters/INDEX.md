@@ -328,3 +328,23 @@
 | [318_Chapter_318.md](318_Chapter_318.md) | Chapter 318: An Unorthodox Composure Plan (邪道鎮定方案) |
 | [319_Chapter_319.md](319_Chapter_319.md) | Chapter 319: Body-Control Modes (軀體操控模式) |
 | [320_Chapter_320.md](320_Chapter_320.md) | Chapter 320: Accepting His Nonhuman Nature (接受非人本質) |
+| [321_Chapter_321.md](321_Chapter_321.md) | Chapter 321: Dragan Returns (德拉甘歸來) |
+| [322_Chapter_322.md](322_Chapter_322.md) | Chapter 322: Taboos of the Past (過往禁忌) |
+| [323_Chapter_323.md](323_Chapter_323.md) | Chapter 323: Holy Light and Evil Cannot Coexist (聖光與邪惡勢不兩立) |
+| [324_Chapter_324.md](324_Chapter_324.md) | Chapter 324: The World's Real-Time Settlement Mechanism (世界的即時結算機制) |
+| [325_Chapter_325.md](325_Chapter_325.md) | Chapter 325: The Nature of the Faith System (信仰系統的本質) |
+| [326_Chapter_326.md](326_Chapter_326.md) | Chapter 326: The Lord of Radiance Descends (光輝之主降臨) |
+| [327_Chapter_327.md](327_Chapter_327.md) | Chapter 327: A New Divine Art and the Principles of the Holy Light (新神術、聖光原理) |
+| [328_Chapter_328.md](328_Chapter_328.md) | Chapter 328: The New Divine Art and the World Database (新神術、世界資料庫) |
+| [329_Chapter_329.md](329_Chapter_329.md) | Chapter 329: Casting the Spell Himself and Theories About the Lord of Radiance (親自施法、對光輝之主的猜測) |
+| [330_Chapter_330.md](330_Chapter_330.md) | Chapter 330: Perfect Alignment and Moving Toward an Alliance (不謀而合、走向聯合) |
+| [331_Chapter_331.md](331_Chapter_331.md) | Chapter 331: Prototype of the Transcendent Divine Power, Altering Reality (超凡神力【改變現實】的雛形) |
+| [332_Chapter_332.md](332_Chapter_332.md) | Chapter 332: The Truth About Scholars and the Other Side of Saving the World (學者的真相、救世的另一面) |
+| [333_Chapter_333.md](333_Chapter_333.md) | Chapter 333: Alignment Detection and a Sky Full of Crimson Light (【陣營檢測】、漫天紅光) |
+| [334_Chapter_334.md](334_Chapter_334.md) | Chapter 334: A New Divine Art — Blazing Light Strike (新神術、耀光打擊) |
+| [335_Chapter_335.md](335_Chapter_335.md) | Chapter 335: Power of the Sun and Rune Fine-Tuning (太陽之力、符文微調) |
+| [336_Chapter_336.md](336_Chapter_336.md) | Chapter 336: Sacred Flame Blessing and a Healing Artifact (【聖焰加持】、療愈神器) |
+| [337_Chapter_337.md](337_Chapter_337.md) | Chapter 337: Mending Hidden Injuries and Hope of Advancement (暗傷修復、進階希望) |
+| [338_Chapter_338.md](338_Chapter_338.md) | Chapter 338: One-Shot Effect and the Sacred Flame Torch (秒殺效果、聖焰火炬) |
+| [339_Chapter_339.md](339_Chapter_339.md) | Chapter 339: Sustaining War Through War and Endless Combat (以戰養戰、無限戰鬥) |
+| [340_Chapter_340.md](340_Chapter_340.md) | Chapter 340: The Holy Light Must Be Shared, and Waynes's Odd Behavior (聖光需要分享、韋恩斯的異樣) |
