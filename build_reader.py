@@ -879,12 +879,19 @@ def collect_all_chapters(
         if raw_dir.exists()
         else []
     )
+    raw_prefix_counts: dict[str, int] = {}
+    for rf in raw_files:
+        p = rf.stem.split("_", 1)[0]
+        raw_prefix_counts[p] = raw_prefix_counts.get(p, 0) + 1
+
+    translated_by_name: dict[str, Path] = {}
     translated_map: dict[str, Path] = {}
     translated_num_map: dict[int, Path] = {}
     if translated_dir.exists():
         for tp in sorted(translated_dir.glob("*.md"), key=parse_chapter_sort_key):
             if tp.name.upper() == "INDEX.MD":
                 continue
+            translated_by_name[tp.name] = tp
             prefix = tp.stem.split("_", 1)[0]
             translated_map[prefix] = tp
             if prefix.isdigit():
@@ -893,18 +900,27 @@ def collect_all_chapters(
     all_chapters_meta: list[dict[str, Any]] = []
     translated_chapters: list[dict[str, Any]] = []
     processed_translated_paths: set[Path] = set()
+    seen_codes: dict[str, int] = {}
 
     for idx, rf in enumerate(raw_files):
         prefix = rf.stem.split("_", 1)[0]
+        count = seen_codes.get(prefix, 0) + 1
+        seen_codes[prefix] = count
+        code = prefix if count == 1 else f"{prefix}-{count}"
+
         raw_text = rf.read_text(encoding="utf-8")
         raw_lines = [ln.strip() for ln in raw_text.splitlines() if ln.strip()]
         title_zh = raw_lines[0].lstrip("#").strip() if raw_lines else rf.stem
         char_count = sum(len(ln) for ln in raw_lines[1:])
 
-        # Match either exact string prefix or normalized integer
-        tp = translated_map.get(prefix)
-        if not tp and prefix.isdigit():
-            tp = translated_num_map.get(int(prefix))
+        # Prefer exact filename match; only fall back to prefix/numeric match if prefix is unique
+        tp = translated_by_name.get(rf.name)
+        if not tp and raw_prefix_counts.get(prefix, 0) == 1:
+            candidate = translated_map.get(prefix)
+            if not candidate and prefix.isdigit():
+                candidate = translated_num_map.get(int(prefix))
+            if candidate and candidate.resolve() not in processed_translated_paths:
+                tp = candidate
 
         if tp:
             processed_translated_paths.add(tp.resolve())
@@ -917,7 +933,7 @@ def collect_all_chapters(
                 {
                     "tIdx": t_idx,
                     "rawIdx": idx,
-                    "code": prefix,
+                    "code": code,
                     "filename": tp.name,
                     "titleEn": title_en,
                     "titleZh": title_zh,
@@ -928,7 +944,7 @@ def collect_all_chapters(
             all_chapters_meta.append(
                 {
                     "idx": idx,
-                    "code": prefix,
+                    "code": code,
                     "titleZh": title_zh,
                     "titleEn": title_en,
                     "chars": char_count,
@@ -950,7 +966,7 @@ def collect_all_chapters(
             all_chapters_meta.append(
                 {
                     "idx": idx,
-                    "code": prefix,
+                    "code": code,
                     "titleZh": title_zh,
                     "titleEn": default_en,
                     "chars": char_count,
@@ -966,6 +982,9 @@ def collect_all_chapters(
             if tp.name.upper() == "INDEX.MD" or tp.resolve() in processed_translated_paths:
                 continue
             prefix = tp.stem.split("_", 1)[0]
+            count = seen_codes.get(prefix, 0) + 1
+            seen_codes[prefix] = count
+            code = prefix if count == 1 else f"{prefix}-{count}"
             md_text = tp.read_text(encoding="utf-8")
             title_en, body_html, word_count = convert_markdown_chapter_to_html(md_text, processor)
             if not title_en:
@@ -975,7 +994,7 @@ def collect_all_chapters(
                 {
                     "tIdx": t_idx,
                     "rawIdx": len(all_chapters_meta),
-                    "code": prefix,
+                    "code": code,
                     "filename": tp.name,
                     "titleEn": title_en,
                     "titleZh": title_en,
@@ -986,7 +1005,7 @@ def collect_all_chapters(
             all_chapters_meta.append(
                 {
                     "idx": len(all_chapters_meta),
-                    "code": prefix,
+                    "code": code,
                     "titleZh": title_en,
                     "titleEn": title_en,
                     "chars": 0,

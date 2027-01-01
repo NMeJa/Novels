@@ -348,3 +348,8 @@
 | [338_Chapter_338.md](338_Chapter_338.md) | Chapter 338: One-Shot Effect and the Sacred Flame Torch (秒殺效果、聖焰火炬) |
 | [339_Chapter_339.md](339_Chapter_339.md) | Chapter 339: Sustaining War Through War and Endless Combat (以戰養戰、無限戰鬥) |
 | [340_Chapter_340.md](340_Chapter_340.md) | Chapter 340: The Holy Light Must Be Shared, and Waynes's Odd Behavior (聖光需要分享、韋恩斯的異樣) |
+| [341_Chapter_341.md](341_Chapter_341.md) | Chapter 341: Surveillance and Scorching (監視、灼燒) |
+| [342_Chapter_342.md](342_Chapter_342.md) | Chapter 342: Too Late, and Quasi-High-Rank (太遲了、準高階) |
+| [343_Chapter_343.md](343_Chapter_343.md) | Chapter 343: Detection, and Switching Places (檢測、換人) |
+| [999_Author_Note.md](999_Author_Note.md) | Author's Note: Something Came Up — Update May Be Late or Delayed (臨時有事，可能會晚，可能會鴿) |
+| [999_Author_Note_2.md](999_Author_Note_2.md) | Author's Note: Update Schedule & Happy New Year! (對後續更新的說明，祝大家新年快樂！) |
